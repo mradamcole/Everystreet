@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-labelledby="t d">
+  <title id="t">Everystreet</title>
+  <desc id="d">One open 3D model of the real world, street by street.</desc>
+  <!-- The banner brings its own dark ground, so it reads the same on GitHub's light and dark pages.
+       The amber is the colour of the loading bar in the game that rides these streets. -->
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171d26"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a4757"/>
+      <stop offset="1" stop-color="#2a3442"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" rx="28" fill="url(#ground)"/>
+
+  <!-- The mark: nine city blocks seen from above, and one way through them, street by street. -->
+  <g transform="translate(96 80)">
+    <g fill="url(#roof)">
+      <rect x="0"   y="0"   width="56" height="56" rx="7"/>
+      <rect x="72"  y="0"   width="56" height="56" rx="7"/>
+      <rect x="144" y="0"   width="56" height="56" rx="7"/>
+      <rect x="0"   y="72"  width="56" height="56" rx="7"/>
+      <rect x="72"  y="72"  width="56" height="56" rx="7"/>
+      <rect x="144" y="72"  width="56" height="56" rx="7"/>
+      <rect x="0"   y="144" width="56" height="56" rx="7"/>
+      <rect x="72"  y="144" width="56" height="56" rx="7"/>
+      <rect x="144" y="144" width="56" height="56" rx="7"/>
+    </g>
+    <path d="M-18 64 H136 V136 H218" fill="none" stroke="#f0b34a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="218" cy="136" r="9" fill="#0d1117" stroke="#f0b34a" stroke-width="5"/>
+  </g>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="372" y="186" font-size="104" font-weight="700" letter-spacing="-2" fill="#f4f6f8">Every<tspan fill="#f0b34a">street</tspan></text>
+    <text x="376" y="238" font-size="30" fill="#aeb8c4">One open 3D model of the real world, street by street.</text>
+    <text x="376" y="286" font-size="20" letter-spacing="1.5" fill="#6f7c8b">OPEN DATA  ·  OPEN DATABASE LICENSE  ·  ONE SHARED WORLD</text>
+  </g>
+</svg>

@@ -1,6 +1,15 @@
-# Real-world models
+<p align="center">
+  <img src="brand/everystreet.svg" alt="Everystreet: one open 3D model of the real world, street by street" width="880">
+</p>
 
-Open-source, AI-generated 3D models of the real world, mostly streetscapes: roads, sidewalks, buildings, trees and what stands between them.
+# Everystreet
+
+**One open 3D model of the real world, street by street.**
+
+Everystreet is an open-source, AI-generated 3D model of the real world, mostly streetscapes: roads, sidewalks, buildings, trees and what stands between them.
+It is made from open data, it is free to use, and it is meant to grow into one model that everybody shares, until every street is in it.
+
+This repository was called `real-world-models` until December 2026. Old links to it still arrive here.
 
 ## Folders
 
@@ -22,7 +31,7 @@ It is written from `attribution` in the `place/place.toml` of each map.
 ## Licence
 
 The maps are available under the [Open Database License (ODbL) 1.0](LICENSE.md). You may use, change and share them, also commercially, if you credit
-"mradamcole/real-world-models" and the sources of the map, and share databases that you make from them under the same licence.
+"Everystreet (github.com/mradamcole/Everystreet)" and the sources of the map, and share databases that you make from them under the same licence.
 What the maps contain from other sources stays under the licences named in [ATTRIBUTION.md](ATTRIBUTION.md). Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
 ## One world model, open to everybody
