@@ -1,0 +1,77 @@
+{
+ "about": "Only trees to take away, at Concord Sky on the south-east corner of Yonge and Gerrard; nothing else of this street is described yet. The City's aerial photo of 2025 shows no tree on either sidewalk of that lot: where these eight stood in the 2023 LiDAR, the photo has the square steel frames that hold up the old fronts while the tower is built behind them. Four are in the City's tree records, with the height of those frames, as high as the fronts; four the LiDAR took for trees. Whether trees are planted again when the tower is finished is not known. [s, d] as in LOT_DESCRIPTIONS.md: s along the ride, d to its left.",
+ "trees": [
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    28.34,
+    8.49
+   ],
+   "note": "Honey locust of the City's records, 14 m high in 2023"
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    20.18,
+    8.63
+   ],
+   "note": "Lilac, Japanese of the City's records, 14 m high in 2023"
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    36.05,
+    8.08
+   ],
+   "note": "Maple, Amur of the City's records, 13 m high in 2023"
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    10.73,
+    24.11
+   ],
+   "note": "Honey locust of the City's records, 13 m high in 2023"
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    51.39,
+    9.66
+   ],
+   "note": "found by the LiDAR alone, 8 m high in 2023"
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    43.67,
+    10.15
+   ],
+   "note": "found by the LiDAR alone, 13 m high in 2023"
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    12.34,
+    11.07
+   ],
+   "note": "found by the LiDAR alone, 12 m high in 2023"
+  },
+  {
+   "remove": true,
+   "source": "seen",
+   "mapped_at": [
+    11.71,
+    17.08
+   ],
+   "note": "found by the LiDAR alone, 14 m high in 2023"
+  }
+ ]
+}

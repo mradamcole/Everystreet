@@ -1,0 +1,1049 @@
+# The trails along the Don from the Port Lands through E.T. Seton, Sunnybrook and Wilket Creek Park and Edwards Gardens to Lawrence Avenue.
+# Named in "street_files" of place.toml, whose streets come first. places/README.md explains every field.
+# Widths, sidewalks and lanes were measured on the outlines of the City (pipeline/measure_streets.py) or, for trails and drives, taken from the map. Main streets come first, as those that come first own the ground; trails come last.
+
+# From curb to curb, in metres; of a street in several widths, the one in the middle.
+[road_widths_m]
+"E.T. Seton Park Road" = 7.0
+
+
+[[streets]]
+key = "et_seton_park"
+name = "E.T. Seton Park Road"
+start = "Leslie Street"
+end = "Loopy Gundy"
+start_at = [3094.2, 1460.4]
+end_at = [2926.8, 1724.9]
+curbs = [3.5, -3.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.75, 1.75]
+ride = [-1.75, 1.75]
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "don_valley_1"
+name = "Don Valley Trail"
+start = "Lower Don Recreational Trail"
+end = "Dundas Street East"
+via = [[3227.7, -5754.9], [2804.2, -4877.2]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [75, 0]
+
+[[streets]]
+key = "don_valley_6"
+name = "Don Valley Trail"
+start = "Lower Don River Trail"
+end = "Beechwood Access Trail"
+via = [[2232.0, -1987.5], [2241.7, -1947.4], [2298.0, -1856.2], [2339.4, -1754.7], [2383.3, -1654.0], [2421.5, -1551.9], [2410.1, -1446.2], [2487.7, -1370.3], [2545.5, -1278.5], [2621.7, -1200.9]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "don_valley_8"
+name = "Don Valley Trail"
+start = "Millwood Road"
+end = "Lower Don River Trail"
+via = [[3169.2, -791.0], [3957.2, -635.8]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "don_valley_10"
+name = "Don Valley Trail"
+start = "Standard Deviation"
+end = "Overlea Boulevard"
+via = [[4498.4, -141.9], [4382.9, -42.7], [4174.8, 407.3]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "don_valley_12"
+name = "Don Valley Trail"
+start = "Science Centre Connector"
+end = "Eglinton Avenue East"
+via = [[3875.8, 887.2], [3185.6, 1222.0], [2960.8, 1186.9]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [30, 0]
+
+[[streets]]
+key = "don_valley_15"
+name = "Don Valley Trail"
+start = "Wilket-Leslie Connector"
+end = "Wilket Creek Trail"
+via = [[2778.9, 2613.7], [2695.2, 2654.8], [2603.2, 2678.3], [2464.8, 2807.7], [2407.1, 2879.9], [2436.6, 2959.4], [2514.4, 3077.5], [2476.9, 3152.0]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 75]
+
+[[streets]]
+key = "sunnybrook_park_2"
+name = "Sunnybrook Park Trail"
+start = "Stables Hill"
+end = "Glendon Forest Trail"
+via = [[2230.1, 1601.8], [1461.3, 2301.8]]
+along = ["cycleway", "footway", "service"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "sunnybrook_park_4"
+name = "Sunnybrook Park Trail"
+start = "Campus Road"
+end = "Campus Road"
+via = [[975.6, 2589.2], [866.0, 2352.0]]
+along = ["cycleway", "footway", "service"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [6, 75]
+
+[[streets]]
+key = "bayview_multi_use_7"
+name = "Bayview Multi-Use Trail"
+start = "Bloor Street East"
+end = "Bayview Avenue"
+via = [[2067.1, -3400.7], [1921.9, -2543.9]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "don_valley_path_4"
+name = "Don Valley path"
+start = "Bayview-Bloor Ramp"
+end = "Todmorden Mills Road"
+via = [[2371.4, -2297.3], [2412.6, -2133.8]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "thomas_h_thompson_nature_1"
+name = "Thomas H. Thompson Nature Trail"
+start = "E.T. Seton Park Road"
+end = "Road Apples"
+via = [[2855.3, 2108.3], [2951.3, 2220.1]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "don_valley_path_5"
+name = "Don Valley path"
+start = "Brickworks High Rim Trail"
+end = "Brickworks High Rim Trail"
+via = [[1935.2, -2284.1], [2082.5, -2309.9]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "bayview_cycle_path_1"
+name = "Bayview Cycle Path"
+start = "Rosedale Valley Trail"
+end = "River Street"
+via = [[2418.2, -3950.2], [2489.6, -4564.2]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "don_valley_3"
+name = "Don Valley Trail"
+start = "Lower Don Recreational Trail"
+end = "Bloor Street East"
+via = [[2627.7, -4116.0], [2208.8, -3359.1]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "don_valley_5"
+name = "Don Valley Trail"
+start = "Bayview-Bloor Ramp"
+end = "Lower Don River Trail"
+via = [[1978.0, -2810.6], [2232.0, -1987.5]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "don_valley_7"
+name = "Don Valley Trail"
+start = "Beechwood Access Trail"
+end = "Millwood Road"
+via = [[2621.7, -1200.9], [3169.2, -791.0]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "don_valley_9"
+name = "Don Valley Trail"
+start = "Lower Don River Trail"
+end = "Standard Deviation"
+via = [[3957.2, -635.8], [4498.4, -141.9]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [30, 0]
+
+[[streets]]
+key = "don_valley_11"
+name = "Don Valley Trail"
+start = "Overlea Boulevard"
+end = "Science Centre Connector"
+via = [[4174.8, 407.3], [3875.8, 887.2]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "don_valley_13"
+name = "Don Valley Trail"
+start = "Eglinton Avenue East"
+end = "ADH1"
+via = [[2960.8, 1186.9], [3077.7, 1946.8]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "sunnybrook_park_3"
+name = "Sunnybrook Park Trail"
+start = "Glendon Forest Trail"
+end = "Campus Road"
+via = [[1461.3, 2301.8], [975.6, 2589.2]]
+along = ["cycleway", "footway", "service"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_multi_use_1"
+name = "Bayview Multi-Use Trail"
+start = "Condo's Backside Trail"
+end = "Bayview Avenue"
+via = [[2800.8, -5400.2], [2780.2, -5375.7], [2877.9, -5335.0], [2885.7, -5324.0]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [75, 0]
+
+[[streets]]
+key = "bayview_multi_use_1b"
+name = "Bayview Multi-Use Trail"
+start = "Bayview Avenue"
+end = "Gerrard Street East"
+via = [[2885.7, -5324.0], [2703.8, -4582.9]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "don"
+name = "Don Trail"
+start = "Boo Trail"
+end = "TurneDon"
+via = [[3519.1, 1123.7], [3194.6, 1215.9]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "wilket_leslie_connector"
+name = "Wilket-Leslie Connector"
+start = "Trash Panda"
+end = "Wilket Creek Trail"
+via = [[2883.4, 2568.7], [2783.2, 2612.5]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "thomas_h_thompson_nature_2"
+name = "Thomas H. Thompson Nature Trail"
+start = "Road Apples"
+end = "Thomas H. Thompson Trail"
+via = [[2965.1, 2217.3], [3072.2, 2224.3]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "don_valley_2"
+name = "Don Valley Trail"
+start = "Dundas Street East"
+end = "Lower Don Recreational Trail"
+via = [[2804.2, -4877.2], [2627.7, -4116.0]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "don_valley_14"
+name = "Don Valley Trail"
+start = "ADH1"
+end = "Wilket-Leslie Connector"
+via = [[3077.7, 1946.8], [2778.9, 2613.7]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "sunnybrook_park_1"
+name = "Sunnybrook Park Trail"
+start = "E.T. Seton Park Road"
+end = "Stables Hill"
+via = [[2926.8, 1724.9], [2896.9, 1750.0], [2819.8, 1714.3], [2740.9, 1686.5], [2571.1, 1657.2], [2400.3, 1631.1], [2230.1, 1601.8]]
+along = ["cycleway", "footway", "service"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [75, 0]
+
+[[streets]]
+key = "bayview_multi_use_6"
+name = "Bayview Multi-Use Trail"
+start = "Rosedale Valley Trail"
+end = "Bloor Street East"
+via = [[2430.0, -3937.5], [2067.1, -3400.7]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_multi_use_2"
+name = "Bayview Multi-Use Trail"
+start = "Lower Don Recreation Trail"
+end = "Bayview Avenue"
+via = [[2219.7, -1932.5], [1931.3, -2548.5]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "bayview_multi_use_4"
+name = "Bayview Multi-Use Trail"
+start = "Bayview Cycle Path"
+end = "Bayview Trail"
+via = [[2891.3, -5330.8], [2999.4, -5612.7]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "don_valley_path_2"
+name = "Don Valley path"
+start = "Eglinton Avenue East"
+end = "Eglinton Avenue East"
+via = [[3392.8, 1378.2], [3177.5, 1278.6]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "beechwood_access_2"
+name = "Beechwood Access Trail"
+start = "Old Beechwood Drive"
+end = "Beechwood Drive"
+via = [[2625.3, -1203.2], [2663.6, -1227.2], [2821.8, -1050.7]]
+along = ["cycleway", "path"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "lower_don_river"
+name = "Lower Don River Trail"
+start = "Don Mills Underpass"
+end = "Don Mills Road"
+via = [[4498.9, 60.3], [4475.6, 361.2]]
+along = ["cycleway"]
+curbs = [2.0, -2.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.9, count = 2 }
+drive = []
+ride = [-1.0, 1.0]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "oxbow_2"
+name = "Oxbow Trail"
+start = "Dave Money Hill"
+end = "Dave Money Hill"
+via = [[2469.4, -2437.0], [2433.5, -2373.2]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "taylor_creek"
+name = "Taylor Creek Trail"
+start = "The Elephants Trail"
+end = "Lower Don River Trail"
+via = [[4619.3, -318.2], [4503.0, -267.6]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "millwood_4"
+name = "Millwood Road"
+start = "Pape Avenue"
+end = "Don Valley Parkway"
+via = [[3228.1, -937.9], [3298.3, -944.2], [3191.2, -792.0]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "don_valley_4"
+name = "Don Valley Trail"
+start = "Bloor Street East"
+end = "Bayview-Bloor Ramp"
+via = [[2208.8, -3359.1], [1978.0, -2810.6]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_multi_use_5"
+name = "Bayview Multi-Use Trail"
+start = "Gerrard Street East"
+end = "Rosedale Valley Trail"
+via = [[2703.8, -4582.9], [2430.0, -3937.5]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_multi_use_8"
+name = "Bayview Multi-Use Trail"
+start = "Bayview Avenue"
+end = "Brickworks High Rim Trail"
+via = [[1921.9, -2543.9], [2025.6, -1950.6]]
+along = ["cycleway", "footway", "path", "service"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 75]
+
+[[streets]]
+key = "don_valley_path_1"
+name = "Don Valley path"
+start = "Leslie Street"
+end = "Wilket Creek Trail"
+via = [[3184.5, 2199.5], [3119.1, 2122.7]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "beechwood_access_1"
+name = "Beechwood Access Trail"
+start = "Cottonwood Flats Access Trail"
+end = "Shake It Off"
+via = [[2454.9, -1178.1], [2618.2, -1198.7]]
+along = ["cycleway", "path"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "serena_gundy_park"
+name = "Serena Gundy Park Trail"
+start = "River's Edge"
+end = "Broadway Avenue"
+via = [[2723.4, 1571.4], [2713.2, 1424.8], [2343.1, 1373.1]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "millwood_1"
+name = "Millwood Road"
+start = "Lower Don River Trail"
+end = "The Ridge"
+via = [[3187.8, -784.4], [3078.4, -544.9]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 4]
+
+[[streets]]
+key = "oxbow_1"
+name = "Oxbow Trail"
+start = "Don Valley Parkway"
+end = "Lower Don River Trail"
+via = [[2394.7, -2230.9], [2476.2, -2319.9]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "don_valley_path_3"
+name = "Don Valley path"
+start = "Eglinton Avenue East"
+end = "Leslie Street"
+via = [[3026.0, 1241.7], [3124.7, 1295.9]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "bayview_multi_use_3"
+name = "Bayview Multi-Use Trail"
+start = "Lower Don River Trail"
+end = "Lower Don River Trail"
+via = [[2640.3, -2420.2], [2225.9, -1938.2]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "don_valley_path_6"
+name = "Don Valley path"
+start = "Lower Don River Trail"
+end = "Lower Don River Trail"
+via = [[2469.3, -3829.6], [2616.6, -4010.8]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "riverdale"
+name = "Riverdale Trail"
+start = "St. Matthews Road"
+end = "Riverdale Park Crossing"
+via = [[2822.6, -4513.3], [2761.8, -4210.7]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "bayview_connector"
+name = "Bayview Connector"
+start = "Park Drive Reservation Trail"
+end = "The Brickworks Trail"
+via = [[1697.6, -2943.7], [1910.8, -2527.3]]
+along = ["cycleway", "path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "millwood_2"
+name = "Millwood Road"
+start = "Lower Don River Trail"
+end = "The Ridge"
+via = [[3167.6, -787.2], [3064.3, -551.0]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "woodchip_path"
+name = "Woodchip Path"
+start = "Riverdale Trail"
+end = "Riverdale Park Crossing"
+via = [[2687.6, -3974.4], [2731.0, -4183.4]] # 15 m before the foot of the bridge that it leads to: the ground is broken there
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "ravine_beltline"
+name = "Ravine Beltline Trail"
+start = "Bayview Connector"
+end = "Brickworks X-ing"
+via = [[1713.4, -2757.8], [1824.3, -2320.6]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "bayview_cycle_path_2"
+name = "Bayview Cycle Path"
+start = "River Street"
+end = "Bayview Avenue"
+via = [[2494.6, -4607.9], [2660.2, -4421.1]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "millwood_3"
+name = "Millwood Road"
+start = "Braaapyard"
+end = "Don Valley Parkway"
+via = [[3223.1, -914.2], [3170.9, -794.8]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "riverdale_park_crossing"
+name = "Riverdale Park Crossing"
+start = "Lower Road"
+end = "Bayview Avenue"
+via = [[2508.0, -4255.2], [2613.7, -4226.5]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+
+# ---- the rides
+
+[[rides]]
+name = "Don Valley: the Port Lands to Edwards Gardens and Lawrence Avenue"
+streets = ["don_valley_1", "don_valley_2", "don_valley_3", "don_valley_4", "don_valley_5", "don_valley_6", "don_valley_7", "don_valley_8", "don_valley_9", "don_valley_10", "don_valley_11", "don_valley_12", "don_valley_13", "don_valley_14"]
+
+[[rides]]
+name = "Sunnybrook Park to Bayview Avenue"
+streets = ["et_seton_park", "sunnybrook_park_1", "sunnybrook_park_2", "sunnybrook_park_3", "sunnybrook_park_4"]
+
+[[rides]]
+name = "Bayview Trail: Corktown to the Brick Works"
+streets = ["bayview_multi_use_1", "bayview_multi_use_1b", "bayview_multi_use_5", "bayview_multi_use_6", "bayview_multi_use_7", "bayview_multi_use_8"]

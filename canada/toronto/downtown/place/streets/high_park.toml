@@ -1,0 +1,816 @@
+# High Park.
+# Named in "street_files" of place.toml, whose streets come first. places/README.md explains every field.
+# Widths, sidewalks and lanes were measured on the outlines of the City (pipeline/measure_streets.py) or, for trails and drives, taken from the map. Main streets come first, as those that come first own the ground; trails come last.
+
+# From curb to curb, in metres; of a street in several widths, the one in the middle.
+[road_widths_m]
+"High Park Boulevard" = 7.8
+"Spring Road" = 7.2
+"West Road" = 7.7
+"Centre Road" = 9.2
+"Deer Pen Road" = 6.1
+
+
+[[streets]]
+key = "the_queensway_high_park_2"
+name = "The Queensway"
+start = "Colborne Lodge Drive"
+end = "Ellis Avenue"
+start_at = [-5528.2, -7491.9]
+end_at = [-6086.4, -7693.9]
+curbs = [4.19, -4.19]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = []
+ride = [-2.49, -2.49]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Colborne Lodge Drive", "Ellis Avenue"]
+one_way = true
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [0, 0]
+
+[[streets]]
+key = "the_queensway_high_park_4"
+name = "The Queensway"
+start = "Parkside Drive"
+end = "Colborne Lodge Drive"
+start_at = [-5100.7, -7460.2]
+end_at = [-5528.2, -7491.9]
+curbs = [4.19, -4.19]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = []
+ride = [-2.49, -2.49]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Colborne Lodge Drive"]
+one_way = true
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [0, 0]
+
+[[streets]]
+key = "the_queensway_high_park_1"
+name = "The Queensway"
+start = "Ellis Avenue"
+end = "Gardiner Expressway"
+start_at = [-6074.7, -7711.7]
+end_at = [-5820.5, -7606.9]
+curbs = [4.19, -4.19]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = []
+ride = [-2.49, -2.49]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Ellis Avenue"]
+one_way = true
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [0, 0]
+
+[[streets]]
+key = "the_queensway_high_park_3"
+name = "The Queensway"
+start = "Gardiner Expressway"
+end = "Colborne Lodge Drive"
+start_at = [-5635.8, -7538.9]
+end_at = [-5515.3, -7509.2]
+curbs = [5.67, -5.67]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = []
+ride = [-3.97, -3.97]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Colborne Lodge Drive"]
+one_way = true
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [0, 0]
+
+[[streets]]
+key = "high_park"
+name = "High Park Boulevard"
+start = "Centre Road"
+end = "Parkside Drive"
+start_at = [-5435.5, -6979.5]
+end_at = [-5269.9, -6901.3]
+curbs = [3.92, -3.92]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = []
+ride = [-2.22, 2.22]
+numbers_grow = [1, 0]
+speed_limit = 20
+signals_at = ["Parkside Drive"]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [75, 75]
+
+[[streets]]
+key = "colborne_lodge_high_park_3"
+name = "Colborne Lodge Drive"
+start = "Deer Pen Road"
+end = "The Queensway"
+via = [[-5815.4, -7210.1], [-5515.3, -7509.2]]
+along = ["tertiary", "unclassified"]
+curbs = [3.38, -3.38]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.28, count = 2 }
+drive = []
+ride = [-1.68, 1.68]
+numbers_grow = [1, 0]
+speed_limit = 20
+signals_at = ["The Queensway", "The Queensway"]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [6, 0]
+
+[[streets]]
+key = "colborne_lodge_high_park_1"
+name = "Colborne Lodge Drive"
+start = "Centre Road"
+end = "Bloor Street West"
+start_at = [-5956.2, -6830.9]
+end_at = [-6014.8, -5954.2]
+curbs = [4.21, -4.21]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = []
+ride = [-2.51, -2.51]
+numbers_grow = [0, 1]
+speed_limit = 20
+signals_at = ["West Road", "Bloor Street West", "High Park Avenue"]
+one_way = true
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [0, 75]
+
+[[streets]]
+key = "spring_3"
+name = "Spring Road"
+start = "The Queensway"
+end = "Parkside Drive"
+start_at = [-5171.4, -7414.8]
+end_at = [-5219.1, -7338.9]
+curbs = [3.75, -3.75]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = []
+ride = [-2.05, 2.05]
+numbers_grow = [0, 1]
+speed_limit = 20
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [75, 6]
+
+[[streets]]
+key = "west_1"
+name = "West Road"
+start = "Colborne Lodge Drive"
+end = "High Park West"
+start_at = [-6008.2, -5976.0]
+end_at = [-6223.6, -6452.3]
+curbs = [3.58, -3.58]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = []
+ride = [-1.88, -1.88]
+numbers_grow = [0, -1]
+speed_limit = 20
+signals_at = ["Colborne Lodge Drive"]
+one_way = true
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [75, 0]
+
+[[streets]]
+key = "centre"
+name = "Centre Road"
+start = "High Park Boulevard"
+end = "Colborne Lodge Drive"
+start_at = [-5435.5, -6979.5]
+end_at = [-5956.2, -6830.9]
+curbs = [4.59, -4.59]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = []
+ride = [-2.89, -2.89]
+numbers_grow = [-1, 0]
+speed_limit = 20
+one_way = true
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [75, 75]
+
+[[streets]]
+key = "spring_2"
+name = "Spring Road"
+start = "Parkside Drive"
+end = "Parkside Drive"
+start_at = [-5206.6, -7349.4]
+end_at = [-5132.9, -7329.9]
+curbs = [3.63, -3.63]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.53, count = 2 }
+drive = []
+ride = [-1.93, 1.93]
+numbers_grow = [1, 0]
+speed_limit = 20
+signals_at = ["Parkside Drive"]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [0, 75]
+
+[[streets]]
+key = "west_2"
+name = "West Road"
+start = "High Park West"
+end = "Colborne Lodge Drive"
+start_at = [-6223.6, -6452.3]
+end_at = [-5993.2, -6879.1]
+curbs = [4.12, -4.12]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = []
+ride = [-2.42, -2.42]
+numbers_grow = [0, -1]
+speed_limit = 20
+one_way = true
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [0, 75]
+
+[[streets]]
+key = "deer_pen"
+name = "Deer Pen Road"
+start = "Greenhouse Hill Trail"
+end = "Greenhouse Hill Trail"
+via = [[-5489.4, -7112.8], [-5620.1, -7142.0], [-5607.3, -7165.2]]
+along = ["service", "unclassified"]
+curbs = [3.06, -3.06]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.96, count = 2 }
+drive = []
+ride = [-1.36, -1.36]
+numbers_grow = [-1, 0]
+speed_limit = 20
+one_way = true
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [75, 75]
+
+[[streets]]
+key = "colborne_lodge_high_park_2"
+name = "Colborne Lodge Drive"
+start = "Centre Road"
+end = "Deer Pen Road"
+start_at = [-5956.2, -6830.9]
+end_at = [-5815.4, -7210.1]
+curbs = [3.3, -3.3]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.2, count = 2 }
+drive = []
+ride = [-1.6, 1.6]
+numbers_grow = [0, -1]
+speed_limit = 20
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [0, 0]
+
+[[streets]]
+key = "spring_1"
+name = "Spring Road"
+start = "Deer Pen Road"
+end = "Centre Road"
+start_at = [-5449.7, -7083.5]
+end_at = [-5435.5, -6979.5]
+curbs = [3.58, -3.58]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.48, count = 2 }
+drive = []
+ride = [-1.88, 1.88]
+numbers_grow = [0, 1]
+speed_limit = 20
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [75, 75]
+
+[[streets]]
+key = "high_park_path_3"
+name = "High Park path"
+start = "Ellis Park Road"
+end = "Ellis Park Road"
+via = [[-6424.0, -6161.4], [-6401.7, -6265.5]]
+along = ["service"]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = []
+ride = [-1.5, 1.5]
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+reach = 100
+margins = [75, 75]
+
+[[streets]]
+key = "high_park_path_15"
+name = "High Park path"
+start = "Green House Road"
+end = "Greenhouse Hill Trail"
+via = [[-5758.0, -6935.8], [-5646.8, -6995.2]]
+along = ["service"]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = []
+ride = [-1.5, 1.5]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+reach = 100
+margins = [75, 75]
+
+[[streets]]
+key = "allotment"
+name = "Allotment Lane"
+start = "Spring Road"
+end = "Colborne Lodge Drive"
+start_at = [-5767.9, -6638.5]
+end_at = [-5970.9, -6594.2]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = []
+ride = [-1.5, 1.5]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+reach = 100
+margins = [75, 75]
+
+[[streets]]
+key = "howard_park"
+name = "Howard Park Avenue"
+start = "Parkside Drive"
+end = "Parkside Drive"
+start_at = [-5446.6, -6573.7]
+end_at = [-5401.8, -6484.0]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = []
+ride = [-1.5, 1.5]
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+reach = 100
+margins = [75, 75]
+
+[[streets]]
+key = "green_house"
+name = "Green House Road"
+start = "Greenhouse Hill Trail"
+end = "Centre Road"
+start_at = [-5742.8, -6980.2]
+end_at = [-5819.1, -6871.0]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = []
+ride = [-1.5, 1.5]
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+reach = 100
+margins = [75, 75]
+
+[[streets]]
+key = "high_park_path_4"
+name = "High Park path"
+start = "Wendigo Way"
+end = "Ellis Park Road"
+via = [[-6351.8, -6218.5], [-6448.3, -6246.6]]
+along = ["service"]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = []
+ride = [-1.5, 1.5]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+reach = 100
+margins = [75, 75]
+
+[[streets]]
+key = "high_park_path_18"
+name = "High Park path"
+start = "Deer Pen Road"
+end = "Parkside Drive"
+via = [[-5457.3, -7100.9], [-5107.2, -7434.5]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [0, 40]
+
+[[streets]]
+key = "high_park_path_22"
+name = "High Park path"
+start = "Ellis Avenue"
+end = "The Queensway"
+via = [[-6083.5, -7683.9], [-5658.7, -7502.5]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "high_park_path_2"
+name = "High Park path"
+start = "Wendigo Way"
+end = "High Park West"
+via = [[-6380.9, -6120.1], [-6287.4, -6089.4]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "high_park_path_11"
+name = "High Park path"
+start = "West Road"
+end = "Cherry Hill Trail"
+via = [[-6304.2, -6468.1], [-6182.2, -6915.0]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "high_park_path_1"
+name = "High Park path"
+start = "Bloor Street West"
+end = "Spring Road"
+via = [[-5601.8, -5834.2], [-5710.1, -6165.8]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "high_park_path_14"
+name = "High Park path"
+start = "High Park West"
+end = "Cherry Hill Trail"
+via = [[-6270.3, -6767.5], [-6183.3, -6993.2]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "nature"
+name = "Nature Trail"
+start = "The Queensway"
+end = "Colborne Lodge Drive"
+via = [[-5293.5, -7455.2], [-5592.9, -7376.1]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "high_park_path_10"
+name = "High Park path"
+start = "West Road"
+end = "Ellis Park Road"
+via = [[-6226.4, -6438.9], [-6474.4, -6496.2]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "high_park_path_16"
+name = "High Park path"
+start = "Centre Road"
+end = "Deer Pen Road"
+via = [[-5471.7, -6926.7], [-5458.9, -7088.2]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 0]
+
+[[streets]]
+key = "high_park_path_12"
+name = "High Park path"
+start = "High Park West"
+end = "West Road"
+via = [[-6318.7, -6746.3], [-6151.8, -6813.0]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "high_park_path_6"
+name = "High Park path"
+start = "Ellis Park Road"
+end = "West Road"
+via = [[-6410.9, -6431.9], [-6223.0, -6333.7]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "high_park_path_19"
+name = "High Park path"
+start = "Colborne Lodge Drive"
+end = "Nature Trail"
+via = [[-5675.8, -7263.4], [-5451.0, -7345.6]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [0, 40]
+
+[[streets]]
+key = "high_park_path_20"
+name = "High Park path"
+start = "Colborne Lodge Drive"
+end = "The Queensway"
+via = [[-5778.4, -7361.3], [-5757.7, -7542.7]]
+along = ["cycleway", "path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "high_park_path_9"
+name = "High Park path"
+start = "West Road"
+end = "High Park West"
+via = [[-6239.5, -6360.4], [-6361.8, -6550.4]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [0, 40]
+
+[[streets]]
+key = "high_park_path_13"
+name = "High Park path"
+start = "High Park West"
+end = "West Road"
+via = [[-6304.1, -6815.8], [-6166.3, -6751.4]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "high_park_path_21"
+name = "High Park path"
+start = "Colborne Lodge Drive"
+end = "The Queensway"
+via = [[-5525.6, -7480.4], [-5435.3, -7439.7]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "high_park_path_8"
+name = "High Park path"
+start = "West Road"
+end = "High Park West"
+via = [[-6249.4, -6370.8], [-6416.9, -6507.5]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [0, 0]
+
+[[streets]]
+key = "high_park_path_17"
+name = "High Park path"
+start = "Colborne Lodge Drive"
+end = "Deer Pen Road"
+via = [[-5650.7, -7258.9], [-5540.5, -7154.0]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [0, 40]
+
+[[streets]]
+key = "high_park_path_7"
+name = "High Park path"
+start = "High Park West"
+end = "High Park West"
+via = [[-6437.7, -6491.9], [-6367.7, -6377.4]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [0, 40]
+
+[[streets]]
+key = "high_park_path_5"
+name = "High Park path"
+start = "High Park West"
+end = "High Park West"
+via = [[-6323.5, -6414.6], [-6324.1, -6314.7]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+
+# ---- the rides
+
+[[rides]]
+name = "High Park: West Road and Colborne Lodge Drive"
+streets = ["west_1", "west_2", "colborne_lodge_high_park_2", "colborne_lodge_high_park_3"]

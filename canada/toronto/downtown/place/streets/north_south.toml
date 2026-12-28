@@ -1,0 +1,1482 @@
+# Avenue Road, Yonge Street, Mount Pleasant Road and Bayview Avenue, from Lawrence Avenue down to Queen Street.
+# Named in "street_files" of place.toml, whose streets come first. places/README.md explains every field.
+# Widths, sidewalks and lanes were measured on the outlines of the City (pipeline/measure_streets.py) or, for trails and drives, taken from the map. Main streets come first, as those that come first own the ground; trails come last.
+
+# From curb to curb, in metres; of a street in several widths, the one in the middle.
+[road_widths_m]
+"Avenue Road" = 16.5
+"Queen's Park Crescent East" = 12.3
+"Bayview Avenue" = 13.3
+"Queen's Park Crescent West" = 8.0
+"Queen's Park" = 17.2
+"Forest Hill Road" = 8.7
+"Lonsdale Road" = 14.2
+"Kilbarry Road" = 7.5
+
+
+[[streets]]
+key = "yonge_north_south_3"
+name = "Yonge Street"
+start = "Eglinton Avenue East"
+end = "St Clements Avenue"
+start_at = [-736.7, 86.4]
+end_at = [-853.8, 751.9]
+curbs = [8.28, -8.28]
+sidewalks = [[8.88, 13.24], [-13.42, -8.44]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.58, 6.58]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Roehampton Avenue", "Orchard View Boulevard", "Broadway Avenue", "Montgomery Avenue", "Castlefield Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "yonge_north_south_1"
+name = "Yonge Street"
+start = "Strathgowan Avenue"
+end = "Lawrence Avenue East"
+start_at = [-966.0, 1387.6]
+end_at = [-1084.4, 2102.6]
+curbs = [8.28, -8.28]
+sidewalks = [[8.69, 12.86], [-10.99, -8.91]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.58, 6.58]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Glengrove Avenue East", "Glengrove Avenue West", "Chatsworth Drive", "St Edmund's Drive", "Lawrence Avenue East", "Lawrence Avenue West"]
+margins = [0, 75]
+
+[[streets]]
+key = "avenue_road_11"
+name = "Avenue Road"
+start = "St. Clair Avenue West"
+end = "Poplar Plains Crescent"
+start_at = [-941.6, -2188.8]
+end_at = [-734.2, -2828.9]
+curbs = [9.61, -9.61]
+sidewalks = [[9.77, 11.77], [-12.02, -9.77]]
+lanes = { middle = 0.0, width = 3.15, count = 6 }
+drive = [-1.8, 1.8]
+ride = [-7.91, 7.91]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["St. Clair Avenue West", "Balmoral Avenue", "Edmund Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "avenue_road_13"
+name = "Avenue Road"
+start = "Pears Avenue"
+end = "Yorkville Avenue"
+start_at = [-550.4, -3405.2]
+end_at = [-370.7, -3975.4]
+curbs = [9.64, -9.64]
+sidewalks = [[9.8, 12.05], [-11.63, -9.8]]
+lanes = { middle = 0.0, width = 3.16, count = 6 }
+drive = [-1.8, 1.8]
+ride = [-7.94, 7.94]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Davenport Road", "Yorkville Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "avenue_road_6"
+name = "Avenue Road"
+start = "Kay Gardiner Beltline Trail"
+end = "Eglinton Avenue West"
+start_at = [-1309.5, -942.3]
+end_at = [-1544.7, -195.3]
+curbs = [8.27, -8.27]
+sidewalks = [[8.43, 10.68], [-10.52, -8.43]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.57, 6.57]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Chaplin Crescent", "College View Avenue", "Eglinton Avenue West"]
+margins = [0, 0]
+
+[[streets]]
+key = "avenue_road_4"
+name = "Avenue Road"
+start = "Castlefield Avenue"
+end = "Glencairn Avenue"
+start_at = [-1740.0, 339.9]
+end_at = [-1878.2, 1065.6]
+curbs = [8.11, -8.11]
+sidewalks = [[8.27, 9.79], [-9.65, -8.27]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.41, 6.41]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["St Clements Avenue", "Hillhurst Boulevard", "Lytton Boulevard"]
+margins = [0, 0]
+
+[[streets]]
+key = "avenue_road_1"
+name = "Avenue Road"
+start = "Lawrence Avenue West"
+end = "Lawrence Avenue West"
+via = [[-2166.1, 1762.5], [-2138.8, 1698.0]]
+along = ["secondary"]
+curbs = [5.39, -5.39]
+sidewalks = [[], [-7.21, -5.55]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.69, -3.69]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Lawrence Avenue West"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "queens_park_east"
+name = "Queen's Park Crescent East"
+start = "Queen's Park"
+end = "Queen's Park"
+start_at = [-0.6, -5030.6]
+end_at = [-174.2, -4450.9]
+curbs = [6.14, -6.14]
+sidewalks = [[9.14, 11.47], [-11.16, -8.49]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.44, -4.44]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Wellesley Street West", "St. Joseph Street", "Queen's Park"]
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "university_north_south_3"
+name = "University Avenue"
+start = "Queen Street West"
+end = "Edward Street"
+start_at = [339.8, -6108.2]
+end_at = [175.0, -5619.1]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Armoury Street", "Dundas Street West"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "mount_pleasant_north_south_1"
+name = "Mount Pleasant Road"
+start = "Lawrence Avenue East"
+end = "Glengowan Road"
+start_at = [-685.3, 2215.7]
+end_at = [-486.7, 1578.4]
+curbs = [6.14, -6.14]
+sidewalks = [[6.3, 8.1], [-8.59, -6.31]]
+lanes = { middle = 0.0, width = 2.97, count = 4 }
+drive = [-1.49, 1.49]
+ride = [-4.44, 4.44]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Lawrence Avenue East", "Saint Leonard's Avenue", "Glengowan Road"]
+margins = [75, 0]
+
+[[streets]]
+key = "mount_pleasant_north_south_3"
+name = "Mount Pleasant Road"
+start = "Sherwood Avenue"
+end = "Eglinton Avenue East"
+start_at = [-291.1, 981.0]
+end_at = [-82.5, 276.5]
+curbs = [7.05, -7.05]
+sidewalks = [[7.21, 9.43], [-9.65, -7.21]]
+lanes = { middle = 0.0, width = 3.43, count = 4 }
+drive = [-1.71, 1.71]
+ride = [-5.35, 5.35]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Sherwood Avenue", "Erskine Avenue", "Broadway Avenue", "Roehampton Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "mount_pleasant_north_south_5"
+name = "Mount Pleasant Road"
+start = "Glenrose Avenue"
+end = "Carstowe Road"
+start_at = [538.9, -1835.7]
+end_at = [490.3, -2375.0]
+curbs = [8.3, -8.3]
+sidewalks = [[8.46, 10.64], [-10.32, -8.46]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.6, 6.6]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Inglewood Drive"]
+margins = [0, 75]
+
+[[streets]]
+key = "mount_pleasant_north_south_10"
+name = "Mount Pleasant Road"
+start = "Rosedale Valley Road"
+end = "Scarth Road"
+start_at = [850.7, -3700.6]
+end_at = [764.5, -3152.7]
+curbs = [8.29, -8.29]
+sidewalks = [[8.45, 10.56], [-10.6, -8.45]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.59, 6.59]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Elm Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "jarvis_north_south_1"
+name = "Jarvis Street"
+start = "Charles Street East"
+end = "Maitland Place"
+start_at = [835.4, -3997.6]
+end_at = [1006.1, -4524.0]
+curbs = [7.67, -7.67]
+sidewalks = [[7.83, 10.36], [-10.28, -7.83]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.97, 5.97]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Charles Street East", "Mount Pleasant Road", "Ted Rogers Way", "Isabella Street", "Earl Place", "Gloucester Street", "Wellesley Street East", "Maitland Place", "Maitland Street"]
+margins = [75, 0]
+
+[[streets]]
+key = "jarvis_north_south_3"
+name = "Jarvis Street"
+start = "Gerrard Street East"
+end = "Queen Street East"
+start_at = [1178.2, -5050.2]
+end_at = [1398.5, -5771.5]
+curbs = [7.68, -7.68]
+sidewalks = [[8.08, 11.49], [-11.9, -7.84]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.98, 5.98]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Gerrard Street East", "Dundas Street East", "Shuter Street"]
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_16"
+name = "Bayview Avenue"
+start = "Moore Avenue"
+end = "Nesbitt Drive"
+via = [[1411.0, -932.0], [1873.2, -1299.8]]
+along = ["secondary"]
+curbs = [3.69, -3.69]
+sidewalks = [[12.37, 14.76], [-5.77, -3.85]]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.79, -1.79]
+ride = [-1.99, -1.99]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Moore Avenue", "Nesbitt Drive"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_3"
+name = "Bayview Avenue"
+start = "Lawrence Avenue East"
+end = "Dawlish Avenue"
+start_at = [543.3, 2391.5]
+end_at = [733.5, 2070.8]
+curbs = [4.01, -4.01]
+sidewalks = [[], [-14.57, -12.96]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.31, -2.31]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Lawrence Avenue East"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_13"
+name = "Bayview Avenue"
+start = "Parkhurst Boulevard"
+end = "Davisville Avenue"
+start_at = [1040.0, 306.5]
+end_at = [1227.8, -321.1]
+curbs = [6.98, -6.98]
+sidewalks = [[7.14, 13.13], [-12.83, -7.14]]
+lanes = { middle = 0.0, width = 3.39, count = 4 }
+drive = [-1.69, 1.69]
+ride = [-5.28, 5.28]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Fleming Crescent", "Manor Road East", "Millwood Road", "Davisville Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_9"
+name = "Bayview Avenue"
+start = "Kilgour Road"
+end = "Roehampton Avenue"
+start_at = [876.8, 1198.6]
+end_at = [953.0, 678.2]
+curbs = [8.44, -8.44]
+sidewalks = [[8.6, 10.68], [-11.9, -10.29]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.74, 6.74]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Kilgour Road", "Broadway Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_25"
+name = "Bayview Avenue"
+start = "Bloor Street East"
+end = "Rosedale Valley Road"
+start_at = [2043.8, -3407.5]
+end_at = [2417.7, -3937.2]
+curbs = [6.77, -6.77]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.29, count = 4 }
+drive = [-1.64, 1.64]
+ride = [-5.07, 5.07]
+numbers_grow = [0, -1]
+speed_limit = 60
+is_main = true
+signals_at = ["Rosedale Valley Road"]
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "bayview_22"
+name = "Bayview Avenue"
+start = "Bayview Multi-Use Trail"
+end = "The Brickworks Trail"
+start_at = [2127.6, -2022.8]
+end_at = [1924.8, -2541.2]
+curbs = [10.3, -10.3]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-8.6, 8.6]
+numbers_grow = [0, -1]
+speed_limit = 60
+is_main = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "yonge_north_south_2"
+name = "Yonge Street"
+start = "St Clements Avenue"
+end = "Strathgowan Avenue"
+start_at = [-853.8, 751.9]
+end_at = [-966.0, 1387.6]
+curbs = [8.25, -8.25]
+sidewalks = [[8.82, 12.84], [-13.29, -8.52]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.55, 6.55]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Sherwood Avenue", "Briar Hill Avenue", "Lytton Boulevard", "Blythwood Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "avenue_road_10"
+name = "Avenue Road"
+start = "Lonsdale Road"
+end = "St. Clair Avenue West"
+start_at = [-1077.8, -1725.3]
+end_at = [-941.6, -2188.8]
+curbs = [7.58, -7.58]
+sidewalks = [[10.45, 11.94], [-12.77, -11.34]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.88, 5.88]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Lonsdale Road", "Heath Street West", "St. Clair Avenue West", "St. Clair Avenue West"]
+margins = [75, 0]
+
+[[streets]]
+key = "avenue_road_12"
+name = "Avenue Road"
+start = "Poplar Plains Crescent"
+end = "Pears Avenue"
+start_at = [-734.2, -2828.9]
+end_at = [-550.4, -3405.2]
+curbs = [9.87, -9.87]
+sidewalks = [[10.1, 12.63], [-11.84, -10.03]]
+lanes = { middle = 0.0, width = 3.24, count = 6 }
+drive = [-1.8, 1.8]
+ride = [-8.17, 8.17]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Cottingham Street", "Dupont Street"]
+margins = [0, 0]
+
+[[streets]]
+key = "avenue_road_14"
+name = "Avenue Road"
+start = "Yorkville Avenue"
+end = "Bloor Street West"
+start_at = [-370.7, -3975.4]
+end_at = [-311.8, -4160.8]
+curbs = [8.2, -8.2]
+sidewalks = [[8.36, 12.61], [-13.83, -8.36]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.5, 6.5]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Yorkville Avenue", "Bloor Street West", "Queen's Park"]
+margins = [0, 75]
+
+[[streets]]
+key = "avenue_road_5"
+name = "Avenue Road"
+start = "Eglinton Avenue West"
+end = "Castlefield Avenue"
+start_at = [-1544.7, -195.3]
+end_at = [-1740.0, 339.9]
+curbs = [8.11, -8.11]
+sidewalks = [[8.27, 9.95], [-10.13, -8.27]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.41, 6.41]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Eglinton Avenue West", "Roselawn Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "avenue_road_3"
+name = "Avenue Road"
+start = "Glencairn Avenue"
+end = "Lawrence Avenue West"
+start_at = [-1878.2, 1065.6]
+end_at = [-2138.8, 1698.0]
+curbs = [8.24, -8.24]
+sidewalks = [[8.4, 10.04], [-11.68, -9.22]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.54, 6.54]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Glengrove Avenue West"]
+margins = [0, 0]
+
+[[streets]]
+key = "queens_park_west"
+name = "Queen's Park Crescent West"
+start = "Queen's Park"
+end = "Queen's Park"
+start_at = [-241.2, -4473.3]
+end_at = [-65.2, -5045.5]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Hoskin Avenue"]
+is_centred = false
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "university_north_south_4"
+name = "University Avenue"
+start = "Edward Street"
+end = "Queen Street West"
+start_at = [151.4, -5626.6]
+end_at = [312.6, -6116.3]
+curbs = [6.87, -6.87]
+sidewalks = [[], [-13.03, -7.03]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-5.17, -5.17]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Dundas Street West", "Armoury Street"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "mount_pleasant_north_south_2"
+name = "Mount Pleasant Road"
+start = "Glengowan Road"
+end = "Sherwood Avenue"
+start_at = [-486.7, 1578.4]
+end_at = [-291.1, 981.0]
+curbs = [7.19, -7.19]
+sidewalks = [[7.35, 9.39], [-9.42, -7.35]]
+lanes = { middle = 0.0, width = 3.49, count = 4 }
+drive = [-1.75, 1.75]
+ride = [-5.49, 5.49]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Glengowan Road", "Blythwood Road", "Sherwood Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "mount_pleasant_north_south_4"
+name = "Mount Pleasant Road"
+start = "Moore Avenue"
+end = "Glenrose Avenue"
+start_at = [408.4, -1405.1]
+end_at = [538.9, -1835.7]
+curbs = [8.39, -8.39]
+sidewalks = [[8.55, 10.78], [-10.71, -8.55]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.69, 6.69]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["St. Clair Avenue East"]
+margins = [0, 0]
+
+[[streets]]
+key = "mount_pleasant_north_south_8"
+name = "Mount Pleasant Road"
+start = "Scarth Road"
+end = "Roxborough Drive"
+via = [[764.5, -3152.7], [706.3, -2940.3], [612.1, -2811.4]]
+along = ["secondary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "mount_pleasant_north_south_15"
+name = "Mount Pleasant Road"
+start = "Jarvis Street"
+end = "Huntley Street"
+start_at = [862.9, -4082.8]
+end_at = [865.5, -3905.5]
+curbs = [3.46, -3.46]
+sidewalks = [[], [-7.44, -3.62]]
+lanes = { middle = 0.0, width = 3.36, count = 2 }
+drive = [-1.68, -1.68]
+ride = [-1.76, -1.76]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+one_way = true
+margins = [75, 0]
+
+[[streets]]
+key = "jarvis_north_south_2"
+name = "Jarvis Street"
+start = "Maitland Place"
+end = "Gerrard Street East"
+start_at = [1006.1, -4524.0]
+end_at = [1178.2, -5050.2]
+curbs = [7.64, -7.64]
+sidewalks = [[7.8, 11.33], [-10.29, -7.8]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.94, 5.94]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Maitland Place", "Maitland Street", "Carlton Street", "Gerrard Street East"]
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_4"
+name = "Bayview Avenue"
+start = "Dawlish Avenue"
+end = "Lawrence Avenue East"
+start_at = [733.5, 2070.8]
+end_at = [553.0, 2389.2]
+curbs = [4.09, -4.09]
+sidewalks = [[17.39, 19.15], [-14.1, -12.64]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.39, -2.39]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Lawrence Avenue East"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_20"
+name = "Bayview Avenue"
+start = "Bayview Multi-Use Trail"
+end = "Pottery Road Downhill"
+via = [[2127.6, -2022.8], [2245.9, -1561.8]]
+along = ["secondary"]
+curbs = [4.88, -4.88]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.18, -3.18]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Pottery Road"]
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "bayview_12"
+name = "Bayview Avenue"
+start = "Eglinton Avenue East"
+end = "Parkhurst Boulevard"
+start_at = [981.8, 497.4]
+end_at = [1036.6, 318.0]
+curbs = [6.99, -6.99]
+sidewalks = [[7.15, 8.7], [-8.91, -7.15]]
+lanes = { middle = 0.0, width = 3.39, count = 4 }
+drive = [-1.7, 1.7]
+ride = [-5.29, 5.29]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_14"
+name = "Bayview Avenue"
+start = "Davisville Avenue"
+end = "Moore Avenue"
+start_at = [1227.8, -321.1]
+end_at = [1411.0, -932.0]
+curbs = [7.01, -7.01]
+sidewalks = [[7.84, 9.41], [-8.81, -7.17]]
+lanes = { middle = 0.0, width = 3.4, count = 4 }
+drive = [-1.7, 1.7]
+ride = [-5.31, 5.31]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Davisville Avenue", "McRae Drive", "Merton Street", "Sutherland Drive"]
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_8"
+name = "Bayview Avenue"
+start = "Blythwood Road"
+end = "Kilgour Road"
+start_at = [799.5, 1671.7]
+end_at = [876.8, 1198.6]
+curbs = [8.05, -8.05]
+sidewalks = [[8.21, 9.75], [-10.56, -9.12]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.35, 6.35]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Blythwood Road", "Kilgour Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_23"
+name = "Bayview Avenue"
+start = "Bayview Multi-Use Trail"
+end = "Bayview-Bloor Ramp"
+start_at = [1919.0, -2546.7]
+end_at = [1744.4, -2993.3]
+curbs = [9.62, -9.62]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-7.92, 7.92]
+numbers_grow = [0, -1]
+speed_limit = 60
+is_main = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "bayview_26"
+name = "Bayview Avenue"
+start = "Rosedale Valley Road"
+end = "River Street"
+start_at = [2417.7, -3937.2]
+end_at = [2657.1, -4412.4]
+curbs = [7.03, -7.03]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.41, count = 4 }
+drive = [-1.71, 1.71]
+ride = [-5.33, 5.33]
+numbers_grow = [0, -1]
+speed_limit = 60
+is_main = true
+signals_at = ["Rosedale Valley Road", "River Street"]
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "avenue_road_2"
+name = "Avenue Road"
+start = "Lawrence Avenue West"
+end = "Lawrence Avenue West"
+via = [[-2138.8, 1698.0], [-2153.1, 1762.5]]
+along = ["secondary"]
+curbs = [6.86, -6.86]
+sidewalks = [[], [-8.77, -7.02]]
+lanes = { middle = 0.0, width = 3.33, count = 4 }
+drive = [-1.67, -1.67]
+ride = [-5.16, -5.16]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Lawrence Avenue West"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "queens_park_1"
+name = "Queen's Park"
+start = "Queen's Park Crescent West"
+end = "Avenue Road"
+start_at = [-228.6, -4418.5]
+end_at = [-311.8, -4160.8]
+curbs = [10.35, -10.35]
+sidewalks = [[10.51, 15.39], [-15.1, -10.51]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-8.65, 8.65]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Avenue Road", "Bloor Street West"]
+margins = [0, 75]
+
+[[streets]]
+key = "university_north_south_1"
+name = "University Avenue"
+start = "Edward Street"
+end = "College Street"
+start_at = [175.0, -5619.1]
+end_at = [12.4, -5134.8]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Elm Street", "Gerrard Street West", "College Street", "Queen's Park"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "mount_pleasant_north_south_9"
+name = "Mount Pleasant Road"
+start = "Roxborough Drive"
+end = "Scarth Road"
+via = [[612.1, -2811.4], [764.5, -3152.7]]
+along = ["secondary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [0, -1]
+speed_limit = 50
+is_main = true
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "mount_pleasant_north_south_11"
+name = "Mount Pleasant Road"
+start = "Huntley Street"
+end = "Rosedale Valley Road"
+via = [[876.6, -3835.1], [868.6, -3769.8], [850.7, -3700.6]]
+along = ["secondary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Bloor Street East"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_2"
+name = "Bayview Avenue"
+start = "Lawrence Avenue East"
+end = "Lawrence Avenue East"
+start_at = [553.0, 2389.2]
+end_at = [588.2, 2711.9]
+curbs = [5.84, -4.6] # to the wall on the City's aerial photo; its outline takes in the raised grass behind it, whose height would be carried on over the lane below Lawrence Avenue
+sidewalks = [[17.7, 19.85], [-8.24, -6.0]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.9, -2.9]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Lawrence Avenue East"]
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "bayview_18"
+name = "Bayview Avenue"
+start = "Pottery Road Downhill"
+end = "Nesbitt Drive"
+via = [[2245.9, -1561.8], [1877.1, -1289.5]]
+along = ["secondary"]
+curbs = [4.77, -4.77]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.07, -3.07]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Nesbitt Drive"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_15"
+name = "Bayview Avenue"
+start = "Bayview Heights Drive"
+end = "Moore Avenue"
+via = [[1460.5, -1080.2], [1411.0, -932.0]]
+along = ["secondary"]
+curbs = [4.82, -4.82]
+sidewalks = [[13.23, 15.1], [-7.33, -5.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.12, -3.12]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Moore Avenue"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_7"
+name = "Bayview Avenue"
+start = "Armistice Drive"
+end = "Blythwood Road"
+start_at = [757.4, 1927.0]
+end_at = [799.5, 1671.7]
+curbs = [9.55, -9.55]
+sidewalks = [[9.71, 11.39], [-12.3, -9.71]]
+lanes = { middle = 0.0, width = 3.13, count = 6 }
+drive = [-1.8, 1.8]
+ride = [-7.85, 7.85]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Blythwood Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_10"
+name = "Bayview Avenue"
+start = "Roehampton Avenue"
+end = "Eglinton Avenue East"
+via = [[953.0, 678.2], [960.1, 593.3], [981.8, 497.4]]
+along = ["secondary"]
+curbs = [6.51, -6.51]
+sidewalks = [[18.15, 20.21], [-8.37, -6.67]]
+lanes = { middle = 0.0, width = 3.16, count = 4 }
+drive = [-1.58, -1.58]
+ride = [-4.81, -4.81]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Eglinton Avenue East"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_24"
+name = "Bayview Avenue"
+start = "Bayview-Bloor Ramp"
+end = "Bloor Street East"
+start_at = [1744.4, -2993.3]
+end_at = [2043.8, -3407.5]
+curbs = [8.94, -8.94]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-7.24, 7.24]
+numbers_grow = [0, -1]
+speed_limit = 60
+is_main = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "queens_park_2"
+name = "Queen's Park"
+start = "Queen's Park Crescent East"
+end = "Queen's Park Crescent West"
+start_at = [-174.2, -4450.9]
+end_at = [-228.6, -4418.5]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [-1, 0]
+is_centred = false
+one_way = true
+surface = "asphalt"
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "university_north_south_2"
+name = "University Avenue"
+start = "College Street"
+end = "Edward Street"
+start_at = [-7.4, -5141.0]
+end_at = [151.4, -5626.6]
+curbs = [6.87, -6.87]
+sidewalks = [[], [-12.05, -7.03]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-5.17, -5.17]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["College Street", "Queen's Park", "Gerrard Street West", "Elm Street"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "mount_pleasant_north_south_6"
+name = "Mount Pleasant Road"
+start = "Roxborough Drive"
+end = "Whitehall Road"
+via = [[612.1, -2811.4], [597.7, -2783.6], [509.2, -2438.5]]
+along = ["secondary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [0, 1]
+speed_limit = 60
+is_main = true
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "mount_pleasant_north_south_12"
+name = "Mount Pleasant Road"
+start = "Rosedale Valley Road"
+end = "Huntley Street"
+via = [[850.7, -3700.6], [876.6, -3835.1]]
+along = ["secondary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [0, -1]
+speed_limit = 50
+is_main = true
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_19"
+name = "Bayview Avenue"
+start = "Nesbitt Drive"
+end = "Hampton Park Crescent"
+via = [[1873.2, -1299.8], [2236.9, -1568.9]]
+along = ["secondary"]
+curbs = [4.93, -4.93]
+sidewalks = [[5.09, 6.79], [-6.79, -5.09]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.23, -3.23]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Nesbitt Drive"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_1"
+name = "Bayview Avenue"
+start = "Lawrence Avenue East"
+end = "Lawrence Avenue East"
+start_at = [577.5, 2711.9]
+end_at = [543.3, 2391.5]
+curbs = [5.67, -5.67]
+sidewalks = [[17.89, 20.31], [-7.77, -5.83]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.97, -3.97]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Lawrence Avenue East"]
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "bayview_6"
+name = "Bayview Avenue"
+start = "Armistice Drive"
+end = "Dawlish Avenue"
+via = [[757.4, 1927.0], [758.1, 1957.2], [743.5, 2014.2], [733.5, 2070.8]]
+along = ["secondary"]
+curbs = [5.75, -5.75]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.05, -4.05]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_11"
+name = "Bayview Avenue"
+start = "Eglinton Avenue East"
+end = "Roehampton Avenue"
+via = [[981.8, 497.4], [953.0, 678.2]]
+along = ["secondary"]
+curbs = [5.02, -5.02]
+sidewalks = [[17.3, 20.6], [-7.16, -5.18]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.32, -3.32]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Eglinton Avenue East"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "queens_park_4"
+name = "Queen's Park"
+start = "Queen's Park Crescent West"
+end = "College Street"
+start_at = [-65.2, -5045.5]
+end_at = [-7.4, -5141.0]
+curbs = [6.9, -6.9]
+sidewalks = [[], [-12.23, -7.06]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-5.2, -5.2]
+numbers_grow = [0, -1]
+speed_limit = 40
+is_main = true
+signals_at = ["College Street", "University Avenue"]
+one_way = true
+margins = [75, 0]
+
+[[streets]]
+key = "mount_pleasant_north_south_14"
+name = "Mount Pleasant Road"
+start = "Huntley Street"
+end = "Charles Street East"
+start_at = [865.5, -3905.5]
+end_at = [835.4, -3997.6]
+curbs = [5.75, -5.75]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.05, -4.05]
+numbers_grow = [0, -1]
+speed_limit = 50
+is_main = true
+signals_at = ["Charles Street East", "Jarvis Street", "Ted Rogers Way"]
+is_centred = false
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "mount_pleasant_north_south_7"
+name = "Mount Pleasant Road"
+start = "Whitehall Road"
+end = "Roxborough Drive"
+via = [[509.2, -2438.5], [514.0, -2491.1], [597.7, -2783.6], [612.1, -2811.4]]
+along = ["secondary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [0, -1]
+speed_limit = 60
+is_main = true
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_21"
+name = "Bayview Avenue"
+start = "Hampton Park Crescent"
+end = "Bayview Multi-Use Trail"
+via = [[2236.9, -1568.9], [2127.6, -2022.8]]
+along = ["secondary"]
+curbs = [4.88, -4.88]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.18, -3.18]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Pottery Road"]
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "bayview_17"
+name = "Bayview Avenue"
+start = "Nesbitt Drive"
+end = "Bayview Heights Drive"
+via = [[1877.1, -1289.5], [1460.5, -1080.2]]
+along = ["secondary"]
+curbs = [3.61, -3.61]
+sidewalks = [[12.36, 14.4], [-6.09, -3.77]]
+lanes = { middle = 0.0, width = 3.51, count = 2 }
+drive = [-1.75, -1.75]
+ride = [-1.91, -1.91]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Nesbitt Drive"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_5"
+name = "Bayview Avenue"
+start = "Dawlish Avenue"
+end = "Armistice Drive"
+via = [[733.5, 2070.8], [743.5, 2014.2], [757.4, 1927.0]]
+along = ["secondary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [0, -1]
+speed_limit = 50
+is_main = true
+signals_at = ["Hargrave Lane"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "queens_park_3"
+name = "Queen's Park"
+start = "College Street"
+end = "Queen's Park Crescent East"
+start_at = [12.4, -5134.8]
+end_at = [-0.6, -5030.6]
+curbs = [6.87, -6.87]
+sidewalks = [[], [-9.06, -7.03]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-5.17, -5.17]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["College Street", "University Avenue"]
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "mount_pleasant_north_south_13"
+name = "Mount Pleasant Road"
+start = "Huntley Street"
+end = "Huntley Street"
+start_at = [865.5, -3905.5]
+end_at = [876.6, -3835.1]
+curbs = [8.27, -8.27]
+sidewalks = [[8.43, 10.64], [-10.5, -8.43]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.57, 6.57]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "avenue_road_7"
+name = "Avenue Road"
+start = "Oxton Avenue"
+end = "Hillholm Road"
+start_at = [-1309.5, -942.3]
+end_at = [-1284.2, -1023.5]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "bayview_27"
+name = "Bayview Avenue"
+start = "River Street"
+end = "Bayview Cycle Path"
+start_at = [2657.1, -4412.4]
+end_at = [2682.2, -4518.9]
+curbs = [2.25, -2.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.55, -0.55]
+numbers_grow = [0, -1]
+speed_limit = 40
+signals_at = ["River Street"]
+is_centred = false
+one_way = true
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "bayview_28"
+name = "Bayview Avenue"
+start = "Bayview Cycle Path"
+end = "Lawren Harris Square"
+start_at = [2888.3, -5333.0]
+end_at = [2990.1, -5620.4]
+curbs = [2.25, -2.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.55, -0.55]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Lawren Harris Square"]
+is_centred = false
+one_way = true
+is_main = true
+margins = [75, 75]
+gardens = false
+
+[[streets]]
+key = "forest_hill"
+name = "Forest Hill Road"
+start = "Lonsdale Road"
+end = "Kilbarry Road"
+start_at = [-1220.1, -1768.5]
+end_at = [-1377.2, -1300.4]
+curbs = [4.37, -4.37]
+sidewalks = [[8.0, 9.76], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.67, 2.67]
+numbers_grow = [0, 1]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "avenue_road_9"
+name = "Avenue Road"
+start = "Hillholm Road"
+end = "Kilbarry Road"
+start_at = [-1284.2, -1023.5]
+end_at = [-1215.6, -1251.7]
+curbs = [4.31, -4.31]
+sidewalks = [[8.34, 10.79], [-10.63, -8.32]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "bayview_29"
+name = "Bayview Avenue"
+start = "Lawren Harris Square"
+end = "Bayview Trail"
+start_at = [2978.2, -5656.9]
+end_at = [2976.2, -5754.4]
+curbs = [6.39, -6.39]
+sidewalks = [[6.97, 11.02], [-12.92, -9.87]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-4.69, 4.69]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Lawren Harris Square"]
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "lonsdale"
+name = "Lonsdale Road"
+start = "Avenue Road"
+end = "Forest Hill Road"
+start_at = [-1077.8, -1725.3]
+end_at = [-1220.1, -1768.5]
+curbs = [7.12, -7.12]
+sidewalks = [[7.28, 8.92], [-10.27, -8.62]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-5.42, 5.42]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Avenue Road"]
+margins = [75, 75]
+
+[[streets]]
+key = "avenue_road_8"
+name = "Avenue Road"
+start = "Oxton Avenue"
+end = "Oxton Avenue"
+start_at = [-1284.2, -1023.5]
+end_at = [-1309.5, -942.3]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "kilbarry"
+name = "Kilbarry Road"
+start = "Forest Hill Road"
+end = "Avenue Road"
+start_at = [-1377.2, -1300.4]
+end_at = [-1215.6, -1251.7]
+curbs = [3.74, -3.74]
+sidewalks = [[4.69, 6.15], [-8.08, -6.61]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.04, 2.04]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "bayview_30"
+name = "Bayview Avenue"
+start = "Withrow Street"
+end = "Sixth Street"
+via = [[2754.0, -8273.0], [2783.7, -8171.2]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+
+# ---- the rides
+
+[[rides]]
+name = "Yonge Street: Lawrence Avenue to Queens Quay"
+streets = ["-yonge_north_south_1", "-yonge_north_south_2", "-yonge_north_south_3", "yonge", "yonge_deer_park", "yonge_st_clair", "yonge_summerhill", "yonge_rosedale", "yonge_bloor", "yonge_college", "yonge_downtown", "yonge_harbour"]
+
+[[rides]]
+name = "Avenue Road: Lawrence Avenue to the lake"
+streets = ["-avenue_road_3", "-avenue_road_4", "-avenue_road_5", "-avenue_road_6", "avenue_road_7", "avenue_road_9", "-kilbarry", "-forest_hill", "-lonsdale", "avenue_road_10", "avenue_road_11", "avenue_road_12", "avenue_road_13", "avenue_road_14", "-queens_park_1", "queens_park_west", "queens_park_4", "university_north_south_2", "university_north_south_4", "university_southbound", "university", "front_west", "york"]
+
+[[rides]]
+name = "Mount Pleasant Road and Jarvis Street: Lawrence Avenue to the lake"
+streets = ["mount_pleasant_north_south_1", "mount_pleasant_north_south_2", "mount_pleasant_north_south_3", "mount_pleasant", "mount_pleasant_cemetery", "mount_pleasant_north_south_4", "mount_pleasant_north_south_5", "mount_pleasant_north_south_7", "mount_pleasant_north_south_9", "-mount_pleasant_north_south_10", "mount_pleasant_north_south_12", "-mount_pleasant_north_south_13", "mount_pleasant_north_south_14", "jarvis_north_south_1", "jarvis_north_south_2", "jarvis_north_south_3", "jarvis", "lower_jarvis"]
+
+[[rides]]
+name = "Bayview Avenue: Lawrence Avenue to the Canary District"
+streets = ["bayview_3", "bayview_5", "bayview_7", "bayview_8", "bayview_9", "bayview_10", "bayview_12", "bayview_13", "bayview_14", "bayview_16", "bayview_19", "bayview_21", "bayview_22", "bayview_23", "bayview_24", "bayview_25", "bayview_26", "bayview_27", "-bayview_multi_use_5", "-bayview_multi_use_1b", "bayview_28", "bayview_29", "-front_canary"]

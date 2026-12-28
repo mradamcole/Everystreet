@@ -1,4 +1,6 @@
-# Midtown Toronto: Soudan Avenue from Bayview to Yonge, Yonge Street from Eglinton to the lake, and the waterfront from Bathurst to the Leslie Street Spit.
+# Toronto from the lake to Lawrence Avenue: everything south of Queen Street and The Queensway from Park Lawn Road to Fallingbrook Road, the Toronto Islands, High Park,
+# the trails along the Humber and the Don, Mount Pleasant Cemetery, and the main streets between them and Lawrence Avenue. This file has the streets of
+# midtown, the core of downtown and the Port Lands; "street_files" below names those of the other parts.
 # Read by pipeline/site_config.py and pipeline/streets.py. places/README.md explains how to add a street.
 
 name = "Midtown Toronto"      # shown as the title of the page
@@ -6,6 +8,20 @@ contributor = "mradamcole"    # who made it: a GitHub name or nickname, which gi
 
 # Streets without lot descriptions of their own borrow gardens from this one (the key of a street below).
 gardens_from = "soudan"
+
+# More streets, rides and road widths, one file per part of the city. They count as if they stood at the end of this file, in this order: main streets that cross
+# the whole city come first, as the first street of a list owns the ground where two meet; parks and trails come last.
+street_files = [
+    "streets/north_south.toml",  # Avenue Road, Yonge, Mount Pleasant and Bayview, from Lawrence Avenue down
+    "streets/crosstown.toml",    # Lawrence and Eglinton Avenue, from Scarlett Road to Victoria Park Avenue
+    "streets/downtown.toml",     # south of Queen Street from Bathurst to Leslie Street, what this file does not have
+    "streets/west_shore.toml",   # south of The Queensway and Queen Street, from Park Lawn Road to Bathurst Street
+    "streets/east_shore.toml",   # south of Queen Street, from Leslie Street to Fallingbrook Road
+    "streets/high_park.toml",
+    "streets/islands.toml",      # the Toronto Islands
+    "streets/don_valley.toml",   # the trails from the Port Lands to Edwards Gardens
+    "streets/humber.toml",       # the trail from the lake to Lawrence Avenue
+]
 
 # Shown in the viewer. Every source used for this place has to be credited here.
 attribution = [
@@ -18,9 +34,9 @@ attribution = [
 # Where it goes in the public repository of models, and what the table of its city says about it. Read by pipeline/share_place.py.
 [shared]
 folder = "canada/toronto/downtown"  # <country>/<city>/<unique name>, in small letters, digits and underscores
-covers = "Yonge Street from Eglinton Avenue to Queens Quay, Soudan Avenue from Yonge Street to Bayview Avenue, Mount Pleasant Road from Eglinton Avenue to Davisville Avenue, and the waterfront: Queens Quay from Bathurst Street to Parliament Street, the Distillery and Canary districts, Cherry Street, Unwin Avenue and the Leslie Street Spit"
-authored = 2026-12-24  # when it was made
-notes = "Over 80 landmarks, over 110 free-standing structures and many fronts are described from photos; other fronts are guesses"
+covers = "Every public street, bike lane and path south of Queen Street and The Queensway, from Park Lawn Road to Fallingbrook Road; the Toronto Islands, Tommy Thompson Park, Biidaasige Park, Woodbine Beach, High Park and Mount Pleasant Cemetery; the trails along the Humber and the Don from the lake to Lawrence Avenue; Yonge Street, Avenue Road, Mount Pleasant Road and Bayview Avenue from Lawrence Avenue to the lake; Lawrence and Eglinton Avenue from Scarlett Road to Victoria Park Avenue; Soudan Avenue"
+authored = 2026-12-26  # when it was made
+notes = "Over 780 landmarks and 700 free-standing structures are described, somewhat more than half of them from photos, and so are many fronts; other fronts are guesses"
 
 
 # ---------------------------------------------------------------- where it is
@@ -40,11 +56,21 @@ time_zone = "America/Toronto"
 # Which pieces of the aerial photo, squares of LiDAR and tree records are needed follows from the streets below.
 
 [map]
-file = "midtown_waterfront_osm.json"  # name in data/raw/osm/; choose a new one after changing the area, as files that exist are kept
-# South, west, north and east edge of the area around the streets, in degrees. Several areas may overlap; two small ones spare the map of everything between them.
+file = "lake_to_lawrence_osm.json"  # name in data/raw/toronto-midtown/osm/; choose a new one after changing the area, as files that exist are kept
+# South, west, north and east edge of the area around the streets, in degrees. Several areas may overlap; small ones spare the map of everything between them.
 area = [
-    "43.6380,-79.4020,43.7100,-79.3700",  # Yonge, Soudan and Mount Pleasant
-    "43.6080,-79.4020,43.6560,-79.3150",  # the waterfront from Bathurst to the Leslie Street Spit
+    "43.6380,-79.4250,43.7320,-79.3700",  # Yonge, Avenue Road, Mount Pleasant and Soudan, from downtown to Lawrence Avenue
+    "43.6080,-79.4120,43.6560,-79.3150",  # downtown, the Port Lands, the Toronto Islands and the waterfront from Bathurst to the Leslie Street Spit
+    "43.6150,-79.4980,43.6570,-79.4020",  # the western shore up to Queen Street and The Queensway, from Park Lawn Road
+    "43.6280,-79.5150,43.6620,-79.4450",  # High Park and the lower Humber
+    "43.6560,-79.5300,43.7080,-79.4850",  # the Humber up to Lawrence Avenue
+    "43.6780,-79.5300,43.7130,-79.4800",  # Eglinton and Lawrence Avenue from Scarlett Road, in four steps as both climb to the north-east
+    "43.6820,-79.4850,43.7210,-79.4450",
+    "43.6900,-79.4500,43.7290,-79.4100",
+    "43.7120,-79.3500,43.7520,-79.2950",  # up to Victoria Park Avenue
+    "43.6480,-79.3750,43.7420,-79.3250",  # Bayview Avenue and the valley of the Don
+    "43.6500,-79.3500,43.6730,-79.3100",  # the eastern shore up to Queen Street
+    "43.6580,-79.3200,43.6820,-79.2700",  # the Beaches as far as Fallingbrook Road
 ]
 
 # The aerial photo comes in pieces, numbered eastwards and northwards from one corner.
@@ -58,8 +84,94 @@ leaves = true               # taken in summer: ground that is not green is paved
 
 # What the ground is where it is neither paved nor mown (pipeline/land_cover.py). Boxes are west, south, east and north edge in metres from the origin above.
 [land_cover]
-rubble_shores = [[3800, -10300, 5712, -7700], [5560, -7700, 5715, -6590]]  # shores made of broken concrete and brick, which the map does not tell: the Leslie Street Spit
-bare_ground = [[2690, -7055, 2960, -6690], [3130, -6975, 3230, -6810]]  # building sites that the map says nothing of, or where it already shows the park to come, seen in the aerial photo of 2025: the west of Ookwemin Minising (Villiers Island) and the bank across the river
+# shores made of broken concrete and brick, which the map does not tell: the Leslie Street Spit
+rubble_shores = [
+    [3800, -10300, 5712, -7700],
+    [5560, -7700, 5715, -6590],
+    [3440, -6240, 3625, -6072],  # the mouth of the Don between Lake Shore Boulevard and the Commissioners Street bridge: both banks and the point of the island are faced with large blocks of grey stone
+    [3500, -6345, 3625, -6240],  # the same banks further south, up to the bridge
+    [3205, -6835, 3245, -6800],  # stone bank and tip of the wetland wall beside the western footbridge
+    [5505, -7700, 5560, -7440],  # the lake side of the Leslie Street Spit, which lies west of the box that is already there
+    [-6620, -8645, -6415, -8410],  # Shore below Palace Pier and round Sheldon Lookout to the arch bridge: large blocks of pale armour stone
+    [-6705, -8700, -6665, -8665],  # Stone headland in Humber Bay Shores Park
+    [-6785, -8790, -6722, -8745],  # Stone headland in Humber Bay Shores Park
+    [-6860, -9060, -6775, -8885],  # Headland and stone-faced shore along Marine Parade Drive
+    [-7145, -10610, -6870, -10030],  # Lake side of Humber Bay Park West: broken concrete and stone
+    [-6870, -10030, -6690, -9915],  # Its eastern arm
+    [-5185, -7750, -5045, -7705],  # Bank of pale stone below the Gus Ryder pool at Sunnyside
+    [-4700, -7845, -4580, -7805],  # Bank of pale stone west of the Palais Royale
+    [3338, -8475, 3374, -8275],  # Rocks at the south end of the wall of the Eastern Gap, beside Ward's Island Beach
+    [2721, -8248, 2752, -8236],  # Rocks on the north side of the Ward's Island ferry dock
+    [2743, -8292, 2752, -8270],  # Large stones before the Waiting Shed
+    [2747, -8358, 2756, -8322],  # Rocks along the shore south of the Ward's Island dock
+    [-4310, -8155, -4095, -8045],  # Western breakwater off the Boulevard Club, heaped with boulders on the lake side
+    [-3802, -8425, -3765, -8325],  # Boulder breakwater south of the concrete one; the straight concrete breakwaters are left out
+    [-3800, -8500, -3570, -8395],  # The same boulder breakwater off Marilyn Bell Park
+    [-3580, -8680, -3200, -8490],  # The same, further east
+    [-3235, -8680, -3155, -8575],  # Its northern arm
+    [-2720, -8645, -2505, -8590],  # Boulder dam from the breakwater to the West Island of Ontario Place
+    [-2535, -8700, -2480, -8600],  # Western shore of the West Island, blocks of stone
+    [-2330, -8552, -2200, -8478],  # Stone bank below the building site on the mainland of Ontario Place
+    [-1762, -8556, -1697, -8518],  # Stone bank of the lagoon on the East Island
+    [-1540, -8720, -1500, -8560],  # Large blocks along the eastern shore of Trillium Park
+    [-1530, -8562, -1470, -8530],  # The same around the small bay
+    [-1500, -8545, -1430, -8370],  # The same in the north-east of the park
+    [-1715, -8785, -1540, -8700],  # The same along the southern shore
+]
+# building sites that the map says nothing of, or where it already shows the park to come, seen in the aerial photo of 2025: the west of Ookwemin Minising (Villiers Island) and the bank across the river
+bare_ground = [
+    [2690, -7055, 2960, -6690],
+    [3130, -6975, 3230, -6810],
+    [3185, -6560, 3480, -6440],  # building ground between Munition Street, Commissioners Street and the river, 2025: soil and gravel
+    [3190, -6440, 3425, -6290],  # the same, up to the Keating Channel; further east it is meadow
+    [3400, -6170, 3480, -6120],  # bank of the Keating Channel with machines and stone
+    [3520, -6300, 3660, -6060],  # building site of the new Don Roadway beside the river
+    [3650, -6260, 3800, -6120],  # graded soil between Don Roadway, Villiers and Commissioners Street
+    [3340, -6930, 3720, -6700],  # building ground between the river park and the Ship Channel, with heaps and machines
+    [3500, -7180, 4040, -6740],  # the salt yard on the south side of the Ship Channel: a concrete quay, white with salt
+    [4040, -6860, 4300, -6560],  # the soil works on the south side of the Ship Channel
+    [4250, -6240, 4600, -5900],  # empty industrial ground at the turning basin: gravel and sand
+    [4860, -5880, 5100, -5700],  # yard of the concrete works at the turning basin: broken concrete, sand and gravel
+    [5120, -5960, 5320, -5790],  # yard for crushed stone on the south side of the slip
+    [4650, -5560, 4790, -5330],  # empty site east of the film studio on Commissioners Street, concrete slabs and gravel
+    [3080, -7250, 3270, -7080],  # the closed golf range on Polson Street: white sand with three small greens
+    [2975, -7300, 3110, -7215],  # sand courts for beach volleyball on Polson Pier
+    [-5350, -7066, -5328, -7042],  # Wood chips below the older, western part of the Jamie Bell Adventure Playground in High Park; the map has a lawn there.
+    [-5328, -7054, -5304, -7037],  # Wood chips around the castle of the Jamie Bell Adventure Playground. Two boxes, because the picket fence south of it runs aslant.
+    [-5870, -7775, -5800, -7722],  # Dirt jumps of the bike park between Gardiner Expressway and Lake Shore Boulevard, western part
+    [-5800, -7735, -5765, -7698],  # The same, eastern part
+    [-4640, -7746, -4545, -7701],  # Car park of white gravel west of the footbridge at the Palais Royale
+    [-4535, -7747, -4474, -7715],  # The same, east of the footbridge
+    [-7500, -9200, -7455, -9080],  # Cleared factory ground at Park Lawn Road: soil and broken concrete
+    [-7455, -9205, -7415, -9105],  # The same, further east
+    [-7290, -9300, -7215, -9205],  # Building site at Lake Shore Boulevard and Park Lawn Road: soil around a pit
+    [418, -9368, 448, -9195],  # Gravel boat yard of the Island Yacht Club
+    [2762, -8342, 2776, -8316],  # Gravel yard beside Cibola Avenue
+    [-1398, -7331, -1236, -7299],  # Yard between the railway and the Wellington Destructor, beside Garrison Crossing: pale gravel, heaps and rows of concrete blocks, with weeds, in the City's 2025 aerial photo
+    [-2325, -8547, -2100, -8440],  # Mainland of Ontario Place south of Lake Shore Boulevard: soil heaps and tracks of machines behind a fence in the 2025 aerial photo
+    [-2100, -8490, -1900, -8425],  # The same building site further east: gravel, machines, stacked steel
+    [-1822, -8462, -1655, -8387],  # Building site between the parking lot and the lagoon of Ontario Place: pale gravel, trench, stacked pipes
+    [-1735, -8395, -1600, -8362],  # Eastern part of the same site
+    [-1842, -8382, -1797, -8342],  # Foundations of a new small building beside Remembrance Drive
+    [-1790, -8695, -1645, -8540],  # East Island of Ontario Place: white gravel, sheet piles, machines in 2025
+    [-1645, -8600, -1566, -8480],  # North-eastern part of the East Island, the same site
+    [-1574, -8500, -1547, -8455],  # Site road beside Trillium Park
+    [-2505, -8775, -2262, -8575],  # West Island of Ontario Place: cleared of all trees and levelled in 2025; south of y -8695 the photo is missing
+    [-2280, -8700, -2252, -8645],  # Neck of land west of the pods, gravel
+    [-2560, -7905, -2480, -7865],  # Works of the Ontario Line and the railway corridor south of Liberty Village
+    [-2480, -7885, -2400, -7835],  # The same works further east
+    [-2400, -7840, -2318, -7735],  # Pit of the Ontario Line's Exhibition station, open in 2025, with the yard around it
+    [-2320, -7805, -2230, -7755],  # Works north of Exhibition station
+    [-2230, -7765, -2120, -7725],  # The same works further east
+    [2935, -910, 2985, -800],  # Ontario Line works beside the Lower Don Trail south-west of the Leaside bridge: graded gravel and soil without plants in the 2025 photo
+    [2985, -885, 3015, -812],  # The same works, middle part, 2025 photo
+    [3015, -865, 3060, -828],  # The same works, eastern part, 2025 photo
+    [2838, -882, 2910, -852],  # The same works, small site further west, 2025 photo
+    [2972, -976, 3035, -935],  # Works on the other side of the Parkway, western part, 2025 photo
+    [3035, -1018, 3080, -912],  # The same, eastern part, 2025 photo
+    [4035, 745, 4215, 808],  # Ontario Line works in E.T. Seton Park south of the archery field, 2025 photo: two foundation pits, trailers and gravel
+    [4165, 808, 4225, 880],  # The same works east of the archery field, 2025 photo
+]
 waterfront = [[-900, -10800, 6600, -5300]]     # trees that nobody recorded are cottonwoods, poplars and willows in the wild places here, not those of midtown gardens
 
 
@@ -68,7 +180,8 @@ waterfront = [[-900, -10800, 6600, -5300]]     # trees that nobody recorded are 
 lidar = "toronto"           # heights of ground, buildings and trees
 photo = "toronto"           # the aerial photo
 surfaces = "toronto"        # outlines of roads and sidewalks
-points = "toronto"          # hydrants, manholes, valves and litter bins
+points = "toronto"          # hydrants, manholes, valves, litter bins, transit shelters, benches, bicycle stands and pillars with maps
+patios = "toronto"          # cafes and restaurants that may serve outside
 poles = "toronto"           # poles with street lights, signals and wires
 trees = "toronto"           # species and trunks of street trees
 blocks = "toronto"          # simple shapes of the buildings further around
@@ -107,6 +220,53 @@ level = -83.25
 "Leslie Street" = 7.1
 "Mill Street" = 10.1
 "Lake Shore Boulevard East" = 11.6  # each direction
+# Downtown and the Port Lands, measured like the streets below. Of a street in several widths, the one in the middle; of one whose directions are mapped apart, one direction.
+"Front Street West" = 10.9
+"Bay Street" = 18.6
+"University Avenue" = 16.0
+"Queen Street West" = 13.1
+"Queen Street East" = 12.9
+"King Street West" = 12.7
+"King Street East" = 12.9
+"Spadina Avenue" = 10.7
+"Richmond Street West" = 12.0
+"Richmond Street East" = 12.9
+"Adelaide Street West" = 12.4
+"Adelaide Street East" = 13.5
+"Wellington Street West" = 13.5
+"Wellington Street East" = 13.6
+"York Street" = 13.2
+"Church Street" = 12.9
+"Jarvis Street" = 13.2
+"Lower Jarvis Street" = 14.1
+"Lower Simcoe Street" = 16.9
+"Simcoe Street" = 12.3
+"John Street" = 12.1
+"Peter Street" = 14.2
+"Blue Jays Way" = 13.4
+"Bremner Boulevard" = 10.9
+"Lake Shore Boulevard West" = 12.0
+"Harbour Street" = 12.3
+"Victoria Street" = 11.0
+"The Esplanade" = 10.8
+"Scott Street" = 12.1
+"Rees Street" = 16.7
+"Duncan Street" = 14.1
+"Lombard Street" = 11.1
+"Market Street" = 6.0
+"Widmer Street" = 7.1
+"Mercer Street" = 7.4
+"Commissioners Street" = 18.3
+"Don Roadway" = 13.4
+"Bouchette Street" = 14.1
+"Logan Avenue" = 16.5
+"Carlaw Avenue" = 14.1
+"Basin Street" = 14.0
+"Polson Street" = 12.8
+"Munition Street" = 16.6
+"Saulter Street South" = 16.5
+"Regatta Road" = 8.1
+"Villiers Street" = 15.1
 
 # Distances across a street are in metres from its centreline: positive to the left of the way from start to end, negative
 # to the right. Fields that are left out have the default given in the Street class in pipeline/streets.py.
@@ -188,6 +348,7 @@ end = "Shaftesbury Avenue"
 curbs = [6.45, -6.45]
 sidewalks = [[6.61, 10.75], [-10.75, -6.61]]
 lanes = { middle = 0.0, width = 3.1, count = 4 }
+green = [[193, 204, "right"], [237, 259, "left"]]  # bicycle lanes painted green at St Clair Avenue, read off the 2025 photo
 drive = [-1.55, 1.55]
 ride = [-4.75, 4.75]
 numbers_grow = [0, 1]
@@ -220,6 +381,7 @@ end = "Bloor Street East"
 curbs = [6.5, -6.5]
 sidewalks = [[6.66, 10.1], [-10.1, -6.66]]
 lanes = { middle = 0.0, width = 3.1, count = 4 }
+green = [[350, 360, "left"], [360, 386, "right"]]  # bicycle lanes painted green, read off the 2025 photo
 drive = [-1.55, 1.55]
 ride = [-4.8, 4.8]
 numbers_grow = [0, 1]
@@ -337,6 +499,9 @@ end = "Robertson Crescent"
 end_at = [430, -7417]
 curbs = [4.8, -4.8]
 sidewalks = [[4.96, 11.1], [-24.6, -18.4]]
+# Pink granite on both sides of the road and the tracks, read off the 2025 photo: from, to along the street, and between which distances to its left.
+# Roads, tracks, buildings and the bicycle path are left out of it by themselves.
+granite = [[22, 140, 3, 9.6], [140, 170, 3, 11], [170, 230, 3, 7.5], [228, 262, 3, 14], [262, 534, 3, 11.5], [0, 168, -11.5, -25], [168, 230, -11.5, -23.5], [230, 360, -11.5, -27], [360, 534, -11.5, -25.5]]
 lanes = { middle = 0.0, width = 3.4, count = 2 }
 drive = [-1.7, 1.7]
 ride = [-15.9, -14.5]
@@ -669,6 +834,7 @@ sidewalks = [[7.72, 9.19], [-9.49, -7.97]]
 lanes = { middle = 0.0, width = 3.3, count = 2 }
 drive = [-1.65, 1.65]
 ride = [-2.06, 2.06]
+one_way = true
 numbers_grow = [0, 1]
 margins = [0, 0]
 gardens = false
@@ -807,6 +973,7 @@ sidewalks = [[6.48, 10.56], [-10.56, -7.39]]
 lanes = { middle = 0.0, width = 3.3, count = 2 }
 drive = [-1.65, 1.65]
 ride = [-3.07, 3.07]
+one_way = true
 numbers_grow = [0, 1]
 speed_limit = 30
 margins = [0, 0]
@@ -857,7 +1024,7 @@ end_at = [4875, -8727]
 curbs = [3.3, -3.3]
 sidewalks = [[], []]
 lanes = { middle = 0.0, width = 3.4, count = 2 }
-drive = [-1.7, 1.7]
+drive = []                  # closed to private cars from Unwin Avenue on: motor_vehicle=private on the map
 ride = [-1.6, 1.6]
 numbers_grow = [0, 1]
 margins = [75, 20]
@@ -903,7 +1070,1887 @@ speed_limit = 30
 surface = "asphalt"
 gardens = false
 
+[[streets]]                 # around the foot of the hill with the lighthouse; "The Point" on the map. It begins and ends where the road does, so a ride can go around and then up
+key = "spit_loop"
+name = "The Point"
+start = "Tommy Thompson Park Road"
+end = "Tommy Thompson Park Road"
+via = [[3925.5, -9978.3], [3868.0, -10210.3], [3905.7, -10249.8], [3944.6, -10123.0], [3930.8, -9962.3], [3925.5, -9978.3]]
+along = ["path", "unclassified"]
+curbs = [1.5, -1.5]         # 2.7 to 3.5 m wide on the City's aerial photo
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [0, 0]
+reach = 80                  # to the water behind the southern bend, where the sections of the road end
+
+[[streets]]                 # up the ridge to the fence of the lighthouse: 8 m higher over 220 m, under trees
+key = "spit_climb"
+name = "Lighthouse Climb"
+start = "Tommy Thompson Park Road"
+end = "the lighthouse"
+via = [[3925.5, -9978.3], [3903.6, -10170.2], [3902.8, -10192.0]]
+along = ["path", "footway"]
+curbs = [0.95, -0.95]       # 1.7 to 1.9 m wide on the City's aerial photo
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 0.9, count = 2 }
+drive = []
+ride = [-0.45, 0.45]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [0, 0]
+
 # ---- end of the waterfront
+
+
+# ---- downtown: from Spadina to Jarvis, and from Queen Street to the waterfront
+# Measured on the City's road outlines (pipeline/measure_streets.py) unless a comment says otherwise. Where the map draws the two directions of a street as lines of their own,
+# with streetcars, trees or a square between them, each direction is a one-way street here, as Lake Shore Boulevard East already is.
+
+[[streets]]                 # past the convention centre; reaches over the railway to the CN Tower
+key = "front_west"
+name = "Front Street West"
+start = "Spadina Avenue"
+end = "University Avenue"
+end_at = [688, -6741]
+curbs = [8.52, -8.52]
+sidewalks = [[8.68, 12.3], [-13.88, -8.91]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.82, 6.82]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Spadina Avenue", "Spadina Avenue", "Blue Jays Way", "John Street", "Lower Simcoe Street", "Simcoe Street", "University Avenue", "York Street"]
+margins = [75, 0]
+is_main = true
+reach = [75, 215]
+
+[[streets]]                 # in front of Union Station; a square for people on foot lies between the two directions
+key = "front_union_eastbound"
+name = "Front Street West"
+start = "University Avenue"
+end = "Bay Street"
+start_at = [686, -6741]
+end_at = [950, -6661]
+curbs = [2.08, -2.08]
+sidewalks = [[10.14, 17.38], [-13.62, -3.96]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.38, -0.38]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Bay Street"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]                 # ends just before both directions meet, as the map joins them into one ring
+key = "front_union_westbound"
+name = "Front Street West"
+start = "Bay Street"
+end = "University Avenue"
+start_at = [947, -6654]
+end_at = [699, -6732]
+curbs = [2.42, -2.42]
+sidewalks = [[12.6, 21.13], [-10.11, -4.18]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.72, -0.72]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Bay Street"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]
+key = "front_yonge"
+name = "Front Street West"
+start = "Bay Street"
+end = "Yonge Street"
+start_at = [949, -6661]
+end_at = [1121, -6559]
+curbs = [11.07, -11.07]
+sidewalks = [[11.23, 18.73], [-15.4, -11.23]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-9.37, 9.37]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Bay Street", "Front Street East", "Yonge Street"]
+margins = [0, 75]
+is_main = true
+reach = [75, 130]
+
+[[streets]]
+key = "front_east"
+name = "Front Street East"
+start = "Yonge Street"
+end = "Church Street"
+curbs = [6.07, -6.07]
+sidewalks = [[6.23, 14.3], [-9.4, -6.23]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.37, -4.37]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Front Street West", "Yonge Street", "Scott Street", "Church Street"]
+one_way = true
+margins = [75, 0]
+is_main = true
+
+[[streets]]
+key = "front_market_eastbound"
+name = "Front Street East"
+start = "Church Street"
+end = "Jarvis Street"
+start_at = [1373, -6380]
+end_at = [1562, -6271]
+curbs = [4.44, -4.44]
+sidewalks = [[16.85, 22.96], [-9.25, -4.6]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.74, -2.74]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Church Street", "Lower Jarvis Street"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]
+key = "front_market_westbound"
+name = "Front Street East"
+start = "Jarvis Street"
+end = "Church Street"
+start_at = [1557, -6262]
+end_at = [1366, -6359]
+curbs = [4.44, -4.44]
+sidewalks = [[16.92, 22.1], [-10.51, -4.6]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.74, -2.74]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Church Street", "Wellington Street East"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]
+key = "bay_street"
+name = "Bay Street"
+start = "Queen Street West"
+end = "Front Street West"
+end_at = [947, -6654]
+curbs = [6.45, -6.45]
+sidewalks = [[6.61, 10.49], [-10.62, -6.61]]
+lanes = { middle = 0.0, width = 3.13, count = 4 }
+drive = [-1.56, 1.56]
+ride = [-4.75, 4.75]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Queen Street West", "Richmond Street West", "Adelaide Street West", "King Street West", "Wellington Street West", "Front Street West"]
+margins = [75, 0]
+is_main = true
+
+[[streets]]                 # under the railway beside Union Station
+key = "bay_union"
+name = "Bay Street"
+start = "Front Street West"
+end = "the railway"
+start_at = [949, -6661]
+end_at = [1026, -6895]
+curbs = [9.32, -9.32]
+sidewalks = [[10.19, 12.68], [-12.74, -9.48]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-7.62, 7.62]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Front Street West"]
+margins = [0, 0]
+is_main = true
+
+[[streets]]
+key = "bay_harbour"
+name = "Bay Street"
+start = "the railway"
+end = "Queens Quay West"
+start_at = [1026, -6895]
+curbs = [9.66, -9.66]
+sidewalks = [[9.82, 14.82], [-14.34, -9.82]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-7.96, 7.96]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Lake Shore Boulevard West", "Harbour Street", "Harbour Square", "Queens Quay West"]
+margins = [0, 75]
+is_main = true
+
+[[streets]]
+key = "university"
+name = "University Avenue"
+start = "Adelaide Street West"
+end = "Front Street West"
+curbs = [10.37, -10.37]
+sidewalks = [[10.53, 15.39], [-15.51, -10.53]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-8.67, 8.67]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Adelaide Street West", "King Street West", "Wellington Street West"]
+margins = [0, 75]
+is_main = true
+
+[[streets]]                 # trees and monuments stand between the two directions
+key = "university_southbound"
+name = "University Avenue"
+start = "Queen Street West"
+end = "Adelaide Street West"
+start_at = [320, -6137]
+end_at = [425, -6349]
+curbs = [7.33, -7.33]
+sidewalks = [[], [-12.32, -7.49]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-5.63, -5.63]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Queen Street West", "Richmond Street West", "Adelaide Street West"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]
+key = "university_northbound"
+name = "University Avenue"
+start = "Adelaide Street West"
+end = "Queen Street West"
+start_at = [425, -6349]
+end_at = [347, -6129]
+curbs = [8.0, -8.0]
+sidewalks = [[], [-12.64, -8.16]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-6.3, -6.3]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Adelaide Street West", "Richmond Street West", "Queen Street West"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]
+key = "queen_west_1"
+name = "Queen Street West"
+start = "Spadina Avenue"
+end = "York Street"
+curbs = [6.55, -6.55]
+sidewalks = [[6.71, 10.64], [-10.38, -6.71]]
+lanes = { middle = 0.0, width = 3.17, count = 4 }
+drive = [-1.59, 1.59]
+ride = [-4.85, 4.85]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Spadina Avenue", "Spadina Avenue", "Peter Street", "Soho Street", "John Street", "McCaul Street", "Duncan Street", "St. Patrick Street", "University Avenue", "University Avenue", "York Street"]
+margins = [75, 0]
+is_main = true
+
+[[streets]]                 # reaches north over Nathan Phillips Square to City Hall
+key = "queen_west_2"
+name = "Queen Street West"
+start = "York Street"
+end = "Bay Street"
+curbs = [8.43, -8.43]
+sidewalks = [[8.59, 17.79], [-12.64, -8.59]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.73, 6.73]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["York Street", "Bay Street"]
+margins = [0, 0]
+is_main = true
+reach = [315, 75]
+
+[[streets]]
+key = "queen_west_3"
+name = "Queen Street West"
+start = "Bay Street"
+end = "Yonge Street"
+curbs = [6.43, -6.43]
+sidewalks = [[6.59, 10.03], [-9.51, -6.59]]
+lanes = { middle = 0.0, width = 3.11, count = 4 }
+drive = [-1.56, 1.56]
+ride = [-4.73, 4.73]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Bay Street", "Yonge Street"]
+margins = [0, 75]
+is_main = true
+
+[[streets]]
+key = "queen_east"
+name = "Queen Street East"
+start = "Yonge Street"
+end = "Jarvis Street"
+curbs = [6.45, -6.45]
+sidewalks = [[6.61, 10.21], [-10.26, -6.61]]
+lanes = { middle = 0.0, width = 3.13, count = 4 }
+drive = [-1.56, 1.56]
+ride = [-4.75, 4.75]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Yonge Street", "Victoria Street", "Church Street", "Jarvis Street"]
+margins = [75, 75]
+is_main = true
+
+[[streets]]
+key = "king_west"
+name = "King Street West"
+start = "Spadina Avenue"
+end = "Yonge Street"
+curbs = [6.34, -6.34]
+sidewalks = [[6.5, 10.77], [-10.6, -6.5]]
+lanes = { middle = 0.0, width = 3.07, count = 4 }
+drive = [-1.54, 1.54]
+ride = [-4.64, 4.64]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Spadina Avenue", "Spadina Avenue", "Blue Jays Way", "Peter Street", "John Street", "Simcoe Street", "University Avenue", "York Street", "Bay Street", "King Street East", "Yonge Street"]
+margins = [75, 75]
+is_main = true
+
+[[streets]]
+key = "king_east"
+name = "King Street East"
+start = "Yonge Street"
+end = "Jarvis Street"
+curbs = [6.44, -6.44]
+sidewalks = [[6.6, 10.1], [-10.19, -6.6]]
+lanes = { middle = 0.0, width = 3.12, count = 4 }
+drive = [-1.56, 1.56]
+ride = [-4.74, 4.74]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["King Street West", "Yonge Street", "Church Street", "Jarvis Street"]
+margins = [75, 75]
+is_main = true
+
+[[streets]]                 # the streetcars run between the two directions
+key = "spadina_southbound"
+name = "Spadina Avenue"
+start = "Queen Street West"
+end = "Lake Shore Boulevard West"
+start_at = [-458, -6383]
+end_at = [-100, -7516]
+curbs = [5.33, -5.33]
+sidewalks = [[], [-9.76, -5.49]]
+lanes = { middle = 0.0, width = 3.45, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.63, -3.63]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Queen Street West", "Richmond Street West", "Adelaide Street West", "King Street West", "Wellington Street West", "Front Street West", "Fort York Boulevard", "Lake Shore Boulevard West", "Lake Shore Boulevard West", "Lower Spadina Avenue"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]
+key = "spadina_northbound_1"
+name = "Spadina Avenue"
+start = "Lake Shore Boulevard West"
+end = "Front Street West"
+start_at = [-85, -7508]
+curbs = [6.76, -6.76]
+sidewalks = [[], [-11.45, -6.92]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-5.06, -5.06]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Lake Shore Boulevard West", "Lower Spadina Avenue", "Lake Shore Boulevard West", "Bremner Boulevard", "Front Street West"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]
+key = "spadina_northbound_2"
+name = "Spadina Avenue"
+start = "Front Street West"
+end = "Adelaide Street West"
+curbs = [5.36, -5.36]
+sidewalks = [[], [-8.23, -5.52]]
+lanes = { middle = 0.0, width = 3.47, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.66, -3.66]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Front Street West", "Clarence Square", "King Street West", "Adelaide Street West"]
+one_way = true
+margins = [0, 0]
+is_main = true
+start_at = [-226, -7038]
+end_at = [-370, -6599]
+
+[[streets]]
+key = "spadina_northbound_3"
+name = "Spadina Avenue"
+start = "Adelaide Street West"
+end = "Queen Street West"
+end_at = [-441, -6377]
+curbs = [3.69, -3.69]
+sidewalks = [[], [-11.18, -3.85]]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.79, -1.79]
+ride = [-1.99, -1.99]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Adelaide Street West", "Richmond Street West", "Queen Street West"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]
+key = "richmond_west_1"
+name = "Richmond Street West"
+start = "Yonge Street"
+end = "Peter Street"
+curbs = [7.03, -7.03]
+sidewalks = [[7.19, 10.17], [-10.61, -7.19]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-5.33, -5.33]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Richmond Street East", "Yonge Street", "Bay Street", "York Street", "University Avenue", "University Avenue", "Simcoe Street", "Duncan Street", "John Street", "Peter Street"]
+one_way = true
+margins = [75, 0]
+is_main = true
+
+[[streets]]
+key = "richmond_west_2"
+name = "Richmond Street West"
+start = "Peter Street"
+end = "Spadina Avenue"
+curbs = [4.98, -4.98]
+sidewalks = [[5.14, 8.24], [-7.48, -5.14]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.28, -3.28]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Peter Street", "Spadina Avenue", "Spadina Avenue"]
+one_way = true
+margins = [0, 75]
+is_main = true
+
+[[streets]]
+key = "richmond_east"
+name = "Richmond Street East"
+start = "Jarvis Street"
+end = "Yonge Street"
+curbs = [6.46, -6.46]
+sidewalks = [[6.62, 10.2], [-10.26, -6.62]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.76, -4.76]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Jarvis Street", "Church Street", "Victoria Street", "Richmond Street West", "Yonge Street"]
+one_way = true
+margins = [75, 75]
+is_main = true
+
+[[streets]]
+key = "adelaide_west"
+name = "Adelaide Street West"
+start = "Spadina Avenue"
+end = "Yonge Street"
+curbs = [6.22, -6.22]
+sidewalks = [[6.38, 10.0], [-10.63, -6.38]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.52, -4.52]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Spadina Avenue", "Spadina Avenue", "Peter Street", "John Street", "Duncan Street", "Simcoe Street", "University Avenue", "York Street", "Sheppard Street", "Bay Street", "Adelaide Street East", "Yonge Street"]
+one_way = true
+margins = [75, 75]
+is_main = true
+
+[[streets]]
+key = "adelaide_east"
+name = "Adelaide Street East"
+start = "Yonge Street"
+end = "Jarvis Street"
+curbs = [6.74, -6.74]
+sidewalks = [[6.9, 10.29], [-10.31, -6.9]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-5.04, -5.04]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Adelaide Street West", "Yonge Street", "Victoria Street", "Church Street", "Jarvis Street"]
+one_way = true
+margins = [75, 75]
+is_main = true
+
+[[streets]]
+key = "wellington_west"
+name = "Wellington Street West"
+start = "Yonge Street"
+end = "Blue Jays Way"
+curbs = [6.45, -6.45]
+sidewalks = [[6.61, 10.15], [-10.42, -6.96]]
+lanes = { middle = 0.0, width = 3.13, count = 4 }
+drive = [-1.56, -1.56]
+ride = [-4.75, -4.75]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Wellington Street East", "Yonge Street", "Bay Street", "York Street", "University Avenue", "Simcoe Street", "John Street", "Blue Jays Way"]
+one_way = true
+margins = [75, 0]
+is_main = true
+
+[[streets]]
+key = "wellington_east"
+name = "Wellington Street East"
+start = "Church Street"
+end = "Yonge Street"
+curbs = [6.81, -6.81]
+sidewalks = [[6.97, 10.01], [-11.11, -6.97]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-5.11, -5.11]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Church Street", "Front Street East", "Wellington Street West", "Yonge Street"]
+one_way = true
+margins = [75, 75]
+is_main = true
+
+[[streets]]
+key = "york_northbound_1"
+name = "York Street"
+start = "Front Street West"
+end = "Wellington Street West"
+curbs = [4.68, -4.68]
+sidewalks = [[4.84, 8.36], [-10.93, -8.26]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.98, -2.98]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Front Street West", "University Avenue", "Wellington Street West"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]
+key = "york_northbound_2"
+name = "York Street"
+start = "Wellington Street West"
+end = "Queen Street West"
+curbs = [6.59, -6.59]
+sidewalks = [[6.75, 10.14], [-10.46, -6.75]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-4.89, -4.89]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Wellington Street West", "King Street West", "Adelaide Street West", "Richmond Street West", "Queen Street West"]
+one_way = true
+margins = [0, 75]
+is_main = true
+
+[[streets]]                 # under the railway; reaches to Scotiabank Arena
+key = "york"
+name = "York Street"
+start = "Front Street West"
+end = "Queens Quay West"
+curbs = [7.83, -7.83]
+sidewalks = [[8.2, 17.11], [-11.91, -7.99]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.13, 6.13]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Front Street West", "University Avenue", "Bremner Boulevard", "Lake Shore Boulevard West", "Harbour Street", "Harbour Square", "Queens Quay West"]
+margins = [0, 75]
+is_main = true
+reach = [150, 75]
+
+[[streets]]
+key = "church"
+name = "Church Street"
+start = "Queen Street East"
+end = "The Esplanade"
+curbs = [6.45, -6.45]
+sidewalks = [[6.61, 10.13], [-10.22, -6.61]]
+lanes = { middle = 0.0, width = 3.12, count = 4 }
+drive = [-1.56, 1.56]
+ride = [-4.75, 4.75]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Queen Street East", "Richmond Street East", "Adelaide Street East", "King Street East", "Front Street East", "Wellington Street East", "Front Street East", "The Esplanade"]
+margins = [75, 75]
+is_main = true
+
+[[streets]]
+key = "jarvis"
+name = "Jarvis Street"
+start = "Queen Street East"
+end = "Front Street East"
+curbs = [6.58, -6.58]
+sidewalks = [[6.74, 10.49], [-9.84, -6.74]]
+lanes = { middle = 0.0, width = 3.19, count = 4 }
+drive = [-1.59, 1.59]
+ride = [-4.88, 4.88]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Queen Street East", "Richmond Street East", "Adelaide Street East", "King Street East", "Front Street East"]
+margins = [75, 75]
+is_main = true
+
+[[streets]]                 # under the railway and the Gardiner Expressway
+key = "lower_jarvis"
+name = "Lower Jarvis Street"
+start = "Front Street East"
+end = "Queens Quay East"
+curbs = [7.03, -7.03]
+sidewalks = [[7.19, 10.31], [-10.37, -7.19]]
+lanes = { middle = 0.0, width = 3.42, count = 4 }
+drive = [-1.71, 1.71]
+ride = [-5.33, 5.33]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Front Street East", "The Esplanade", "Lake Shore Boulevard West", "Lake Shore Boulevard West", "Queens Quay East"]
+margins = [75, 75]
+is_main = true
+reach = [75, 190]
+
+[[streets]]                 # under the railway
+key = "lower_simcoe_1"
+name = "Lower Simcoe Street"
+start = "Front Street West"
+end = "Bremner Boulevard"
+curbs = [7.82, -7.82]
+sidewalks = [[7.98, 13.91], [-12.74, -7.98]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.12, 6.12]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Front Street West", "Simcoe Street", "Bremner Boulevard"]
+margins = [75, 0]
+is_main = true
+reach = 100
+
+[[streets]]                 # under the railway
+key = "lower_simcoe_2"
+name = "Lower Simcoe Street"
+start = "Bremner Boulevard"
+end = "Queens Quay West"
+curbs = [9.11, -9.11]
+sidewalks = [[10.25, 15.24], [-14.07, -9.27]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-7.41, 7.41]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Bremner Boulevard", "Lake Shore Boulevard West", "Harbour Street", "Lake Shore Boulevard West", "Queens Quay West"]
+margins = [0, 75]
+is_main = true
+reach = 100
+
+[[streets]]
+key = "simcoe_1"
+name = "Simcoe Street"
+start = "Queen Street West"
+end = "Wellington Street West"
+curbs = [5.68, -5.68]
+sidewalks = [[5.84, 10.53], [-9.84, -5.84]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.98, -3.98]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Richmond Street West", "Adelaide Street West", "King Street West", "Wellington Street West"]
+one_way = true
+margins = [75, 0]
+is_main = true
+
+[[streets]]
+key = "simcoe_2"
+name = "Simcoe Street"
+start = "Wellington Street West"
+end = "Front Street West"
+curbs = [6.61, -6.61]
+sidewalks = [[6.77, 11.61], [-12.03, -6.77]]
+lanes = { middle = 0.0, width = 3.21, count = 4 }
+drive = [-1.6, 1.6]
+ride = [-4.91, 4.91]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Wellington Street West", "Front Street West", "Lower Simcoe Street"]
+margins = [0, 75]
+is_main = true
+
+[[streets]]
+key = "john_1"
+name = "John Street"
+start = "Queen Street West"
+end = "Adelaide Street West"
+curbs = [5.53, -5.53]
+sidewalks = [[5.69, 8.55], [-9.33, -5.69]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.83, 3.83]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Queen Street West", "Richmond Street West", "Adelaide Street West"]
+margins = [75, 0]
+is_main = true
+
+[[streets]]
+key = "john_2"
+name = "John Street"
+start = "Adelaide Street West"
+end = "Front Street West"
+curbs = [6.53, -6.53]
+sidewalks = [[6.69, 13.14], [-10.85, -6.69]]
+lanes = { middle = 0.0, width = 3.17, count = 4 }
+drive = [-1.58, 1.58]
+ride = [-4.83, 4.83]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Adelaide Street West", "King Street West", "Wellington Street West", "Front Street West"]
+margins = [0, 75]
+is_main = true
+
+[[streets]]
+key = "peter"
+name = "Peter Street"
+start = "Queen Street West"
+end = "King Street West"
+curbs = [7.08, -7.08]
+sidewalks = [[7.24, 10.25], [-9.9, -7.24]]
+lanes = { middle = 0.0, width = 3.44, count = 4 }
+drive = [-1.72, 1.72]
+ride = [-5.38, 5.38]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Queen Street West", "Richmond Street West", "Adelaide Street West", "Blue Jays Way", "King Street West"]
+margins = [75, 75]
+is_main = true
+
+[[streets]]
+key = "blue_jays"
+name = "Blue Jays Way"
+start = "King Street West"
+end = "Bremner Boulevard"
+end_at = [-177, -7195]
+curbs = [6.7, -6.7]
+sidewalks = [[6.86, 10.67], [-10.45, -6.86]]
+lanes = { middle = 0.0, width = 3.25, count = 4 }
+drive = [-1.63, 1.63]
+ride = [-5.0, 5.0]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["King Street West", "Peter Street", "Wellington Street West", "Front Street West"]
+margins = [75, 75]
+is_main = true
+
+[[streets]]
+key = "bremner_eastbound"
+name = "Bremner Boulevard"
+start = "Spadina Avenue"
+end = "Rees Street"
+start_at = [-148, -7283]
+end_at = [272, -7244]
+curbs = [3.45, -3.45]
+sidewalks = [[15.19, 21.07], [-7.94, -4.83]]
+lanes = { middle = 0.0, width = 3.35, count = 2 }
+drive = [-1.68, -1.68]
+ride = [-1.75, -1.75]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Navy Wharf Court", "Van de Water Crescent"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]
+key = "bremner_westbound"
+name = "Bremner Boulevard"
+start = "Rees Street"
+end = "Spadina Avenue"
+start_at = [265, -7238]
+end_at = [-152, -7273]
+curbs = [4.92, -4.92]
+sidewalks = [[14.07, 19.07], [-11.62, -5.08]]
+lanes = { middle = 0.0, width = 3.18, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.22, -3.22]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Van de Water Crescent", "Navy Wharf Court", "Spadina Avenue"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]
+key = "bremner_1"
+name = "Bremner Boulevard"
+start = "Rees Street"
+end = "Lower Simcoe Street"
+curbs = [6.03, -6.03]
+sidewalks = [[6.19, 13.09], [-14.59, -6.19]]
+lanes = { middle = 0.0, width = 2.91, count = 4 }
+drive = [-1.46, 1.46]
+ride = [-4.33, 4.33]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Lower Simcoe Street"]
+margins = [0, 0]
+is_main = true
+
+[[streets]]
+key = "bremner_2"
+name = "Bremner Boulevard"
+start = "Lower Simcoe Street"
+end = "York Street"
+curbs = [9.13, -9.13]
+sidewalks = [[11.38, 13.79], [-13.62, -10.65]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-7.43, 7.43]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Lower Simcoe Street", "York Street"]
+margins = [0, 75]
+is_main = true
+
+[[streets]]                 # beside and under the Gardiner Expressway
+key = "lake_shore_downtown_westbound_1"
+name = "Lake Shore Boulevard West"
+start = "Parliament Street"
+end = "Lower Sherbourne Street"
+start_at = [2390, -6421]
+curbs = [7.85, -7.85]
+sidewalks = [[], [-15.01, -9.89]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-6.15, -6.15]
+numbers_grow = [-1, 0]
+speed_limit = 50
+signals_at = ["Lake Shore Boulevard East", "Parliament Street", "Lower Sherbourne Street"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]                 # beside and under the Gardiner Expressway
+key = "lake_shore_downtown_westbound_2"
+name = "Lake Shore Boulevard West"
+start = "Lower Sherbourne Street"
+end = "Lower Jarvis Street"
+curbs = [8.76, -8.76]
+sidewalks = [[8.92, 10.62], [-10.62, -8.92]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-7.06, -7.06]
+numbers_grow = [-1, 0]
+speed_limit = 50
+signals_at = ["Lower Sherbourne Street", "Lower Jarvis Street"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]                 # beside and under the Gardiner Expressway
+key = "lake_shore_downtown_westbound_3"
+name = "Lake Shore Boulevard West"
+start = "Lower Jarvis Street"
+end = "Yonge Street"
+curbs = [5.98, -5.98]
+sidewalks = [[6.14, 7.84], [-7.84, -6.14]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.28, -4.28]
+numbers_grow = [-1, 0]
+speed_limit = 50
+signals_at = ["Lower Jarvis Street", "Yonge Street"]
+one_way = true
+margins = [0, 0]
+is_main = true
+gardens = false
+
+[[streets]]                 # beside and under the Gardiner Expressway
+key = "lake_shore_downtown_westbound_4"
+name = "Lake Shore Boulevard West"
+start = "Yonge Street"
+end = "Bremner Boulevard"
+curbs = [7.33, -7.33]
+sidewalks = [[7.49, 9.19], [-11.06, -7.49]]
+lanes = { middle = 0.0, width = 3.57, count = 4 }
+drive = [-1.78, -1.78]
+ride = [-5.63, -5.63]
+numbers_grow = [-1, 0]
+speed_limit = 50
+signals_at = ["Yonge Street", "Bay Street"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]                 # beside and under the Gardiner Expressway, up to the bridge that takes it over Spadina Avenue
+key = "lake_shore_downtown_westbound_5"
+name = "Lake Shore Boulevard West"
+start = "Bremner Boulevard"
+end = "the bridge over Spadina Avenue"
+curbs = [5.92, -5.92]
+sidewalks = [[12.92, 21.46], [-17.89, -14.58]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.22, -4.22]
+numbers_grow = [-1, 0]
+speed_limit = 50
+signals_at = ["York Street", "Lower Simcoe Street", "Rees Street", "Spadina Avenue"]
+one_way = true
+margins = [0, 75]
+is_main = true
+end_at = [-70, -7444]
+
+[[streets]]
+key = "lake_shore_rogers"
+name = "Lake Shore Boulevard West"
+start = "Spadina Avenue"
+end = "Lower Simcoe Street"
+start_at = [-75, -7510]
+end_at = [628, -7282]
+curbs = [5.97, -5.97]
+sidewalks = [[6.13, 7.83], [-6.33, -6.13]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.27, -4.27]
+numbers_grow = [1, 0]
+speed_limit = 50
+signals_at = ["Rees Street", "Harbour Street", "Lower Simcoe Street"]
+one_way = true
+margins = [75, 75]
+is_main = true
+
+[[streets]]
+key = "harbour_1"
+name = "Harbour Street"
+start = "Lower Simcoe Street"
+end = "Bay Street"
+start_at = [628, -7282]
+curbs = [6.76, -6.76]
+sidewalks = [[6.95, 12.29], [-13.58, -11.53]]
+lanes = { middle = 0.0, width = 3.28, count = 4 }
+drive = [-1.64, -1.64]
+ride = [-5.06, -5.06]
+numbers_grow = [-1, 0]
+speed_limit = 50
+signals_at = ["Lake Shore Boulevard West", "Lower Simcoe Street", "York Street", "Bay Street"]
+one_way = true
+margins = [75, 0]
+is_main = true
+
+[[streets]]
+key = "harbour_2"
+name = "Harbour Street"
+start = "Bay Street"
+end = "Yonge Street"
+end_at = [1250, -6936]
+curbs = [5.54, -5.54]
+sidewalks = [[7.03, 10.69], [-10.49, -5.7]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.84, -3.84]
+numbers_grow = [-1, 0]
+speed_limit = 50
+signals_at = ["Bay Street", "Yonge Street", "Lake Shore Boulevard West", "Yonge Street"]
+one_way = true
+margins = [0, 75]
+is_main = true
+
+[[streets]]
+key = "lake_shore_jarvis_1"
+name = "Lake Shore Boulevard West"
+start = "Yonge Street"
+end = "Cooper Street"
+start_at = [1250, -6936]
+curbs = [5.88, -5.88]
+sidewalks = [[], [-7.67, -6.04]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-4.18, -4.18]
+numbers_grow = [1, 0]
+speed_limit = 50
+signals_at = ["Harbour Street", "Yonge Street"]
+one_way = true
+margins = [75, 0]
+is_main = true
+
+[[streets]]
+key = "lake_shore_jarvis_2"
+name = "Lake Shore Boulevard West"
+start = "Cooper Street"
+end = "Lower Jarvis Street"
+curbs = [3.8, -3.8]
+sidewalks = [[3.96, 5.66], [-6.16, -4.66]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.1, -2.1]
+numbers_grow = [1, 0]
+speed_limit = 50
+signals_at = ["Lower Jarvis Street"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]
+key = "lake_shore_jarvis_3"
+name = "Lake Shore Boulevard West"
+start = "Lower Jarvis Street"
+end = "Bonnycastle Street"
+curbs = [5.83, -5.83]
+sidewalks = [[5.99, 7.69], [-8.31, -6.83]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.13, -4.13]
+numbers_grow = [1, 0]
+speed_limit = 50
+signals_at = ["Lower Jarvis Street", "Lower Sherbourne Street"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]
+key = "lake_shore_jarvis_4"
+name = "Lake Shore Boulevard West"
+start = "Bonnycastle Street"
+end = "Parliament Street"
+end_at = [2388, -6442]
+curbs = [7.89, -7.89]
+sidewalks = [[8.05, 9.75], []]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-6.19, -6.19]
+numbers_grow = [1, 0]
+speed_limit = 50
+signals_at = ["Lake Shore Boulevard East", "Parliament Street"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]
+key = "victoria"
+name = "Victoria Street"
+start = "Queen Street East"
+end = "Adelaide Street East"
+curbs = [6.45, -6.45]
+sidewalks = [[6.61, 10.6], [-10.48, -6.61]]
+lanes = { middle = 0.0, width = 3.13, count = 4 }
+drive = [-1.56, 1.56]
+ride = [-4.75, 4.75]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Queen Street East", "Richmond Street East", "Adelaide Street East"]
+margins = [75, 0]
+is_main = true
+
+[[streets]]
+key = "victoria_northbound"
+name = "Victoria Street"
+start = "King Street East"
+end = "Adelaide Street East"
+curbs = [4.59, -4.59]
+sidewalks = [[4.75, 7.74], [-7.28, -4.75]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.89, -2.89]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Adelaide Street East"]
+one_way = true
+margins = [75, 0]
+is_main = true
+
+[[streets]]
+key = "esplanade"
+name = "The Esplanade"
+start = "Yonge Street"
+end = "Lower Jarvis Street"
+curbs = [5.42, -5.42]
+sidewalks = [[5.58, 9.4], [-7.31, -5.58]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.72, 3.72]
+numbers_grow = [1, 0]
+speed_limit = 30
+signals_at = ["Yonge Street", "Church Street", "Lower Jarvis Street"]
+margins = [75, 75]
+is_main = true
+
+[[streets]]
+key = "scott"
+name = "Scott Street"
+start = "Colborne Street"
+end = "The Esplanade"
+curbs = [6.03, -6.03]
+sidewalks = [[6.19, 11.06], [-9.28, -6.19]]
+lanes = { middle = 0.0, width = 2.92, count = 4 }
+drive = [-1.46, 1.46]
+ride = [-4.33, 4.33]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Front Street East"]
+margins = [75, 75]
+is_main = true
+
+[[streets]]
+key = "rees"
+name = "Rees Street"
+start = "Bremner Boulevard"
+end = "Queens Quay West"
+curbs = [8.36, -8.36]
+sidewalks = [[8.52, 10.22], [-12.67, -8.52]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.66, 6.66]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Lake Shore Boulevard West", "Lake Shore Boulevard West", "Queens Quay West", "Robertson Crescent"]
+margins = [75, 75]
+is_main = true
+
+[[streets]]
+key = "duncan"
+name = "Duncan Street"
+start = "Queen Street West"
+end = "Pearl Street"
+start_at = [106, -6207]
+end_at = [197, -6499]
+curbs = [7.06, -7.06]
+sidewalks = [[7.22, 10.28], [-9.99, -7.22]]
+lanes = { middle = 0.0, width = 3.43, count = 4 }
+drive = [-1.72, 1.72]
+ride = [-5.36, 5.36]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Queen Street West", "Richmond Street West", "Adelaide Street West"]
+margins = [75, 75]
+is_main = true
+
+[[streets]]
+key = "lombard"
+name = "Lombard Street"
+start = "Victoria Street"
+end = "Jarvis Street"
+curbs = [5.57, -5.57]
+sidewalks = [[5.73, 9.18], [-8.93, -5.73]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.87, 3.87]
+numbers_grow = [1, 0]
+speed_limit = 30
+signals_at = []
+margins = [75, 75]
+is_main = true
+
+[[streets]]
+key = "market"
+name = "Market Street"
+start = "Front Street East"
+end = "The Esplanade"
+curbs = [3.02, -3.02]
+sidewalks = [[3.18, 6.89], [-5.36, -3.18]]
+lanes = { middle = 0.0, width = 2.92, count = 2 }
+drive = [-1.46, 1.46]
+ride = [-1.32, 1.32]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = []
+margins = [75, 75]
+is_main = true
+
+[[streets]]
+key = "clarence"
+name = "Wellington Street West"
+start = "Clarence Square"
+end = "Blue Jays Way"
+start_at = [-168, -6856]
+end_at = [-59, -6822]
+curbs = [7.02, -7.02]
+sidewalks = [[7.18, 10.46], [-8.86, -7.18]]
+lanes = { middle = 0.0, width = 3.41, count = 4 }
+drive = [-1.7, 1.7]
+ride = [-5.32, 5.32]
+numbers_grow = [-1, 0]
+signals_at = ["Blue Jays Way"]
+margins = [75, 0]
+is_main = true
+
+[[streets]]
+key = "widmer_northbound"
+name = "Widmer Street"
+start = "Adelaide Street West"
+end = "Richmond Street West"
+curbs = [2.77, -2.77]
+sidewalks = [[2.93, 4.43], [-5.63, -2.93]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.07, -1.07]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = []
+one_way = true
+margins = [0, 75]
+is_main = true
+
+[[streets]]
+key = "widmer"
+name = "Widmer Street"
+start = "Adelaide Street West"
+end = "King Street West"
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 9.93], [-9.25, -7.71]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = []
+margins = [0, 75]
+is_main = true
+
+[[streets]]
+key = "mercer"
+name = "Mercer Street"
+start = "John Street"
+end = "Blue Jays Way"
+curbs = [3.7, -3.7]
+sidewalks = [[3.86, 5.76], [-5.85, -3.86]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.0, -2.0]
+numbers_grow = [-1, 0]
+speed_limit = 30
+signals_at = []
+one_way = true
+margins = [75, 75]
+is_main = true
+
+
+# ---- Mount Pleasant Cemetery, between Yonge Street and Bayview Avenue
+
+[[streets]]
+key = "mount_pleasant_cemetery"
+name = "Mount Pleasant Road"
+start = "Davisville Avenue"
+end = "Moore Avenue"
+curbs = [8.29, -8.29]
+sidewalks = [[8.45, 10.24], [-10.26, -8.45]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.59, 6.59]
+numbers_grow = [0, 1]
+speed_limit = 50
+signals_at = ["Davisville Avenue", "Merton Street", "Moore Avenue"]
+margins = [75, 75]
+is_main = true
+
+[[streets]]                 # from the gate on Yonge Street, over Mount Pleasant Road; at Bayview Avenue is no gate for cars, only a footpath with steps
+key = "cemetery_main"
+name = "Mount Pleasant Cemetery"
+start = "the gate on Yonge Street"
+end = "the last bend before Bayview Avenue"
+via = [[-455, -1567], [-452, -1455], [-402, -1381], [-365, -1332], [-262, -1309], [-197, -1349], [-155, -1425], [-107, -1447], [-2, -1402], [87, -1299], [208, -1255], [387, -1173], [456, -1086], [514, -1007], [551, -981], [651, -976], [708, -1055], [793, -1089], [929, -1042], [1024, -1020], [1156, -973], [1256, -949], [1293, -902]]
+curbs = [3.2, -3.2]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.0, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.3, 1.3]
+numbers_grow = [1, 0]
+speed_limit = 20
+surface = "asphalt"
+gardens = false
+margins = [20, 20]
+reach = 130
+
+[[streets]]                 # along the northern edge
+key = "cemetery_north"
+name = "Mount Pleasant Cemetery"
+start = "the drive to Yonge Street"
+end = "the eastern half"
+via = [[-452, -1439], [-463, -1363], [-474, -1284], [-465, -1181], [-358, -1168], [-289, -1144], [-139, -1149], [-34, -1094], [38, -1052], [166, -1018], [229, -971], [301, -960], [398, -989], [464, -1042]]
+curbs = [2.8, -2.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.7, count = 2 }
+drive = [-1.4, 1.4]
+ride = [-1.3, 1.3]
+numbers_grow = [1, 0]
+speed_limit = 20
+surface = "asphalt"
+gardens = false
+margins = [20, 20]
+reach = 110
+
+[[streets]]                 # joins the northern drive and the main one
+key = "cemetery_hill"
+name = "Mount Pleasant Cemetery"
+start = "the northern drive"
+end = "the main drive"
+via = [[-34, -1094], [-39, -1153], [-11, -1207], [42, -1265], [36, -1341]]
+curbs = [2.8, -2.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.7, count = 2 }
+drive = [-1.4, 1.4]
+ride = [-1.3, 1.3]
+numbers_grow = [1, 0]
+speed_limit = 20
+surface = "asphalt"
+gardens = false
+margins = [20, 20]
+reach = 110
+
+[[streets]]                 # down to the southern end of the western half
+key = "cemetery_glen"
+name = "Mount Pleasant Cemetery"
+start = "the main drive"
+end = "the southern end"
+via = [[-386, -1355], [-339, -1411], [-326, -1444], [-278, -1513], [-202, -1516], [-165, -1555], [-152, -1605]]
+curbs = [2.8, -2.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.7, count = 2 }
+drive = [-1.4, 1.4]
+ride = [-1.3, 1.3]
+numbers_grow = [1, 0]
+speed_limit = 20
+surface = "asphalt"
+gardens = false
+margins = [20, 20]
+reach = 110
+
+[[streets]]                 # a loop in the south of the western half
+key = "cemetery_dell"
+name = "Mount Pleasant Cemetery"
+start = "the main drive"
+end = "the main drive"
+via = [[-168, -1418], [-149, -1492], [-100, -1545], [-34, -1600], [-2, -1571], [-23, -1486], [-44, -1449]]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.7, count = 2 }
+drive = [-1.4, 1.4]
+ride = [-1.3, 1.3]
+numbers_grow = [1, 0]
+speed_limit = 20
+surface = "asphalt"
+gardens = false
+margins = [20, 20]
+reach = 110
+
+[[streets]]                 # beside Mount Pleasant Road
+key = "cemetery_centre"
+name = "Mount Pleasant Cemetery"
+start = "the northern drive"
+end = "the main drive"
+via = [[166, -1023], [224, -1039], [232, -1102], [251, -1195]]
+curbs = [2.8, -2.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.7, count = 2 }
+drive = [-1.4, 1.4]
+ride = [-1.3, 1.3]
+numbers_grow = [1, 0]
+speed_limit = 20
+surface = "asphalt"
+gardens = false
+margins = [20, 20]
+reach = 110
+
+[[streets]]                 # the southern edge of the eastern half
+key = "cemetery_south_loop"
+name = "Mount Pleasant Cemetery"
+start = "the main drive"
+end = "the main drive"
+via = [[437, -1193], [482, -1249], [545, -1249], [587, -1197], [547, -1157]]
+curbs = [2.8, -2.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.7, count = 2 }
+drive = [-1.4, 1.4]
+ride = [-1.3, 1.3]
+numbers_grow = [1, 0]
+speed_limit = 20
+surface = "asphalt"
+gardens = false
+margins = [20, 65]
+reach = 130
+
+[[streets]]                 # the northern edge of the eastern half, round its eastern end
+key = "cemetery_east_north"
+name = "Mount Pleasant Cemetery"
+start = "its western end"
+end = "the main drive"
+via = [[756, -840], [1005, -760], [1124, -723], [1277, -681], [1266, -786], [1287, -828], [1293, -902]]
+curbs = [2.8, -2.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.7, count = 2 }
+drive = [-1.4, 1.4]
+ride = [-1.3, 1.3]
+numbers_grow = [1, 0]
+speed_limit = 20
+surface = "asphalt"
+gardens = false
+margins = [20, 20]
+reach = 110
+
+[[streets]]                 # past the round garden
+key = "cemetery_east_middle"
+name = "Mount Pleasant Cemetery"
+start = "the main drive"
+end = "the northern drive"
+via = [[598, -957], [791, -905], [874, -883], [945, -865], [1266, -793]]
+curbs = [2.8, -2.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.7, count = 2 }
+drive = [-1.4, 1.4]
+ride = [-1.3, 1.3]
+numbers_grow = [1, 0]
+speed_limit = 20
+surface = "asphalt"
+gardens = false
+margins = [20, 20]
+reach = 110
+
+
+# ---- the Port Lands: south of Lake Shore Boulevard, from the harbour to Leslie Street
+
+[[streets]]                 # rebuilt in 2024 from Cherry Street over the new bridge to 120 m past Don Roadway, narrower than the City's outlines show, so it is read off the 2025 aerial photo. On the left the cycle track and the sidewalk are one strip; on the right is only the cycle track, beside the grass kept for a streetcar
+key = "commissioners_1"
+name = "Commissioners Street"
+start = "Cherry Street"
+end = "the old part of Commissioners Street"
+curbs = [4.9, -4.9]
+sidewalks = [[8.0, 13.6], [-9.6, -7.4]]
+lanes = { middle = 0.0, width = 3.2, count = 3 }
+drive = [-3.2, 3.2]
+ride = [-8.5, 8.7]
+numbers_grow = [1, 0]
+speed_limit = 50
+signals_at = ["Cherry Street", "Don Roadway"]
+margins = [75, 0]
+gardens = false
+reach = [75, 300]
+end_at = [3811, -6249]
+surveyed = false
+
+[[streets]]                 # the old, wide part, with hatched edges and pylons on islands in its middle
+key = "commissioners_1b"
+name = "Commissioners Street"
+start = "the new part of Commissioners Street"
+end = "Bouchette Street"
+start_at = [3811, -6249]
+curbs = [12.84, -12.84]
+sidewalks = [[], [-16.82, -13.0]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-11.14, 11.14]
+numbers_grow = [1, 0]
+speed_limit = 50
+signals_at = []
+margins = [0, 0]
+gardens = false
+reach = [75, 300]
+
+[[streets]]                 # reaches to the Ship Channel; pylons stand on islands in its middle
+key = "commissioners_2"
+name = "Commissioners Street"
+start = "Bouchette Street"
+end = "Leslie Street"
+curbs = [9.17, -9.17]
+sidewalks = [[9.6, 11.4], [-11.9, -9.3]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-7.47, 7.47]
+numbers_grow = [1, 0]
+speed_limit = 50
+signals_at = ["Carlaw Avenue", "Leslie Street"]
+margins = [0, 75]
+gardens = false
+reach = [160, 470]
+
+[[streets]]                 # rebuilt where the ramps of the expressway stood, so it is read off the 2025 aerial photo; the path beside it comes from the City's outlines
+key = "lake_shore_port_eastbound_1"
+name = "Lake Shore Boulevard East"
+start = "Don Roadway"
+end = "Saulter Street South"
+start_at = [3534, -6045]
+curbs = [8.2, -6.2]
+sidewalks = [[], []]
+lanes = { middle = 1.0, width = 3.4, count = 4 }
+drive = [-0.7, -0.7]
+ride = [-4.6, -4.6]
+numbers_grow = [1, 0]
+speed_limit = 60
+signals_at = ["Don Roadway"]
+one_way = true
+margins = [0, 0]
+is_main = true
+gardens = false
+surveyed = false
+
+[[streets]]                 # the same new road
+key = "lake_shore_port_eastbound_2"
+name = "Lake Shore Boulevard East"
+start = "Saulter Street South"
+end = "Booth Avenue"
+curbs = [8.2, -6.2]
+sidewalks = [[], []]
+lanes = { middle = 1.0, width = 3.4, count = 4 }
+drive = [-0.7, -0.7]
+ride = [-4.6, -4.6]
+numbers_grow = [1, 0]
+speed_limit = 60
+signals_at = ["Booth Avenue"]
+one_way = true
+margins = [0, 0]
+is_main = true
+surveyed = false
+
+[[streets]]                 # its ends are given as places, or the map would lead it along the westbound half
+key = "lake_shore_port_eastbound_3"
+name = "Lake Shore Boulevard East"
+start = "Booth Avenue"
+end = "Carlaw Avenue"
+curbs = [7.15, -7.15]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.4, count = 4 }
+drive = [-1.7, -1.7]
+ride = [-5.45, -5.45]
+numbers_grow = [1, 0]
+speed_limit = 60
+signals_at = ["Booth Avenue", "Carlaw Avenue"]
+one_way = true
+margins = [0, 0]
+is_main = true
+start_at = [4025, -5754]
+end_at = [4289, -5594]
+
+[[streets]]
+key = "lake_shore_port_eastbound_4"
+name = "Lake Shore Boulevard East"
+start = "Carlaw Avenue"
+end = "Leslie Street"
+end_at = [5020, -5134]
+curbs = [5.34, -5.34]
+sidewalks = [[], [-9.96, -8.04]]
+lanes = { middle = 0.0, width = 3.46, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.64, -3.64]
+numbers_grow = [1, 0]
+speed_limit = 60
+signals_at = ["Carlaw Avenue", "Leslie Street"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]
+key = "lake_shore_port_westbound_1"
+name = "Lake Shore Boulevard East"
+start = "Leslie Street"
+end = "Booth Avenue"
+start_at = [5009, -5110]
+curbs = [5.59, -5.59]
+sidewalks = [[], [-12.34, -8.55]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.89, -3.89]
+numbers_grow = [1, 0]
+speed_limit = 60
+signals_at = ["Leslie Street", "Carlaw Avenue", "Booth Avenue"]
+one_way = true
+margins = [0, 0]
+is_main = true
+
+[[streets]]                 # the new carriageway where the ramps of the expressway stood; read off the 2025 aerial photo, where it was finished but not open yet
+key = "lake_shore_port_westbound_2"
+name = "Lake Shore Boulevard East"
+start = "Booth Avenue"
+end = "Don Roadway"
+end_at = [3526, -6030]
+curbs = [5.6, -4.8]
+sidewalks = [[], []]
+lanes = { middle = 0.4, width = 3.4, count = 3 }
+drive = [0.4, 0.4]
+ride = [-3.1, -3.1]
+numbers_grow = [1, 0]
+speed_limit = 60
+signals_at = ["Booth Avenue", "Don Roadway"]
+one_way = true
+margins = [0, 0]
+is_main = true
+surveyed = false
+
+[[streets]]
+key = "leslie_north_1"
+name = "Leslie Street"
+start = "Lake Shore Boulevard East"
+end = "Commissioners Street"
+curbs = [8.59, -8.59]
+sidewalks = [[9.99, 14.19], [-18.01, -15.3]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.89, 6.89]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Lake Shore Boulevard East", "Lake Shore Boulevard East", "Commissioners Street"]
+margins = [75, 0]
+gardens = false
+reach = [75, 170]
+
+[[streets]]                 # no lanes are painted, only a line in the middle
+key = "leslie_north_2"
+name = "Leslie Street"
+start = "Commissioners Street"
+end = "Unwin Avenue"
+curbs = [7.08, -7.08]
+sidewalks = [[7.24, 9.98], [-12.7, -10.69]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-5.38, 5.38]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Commissioners Street", "Unwin Avenue"]
+margins = [0, 75]
+gardens = false
+reach = [75, 170]
+
+[[streets]]                 # rebuilt 7 m further west. The 2025 aerial photo shows its building site; the width is that of its finished end at Commissioners Street, the sidewalks are a guess
+key = "don_roadway"
+name = "Don Roadway"
+start = "Lake Shore Boulevard East"
+end = "Commissioners Street"
+curbs = [6.7, -6.7]
+sidewalks = [[8.5, 11.5], [-14.0, -7.5]]
+lanes = { middle = 0.0, width = 3.25, count = 4 }
+drive = [-1.63, 1.63]
+ride = [-9.0, 9.0]
+numbers_grow = [0, -1]
+signals_at = ["Lake Shore Boulevard East", "Lake Shore Boulevard East", "Commissioners Street"]
+margins = [75, 0]
+gardens = false
+surveyed = false
+
+[[streets]]                 # a sidewalk only on the left, south of Commissioners Street
+key = "bouchette"
+name = "Bouchette Street"
+start = "Lake Shore Boulevard East"
+end = "Basin Street"
+curbs = [7.07, -7.07]
+sidewalks = [[7.23, 9.1], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-5.37, 5.37]
+numbers_grow = [0, -1]
+signals_at = []
+margins = [75, 75]
+gardens = false
+
+[[streets]]                 # grass on both sides, no sidewalks
+key = "logan"
+name = "Logan Avenue"
+start = "Lake Shore Boulevard East"
+end = "Commissioners Street"
+curbs = [8.23, -8.23]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-6.53, 6.53]
+numbers_grow = [0, -1]
+signals_at = []
+margins = [75, 75]
+gardens = false
+
+[[streets]]
+key = "carlaw"
+name = "Carlaw Avenue"
+start = "Lake Shore Boulevard East"
+end = "Commissioners Street"
+curbs = [7.04, -7.04]
+sidewalks = [[10.8, 12.29], [-17.09, -15.12]]
+lanes = { middle = 0.0, width = 3.42, count = 4 }
+drive = [-1.71, 1.71]
+ride = [-5.34, 5.34]
+numbers_grow = [0, -1]
+speed_limit = 40
+signals_at = ["Lake Shore Boulevard East", "Lake Shore Boulevard East", "Commissioners Street"]
+margins = [75, 75]
+gardens = false
+
+[[streets]]                 # west of here it is only a lane of a car park; a sidewalk only on the left, up to Bouchette Street
+key = "basin"
+name = "Basin Street"
+start = "the car park of the studios"
+end = "its eastern end"
+start_at = [3884, -6361]
+end_at = [4513, -5971]
+curbs = [7.02, -7.02]
+sidewalks = [[7.18, 9.62], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-5.32, 5.32]
+numbers_grow = [1, 0]
+signals_at = []
+margins = [75, 75]
+gardens = false
+reach = [75, 470]
+
+[[streets]]                 # no sidewalk on the right
+key = "polson"
+name = "Polson Street"
+start = "Cherry Street"
+end = "the harbour"
+end_at = [2912, -7150]
+curbs = [6.4, -6.4]
+sidewalks = [[6.56, 8.53], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-4.7, 4.7]
+numbers_grow = [1, 0]
+signals_at = ["Cherry Street"]
+margins = [75, 75]
+gardens = false
+
+[[streets]]                 # as before the building site that the 2025 aerial photo shows on its southern half
+key = "munition"
+name = "Munition Street"
+start = "Villiers Street"
+end = "Commissioners Street"
+curbs = [8.29, -8.29]
+sidewalks = [[8.45, 10.67], [-9.85, -8.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-6.59, 6.59]
+numbers_grow = [0, 1]
+signals_at = []
+margins = [75, 75]
+gardens = false
+
+[[streets]]                 # on the right a cycle track, which the City's outlines lack, on the left grass
+key = "saulter"
+name = "Saulter Street South"
+start = "Villiers Street"
+end = "Commissioners Street"
+curbs = [8.23, -8.23]
+sidewalks = [[], [-14.5, -9.3]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-6.53, 6.53]
+numbers_grow = [0, 1]
+signals_at = []
+margins = [75, 75]
+gardens = false
+
+[[streets]]                 # a worn road without curbs or sidewalks between trees
+key = "regatta"
+name = "Regatta Road"
+start = "Unwin Avenue"
+end = "the water"
+end_at = [4238, -7262]
+curbs = [4.66, -4.66]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.96, 2.96]
+numbers_grow = [0, -1]
+signals_at = []
+margins = [75, 75]
+gardens = false
+reach = [75, 150]
+surface = "asphalt"
+
+[[streets]]                 # the same, past the sailing clubs; cars park along both edges
+key = "regatta_clubs"
+name = "Regatta Road"
+start = "the bend"
+end = "the sailing clubs"
+start_at = [4224, -7223]
+end_at = [4430, -6965]
+curbs = [3.45, -3.45]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.35, count = 2 }
+drive = [-1.68, 1.68]
+ride = [-1.75, 1.75]
+numbers_grow = [0, 1]
+signals_at = []
+margins = [75, 75]
+gardens = false
+surface = "asphalt"
+
+[[streets]]                 # closed to cars, dusty and without markings in the 2025 aerial photo
+key = "villiers_east"
+name = "Villiers Street"
+start = "Don Roadway"
+end = "Saulter Street South"
+start_at = [3622, -6128]
+curbs = [7.57, -7.57]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = []
+ride = [-5.87, 5.87]
+numbers_grow = [1, 0]
+signals_at = []
+margins = [75, 75]
+gardens = false
+surface = "asphalt"
+
+[[streets]]                 # through the car parks west of the beach; the name is made up, as the map has none. Reaches to the Eastern Channel
+key = "cherry_beach_west"
+name = "Cherry Beach Drive"
+start = "Cherry Street"
+end = "the point beside the Eastern Channel"
+via = [[3530, -7425], [3590, -7525], [3655, -7620], [3591, -7703], [3505, -7774], [3486, -7863], [3483, -7930]]
+curbs = [5.0, -4.2]
+sidewalks = [[], []]
+lanes = { middle = 0.4, width = 3.2, count = 2 }
+drive = [-1.2, 2.0]
+ride = [-3.2, 4.0]
+numbers_grow = [0, 1]
+speed_limit = 20
+surface = "asphalt"
+margins = [20, 330]
+reach = [110, 560]
+gardens = false
+
+[[streets]]                 # to the boats in the shelter of the Leslie Street Spit
+key = "marina"
+name = "Outer Harbour Marina Driveway"
+start = "the road from Unwin Avenue"
+end = "the marina"
+via = [[5190, -6420], [5380, -6560], [5330, -6700], [5230, -7050]]
+curbs = [3.2, -3.2]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.1, count = 2 }
+drive = [-1.55, 1.55]
+ride = [-1.5, 1.5]
+numbers_grow = [0, 1]
+speed_limit = 20
+surface = "asphalt"
+margins = [5, 75]
+reach = 170
+gardens = false
 
 # ---------------------------------------------------------------- the rides
 
@@ -925,11 +2972,11 @@ streets = ["mount_pleasant"]
 
 [[rides]]
 name = "Waterfront: Bathurst to the Leslie Street Spit lighthouse"
-streets = ["queens_quay_bathurst", "queens_quay_rees", "queens_quay_harbourfront", "queens_quay_terminal", "queens_quay_york", "queens_quay_bay", "queens_quay_east", "parliament_lake", "parliament", "front", "cherry_north", "cherry_villiers", "cherry_river", "cherry_ship_channel", "cherry_south", "unwin", "leslie", "spit_neck", "spit"]
+streets = ["queens_quay_bathurst", "queens_quay_rees", "queens_quay_harbourfront", "queens_quay_terminal", "queens_quay_york", "queens_quay_bay", "queens_quay_east", "parliament_lake", "parliament", "front", "cherry_north", "cherry_villiers", "cherry_river", "cherry_ship_channel", "cherry_south", "unwin", "leslie", "spit_neck", "spit", "spit_climb"]
 
 [[rides]]
 name = "Yonge and waterfront: Eglinton to the Spit lighthouse"
-streets = ["yonge", "yonge_deer_park", "yonge_st_clair", "yonge_summerhill", "yonge_rosedale", "yonge_bloor", "yonge_college", "yonge_downtown", "yonge_harbour", "queens_quay_east", "parliament_lake", "parliament", "front", "cherry_north", "cherry_villiers", "cherry_river", "cherry_ship_channel", "cherry_south", "unwin", "leslie", "spit_neck", "spit"]
+streets = ["yonge", "yonge_deer_park", "yonge_st_clair", "yonge_summerhill", "yonge_rosedale", "yonge_bloor", "yonge_college", "yonge_downtown", "yonge_harbour", "queens_quay_east", "parliament_lake", "parliament", "front", "cherry_north", "cherry_villiers", "cherry_river", "cherry_ship_channel", "cherry_south", "unwin", "leslie", "spit_neck", "spit", "spit_climb"]
 
 [[rides]]
 name = "Queens Quay: Bathurst to Parliament"
@@ -949,7 +2996,15 @@ streets = ["unwin"]
 
 [[rides]]
 name = "Leslie Street Spit: Unwin to the lighthouse"
-streets = ["leslie", "spit_neck", "spit"]
+streets = ["leslie", "spit_neck", "spit", "spit_climb"]
+
+[[rides]]
+name = "Leslie Street Spit: Unwin around the lighthouse hill and up"
+streets = ["leslie", "spit_neck", "spit", "spit_loop", "spit_climb"]
+
+[[rides]]
+name = "Leslie Street Spit: once around the lighthouse hill and up"
+streets = ["spit_loop", "spit_climb"]
 
 [[rides]]
 name = "Distillery and Canary District loop"
@@ -996,3 +3051,239 @@ name = "Lower Don Trail"
 streets = ["don_trail"]
 
 # ---- end of the waterfront
+
+# ---- downtown, from west to east and back
+
+[[rides]]
+name = "Queen: Spadina to Jarvis"
+streets = ["queen_west_1", "queen_west_2", "queen_west_3", "queen_east"]
+
+[[rides]]
+name = "Richmond: Jarvis to Spadina"
+streets = ["richmond_east", "richmond_west_1", "richmond_west_2"]
+
+[[rides]]
+name = "Adelaide: Spadina to Jarvis"
+streets = ["adelaide_west", "adelaide_east"]
+
+[[rides]]
+name = "King: Spadina to Jarvis"
+streets = ["king_west", "king_east"]
+
+[[rides]]
+name = "Wellington: St. Lawrence Market to Clarence Square"
+streets = ["front_market_westbound", "wellington_east", "wellington_west", "-clarence"]
+
+[[rides]]
+name = "Front: Spadina to Jarvis"
+streets = ["front_west", "front_union_eastbound", "front_yonge", "front_east", "front_market_eastbound"]
+
+[[rides]]
+name = "Front: Yonge to Spadina"
+streets = ["-front_yonge", "front_union_westbound", "-front_west"]
+
+[[rides]]
+name = "Bremner: Spadina to York"
+streets = ["bremner_eastbound", "bremner_1", "bremner_2"]
+
+[[rides]]
+name = "Bremner: York to Spadina"
+streets = ["-bremner_2", "-bremner_1", "bremner_westbound"]
+
+[[rides]]
+name = "Lake Shore: Spadina to Leslie"
+streets = ["lake_shore_rogers", "harbour_1", "harbour_2", "lake_shore_jarvis_1", "lake_shore_jarvis_2", "lake_shore_jarvis_3", "lake_shore_jarvis_4", "lake_shore_east", "lake_shore_port_eastbound_1", "lake_shore_port_eastbound_2", "lake_shore_port_eastbound_3", "lake_shore_port_eastbound_4"]
+
+[[rides]]
+name = "Lake Shore: Leslie to Spadina"
+streets = ["lake_shore_port_westbound_1", "lake_shore_port_westbound_2", "lake_shore_west", "lake_shore_downtown_westbound_1", "lake_shore_downtown_westbound_2", "lake_shore_downtown_westbound_3", "lake_shore_downtown_westbound_4", "lake_shore_downtown_westbound_5"]
+
+[[rides]]
+name = "Lombard: Victoria to Jarvis"
+streets = ["lombard"]
+
+[[rides]]
+name = "Mercer: John to Blue Jays Way"
+streets = ["mercer"]
+
+[[rides]]
+name = "The Esplanade: Yonge to Lower Jarvis"
+streets = ["esplanade"]
+
+# ---- downtown, from north to south and back
+
+[[rides]]
+name = "Spadina: Queen to Lake Shore"
+streets = ["spadina_southbound"]
+
+[[rides]]
+name = "Spadina: Lake Shore to Queen"
+streets = ["spadina_northbound_1", "spadina_northbound_2", "spadina_northbound_3"]
+
+[[rides]]
+name = "Peter and Blue Jays Way: Queen to the Rogers Centre"
+streets = ["peter", "blue_jays"]
+
+[[rides]]
+name = "John: Queen to Front"
+streets = ["john_1", "john_2"]
+
+[[rides]]
+name = "Simcoe: Queen to Queens Quay"
+streets = ["simcoe_1", "simcoe_2", "lower_simcoe_1", "lower_simcoe_2"]
+
+[[rides]]
+name = "University and York: Queen to Queens Quay"
+streets = ["university_southbound", "university", "front_west", "york"]
+
+[[rides]]
+name = "University: Front to Queen"
+streets = ["-university", "university_northbound"]
+
+[[rides]]
+name = "York: Queens Quay to Queen"
+streets = ["-york", "york_northbound_1", "york_northbound_2"]
+
+[[rides]]
+name = "Bay: Queen to Queens Quay"
+streets = ["bay_street", "bay_union", "bay_harbour"]
+
+[[rides]]
+name = "Church: Queen to The Esplanade"
+streets = ["church"]
+
+[[rides]]
+name = "Jarvis: Queen to Queens Quay"
+streets = ["jarvis", "lower_jarvis"]
+
+[[rides]]
+name = "Widmer: King to Richmond"
+streets = ["-widmer", "widmer_northbound"]
+
+[[rides]]
+name = "Duncan: Queen to Adelaide"
+streets = ["duncan"]
+
+[[rides]]
+name = "Rees: Bremner to Queens Quay"
+streets = ["rees"]
+
+[[rides]]
+name = "Victoria: Queen to King"
+streets = ["victoria", "-victoria_northbound"]
+
+[[rides]]
+name = "Scott: King to The Esplanade"
+streets = ["scott"]
+
+[[rides]]
+name = "Market: Front to The Esplanade"
+streets = ["market"]
+
+# ---- Mount Pleasant Cemetery
+
+[[rides]]
+name = "Mount Pleasant: Eglinton to Moore Avenue"
+streets = ["mount_pleasant", "mount_pleasant_cemetery"]
+
+[[rides]]
+name = "Mount Pleasant Cemetery: Yonge to the east end"
+streets = ["cemetery_main"]
+
+[[rides]]
+name = "Mount Pleasant Cemetery: northern drive"
+streets = ["cemetery_north"]
+
+[[rides]]
+name = "Mount Pleasant Cemetery: hill"
+streets = ["cemetery_hill"]
+
+[[rides]]
+name = "Mount Pleasant Cemetery: glen"
+streets = ["cemetery_glen"]
+
+[[rides]]
+name = "Mount Pleasant Cemetery: dell"
+streets = ["cemetery_dell"]
+
+[[rides]]
+name = "Mount Pleasant Cemetery: beside Mount Pleasant Road"
+streets = ["cemetery_centre"]
+
+[[rides]]
+name = "Mount Pleasant Cemetery: southern loop"
+streets = ["cemetery_south_loop"]
+
+[[rides]]
+name = "Mount Pleasant Cemetery: north-eastern drive"
+streets = ["cemetery_east_north"]
+
+[[rides]]
+name = "Mount Pleasant Cemetery: round garden"
+streets = ["cemetery_east_middle"]
+
+# ---- the Port Lands
+
+[[rides]]
+name = "Port Lands loop: Commissioners, Leslie, Unwin and Cherry"
+streets = ["commissioners_1", "commissioners_1b", "commissioners_2", "leslie_north_2", "-unwin", "-cherry_south", "-cherry_ship_channel", "-cherry_river"]
+
+[[rides]]
+name = "Commissioners: Cherry to Leslie"
+streets = ["commissioners_1", "commissioners_1b", "commissioners_2"]
+
+[[rides]]
+name = "Leslie: Lake Shore to the Spit lighthouse"
+streets = ["leslie_north_1", "leslie_north_2", "leslie", "spit_neck", "spit", "spit_climb"]
+
+[[rides]]
+name = "Don Roadway: Lake Shore to Commissioners"
+streets = ["don_roadway"]
+
+[[rides]]
+name = "Villiers: Don Roadway to Saulter"
+streets = ["villiers_east"]
+
+[[rides]]
+name = "Saulter: Villiers to Commissioners"
+streets = ["saulter"]
+
+[[rides]]
+name = "Munition: Villiers to Commissioners"
+streets = ["munition"]
+
+[[rides]]
+name = "Bouchette: Lake Shore to Basin"
+streets = ["bouchette"]
+
+[[rides]]
+name = "Logan: Lake Shore to Commissioners"
+streets = ["logan"]
+
+[[rides]]
+name = "Carlaw: Lake Shore to Commissioners"
+streets = ["carlaw"]
+
+[[rides]]
+name = "Basin: along the film studios"
+streets = ["basin"]
+
+[[rides]]
+name = "Polson: Cherry to the harbour"
+streets = ["polson"]
+
+[[rides]]
+name = "Regatta: Unwin to the outer harbour"
+streets = ["regatta"]
+
+[[rides]]
+name = "Regatta: the sailing clubs"
+streets = ["regatta_clubs"]
+
+[[rides]]
+name = "Cherry Beach: the western car parks"
+streets = ["cherry_beach_west"]
+
+[[rides]]
+name = "Outer Harbour Marina: to the boats"
+streets = ["marina"]

@@ -1,0 +1,2385 @@
+# South of Queen Street from Leslie Street to Fallingbrook Road: Leslieville, the Beaches, Woodbine Beach and Ashbridges Bay.
+# Named in "street_files" of place.toml, whose streets come first. places/README.md explains every field.
+# Widths, sidewalks and lanes were measured on the outlines of the City (pipeline/measure_streets.py) or, for trails and drives, taken from the map. Main streets come first, as those that come first own the ground; trails come last.
+
+# From curb to curb, in metres; of a street in several widths, the one in the middle.
+[road_widths_m]
+"Emdaabiimok Avenue" = 15.4
+"Woodbine Avenue" = 15.4
+"Construction Access Road" = 7.4
+"Strada Lane" = 10.2
+"Boardwalk Drive" = 7.5
+"Wineva Avenue" = 8.8
+"Kippendavie Avenue" = 7.5
+"Munro Park Avenue" = 7.3
+"Willow Avenue" = 8.3
+"Glen Manor Drive" = 8.5
+"Waverley Road" = 7.6
+"Sears Street" = 5.1
+"Kishigo Lane" = 14.1
+"Northern Dancer Boulevard" = 8.5
+"Woodfield Road" = 7.3
+"Joseph Duggan Road" = 7.6
+"MacLean Avenue" = 8.5
+"Kenilworth Avenue" = 7.5
+"Neville Park Boulevard" = 8.7
+"Lee Avenue" = 7.3
+"Silver Birch Avenue" = 7.4
+"Hammersmith Avenue" = 8.5
+"Laing Street" = 7.1
+"Winners Circle" = 7.6
+"Leuty Avenue" = 7.5
+"Scarboro Beach Boulevard" = 8.5
+"Nursewood Road" = 8.8
+"Balmy Avenue" = 7.4
+"Kewbeach Avenue" = 12.3
+"Balsam Avenue" = 6.8
+"Brick Court" = 8.0
+"Knox Avenue" = 9.8
+"Woodward Avenue" = 9.5
+"Sarah Ashbridge Avenue" = 7.6
+"Hubbard Boulevard" = 8.5
+"Avion Avenue" = 8.3
+"Beech Avenue" = 6.8
+"Connaught Avenue" = 12.0
+"Glenfern Avenue" = 8.9
+"Buller Avenue" = 7.7
+"Alfresco Lawn" = 11.1
+"Violet Avenue" = 8.8
+"Fir Avenue" = 5.7
+"Minto Street" = 8.7
+"Hazel Avenue" = 4.2
+"Fernwood Park Avenue" = 6.3
+"Bonfield Avenue" = 8.8
+"Park Avenue" = 8.5
+"Selwood Avenue" = 8.8
+
+
+[[streets]]
+key = "queen_east_east_shore_1"
+name = "Queen Street East"
+start = "Leslie Street"
+end = "Woodfield Road"
+start_at = [4853.7, -4663.0]
+end_at = [5570.1, -4424.4]
+curbs = [6.55, -6.55]
+sidewalks = [[6.71, 9.29], [-8.68, -6.71]]
+lanes = { middle = 0.0, width = 3.17, count = 4 }
+drive = [-1.59, 1.59]
+ride = [-4.85, 4.85]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Leslie Street", "Greenwood Avenue", "Woodfield Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "queen_east_east_shore_4"
+name = "Queen Street East"
+start = "Lark Street"
+end = "Bellefair Avenue"
+start_at = [6446.0, -4133.4]
+end_at = [7286.9, -3855.4]
+curbs = [6.48, -6.48]
+sidewalks = [[6.64, 9.19], [-9.74, -6.64]]
+lanes = { middle = 0.0, width = 3.14, count = 4 }
+drive = [-1.57, 1.57]
+ride = [-4.78, 4.78]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Woodbine Avenue", "Elmer Avenue", "Bellefair Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "queen_east_east_shore_6"
+name = "Queen Street East"
+start = "Balsam Avenue"
+end = "Victoria Park Avenue"
+start_at = [8079.9, -3607.8]
+end_at = [8859.2, -3358.0]
+curbs = [6.48, -6.48]
+sidewalks = [[6.64, 8.47], [-8.06, -6.64]]
+lanes = { middle = 0.0, width = 3.14, count = 4 }
+drive = [-1.57, 1.57]
+ride = [-4.78, 4.78]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Beech Avenue", "Silver Birch Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "lake_shore_east_east_shore_1"
+name = "Lake Shore Boulevard East"
+start = "Lake Shore Boulevard Recreational Trail"
+end = "Lake Shore Boulevard Recreational Trail"
+start_at = [5551.1, -4929.9]
+end_at = [5029.8, -5102.9]
+curbs = [6.08, -6.08]
+sidewalks = [[], [-14.02, -10.02]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.38, -4.38]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "emdaabiimok"
+name = "Emdaabiimok Avenue"
+start = "Coxwell Avenue"
+end = "Lake Shore Boulevard East"
+start_at = [5947.0, -4298.9]
+end_at = [6100.2, -4753.0]
+curbs = [7.72, -7.72]
+sidewalks = [[7.88, 9.37], [-9.47, -7.88]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.02, 6.02]
+numbers_grow = [0, -1]
+speed_limit = 50
+is_main = true
+signals_at = ["Coxwell Avenue", "Queen Street East", "Eastern Avenue", "Lake Shore Boulevard East"]
+margins = [75, 75]
+
+[[streets]]
+key = "lake_shore_east_east_shore_8"
+name = "Lake Shore Boulevard East"
+start = "Northern Dancer Boulevard"
+end = "Woodbine Avenue"
+start_at = [6507.0, -4618.1]
+end_at = [6898.9, -4282.9]
+curbs = [3.48, -3.48]
+sidewalks = [[14.06, 16.35], [-18.04, -12.83]]
+lanes = { middle = 0.0, width = 3.38, count = 2 }
+drive = [-1.69, -1.69]
+ride = [-1.78, -1.78]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["Northern Dancer Boulevard"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "queen_east_east_shore_2"
+name = "Queen Street East"
+start = "Woodfield Road"
+end = "Eastern Avenue"
+start_at = [5570.1, -4424.4]
+end_at = [6265.1, -4193.8]
+curbs = [6.56, -6.56]
+sidewalks = [[6.72, 10.02], [-8.98, -6.72]]
+lanes = { middle = 0.0, width = 3.18, count = 4 }
+drive = [-1.59, 1.59]
+ride = [-4.86, 4.86]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Woodfield Road", "Coxwell Avenue", "Emdaabiimok Avenue", "Eastern Avenue", "Kingston Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "queen_east_east_shore_5"
+name = "Queen Street East"
+start = "Bellefair Avenue"
+end = "Balsam Avenue"
+start_at = [7286.9, -3855.4]
+end_at = [8079.9, -3607.8]
+curbs = [6.33, -6.33]
+sidewalks = [[6.49, 8.7], [-8.25, -6.49]]
+lanes = { middle = 0.0, width = 3.07, count = 4 }
+drive = [-1.53, 1.53]
+ride = [-4.63, 4.63]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Bellefair Avenue", "Lee Avenue", "Wineva Avenue", "Wineva Avenue", "Glen Manor Drive", "Glen Manor Drive"]
+margins = [0, 0]
+
+[[streets]]
+key = "queen_east_east_shore_7"
+name = "Queen Street East"
+start = "Victoria Park Avenue"
+end = "Fallingbrook Road"
+start_at = [8859.2, -3358.0]
+end_at = [9159.3, -3227.3]
+curbs = [4.4, -4.4]
+sidewalks = [[4.56, 6.06], [-5.84, -4.56]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.7, 2.7]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "lake_shore_east_east_shore_2"
+name = "Lake Shore Boulevard East"
+start = "Waterfront Recreational Trail"
+end = "Lake Shore Boulevard Recreational Trail"
+start_at = [5040.2, -5125.3]
+end_at = [5551.1, -4929.9]
+curbs = [3.74, -3.74]
+sidewalks = [[], [-11.84, -7.81]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.04, -2.04]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "lake_shore_east_east_shore_7"
+name = "Lake Shore Boulevard East"
+start = "Winners Circle"
+end = "Emdaabiimok Avenue"
+start_at = [6589.7, -4580.1]
+end_at = [6095.8, -4741.9]
+curbs = [3.61, -3.61]
+sidewalks = [[], [-14.12, -11.46]]
+lanes = { middle = 0.0, width = 3.51, count = 2 }
+drive = [-1.75, -1.75]
+ride = [-1.91, -1.91]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["Northern Dancer Boulevard", "Emdaabiimok Avenue"]
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "woodbine_1"
+name = "Woodbine Avenue"
+start = "Queen Street East"
+end = "Lake Shore Boulevard East"
+start_at = [6811.1, -4012.0]
+end_at = [6884.0, -4244.2]
+curbs = [7.7, -7.7]
+sidewalks = [[7.86, 9.7], [-9.95, -7.86]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.0, 6.0]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Queen Street East"]
+margins = [75, 0]
+
+[[streets]]
+key = "queen_east_east_shore_3"
+name = "Queen Street East"
+start = "Eastern Avenue"
+end = "Lark Street"
+start_at = [6265.1, -4193.8]
+end_at = [6446.0, -4133.4]
+curbs = [8.23, -8.23]
+sidewalks = [[9.69, 11.78], [-11.06, -8.39]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.53, 6.53]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Eastern Avenue", "Kingston Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "lake_shore_east_east_shore_9"
+name = "Lake Shore Boulevard East"
+start = "Woodbine Avenue"
+end = "Winners Circle"
+start_at = [6893.2, -4298.3]
+end_at = [6589.7, -4580.1]
+curbs = [3.52, -3.52]
+sidewalks = [[], [-6.39, -3.68]]
+lanes = { middle = 0.0, width = 3.42, count = 2 }
+drive = [-1.71, -1.71]
+ride = [-1.82, -1.82]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lake_shore_east_east_shore_3"
+name = "Lake Shore Boulevard East"
+start = "Lake Shore Boulevard Recreational Trail"
+end = "Waterfront Recreational Trail"
+start_at = [5551.1, -4929.9]
+end_at = [5943.2, -4799.7]
+curbs = [7.71, -7.71]
+sidewalks = [[12.2, 16.22], [-16.55, -12.44]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.01, 6.01]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "lake_shore_east_east_shore_6"
+name = "Lake Shore Boulevard East"
+start = "Emdaabiimok Avenue"
+end = "Northern Dancer Boulevard"
+start_at = [6100.2, -4753.0]
+end_at = [6507.0, -4618.1]
+curbs = [3.68, -3.68]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.58, count = 2 }
+drive = [-1.79, -1.79]
+ride = [-1.98, -1.98]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["Emdaabiimok Avenue", "Northern Dancer Boulevard"]
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "lake_shore_east_east_shore_5"
+name = "Lake Shore Boulevard East"
+start = "Waterfront Recreational Trail"
+end = "Emdaabiimok Avenue"
+start_at = [5943.2, -4799.7]
+end_at = [6100.2, -4753.0]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["Emdaabiimok Avenue"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "lake_shore_east_east_shore_4"
+name = "Lake Shore Boulevard East"
+start = "Emdaabiimok Avenue"
+end = "Waterfront Recreational Trail"
+start_at = [6095.8, -4741.9]
+end_at = [5943.2, -4799.7]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["Emdaabiimok Avenue"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "construction_access_2"
+name = "Construction Access Road"
+start = "Leslie Street"
+end = "Spit Singletrack"
+start_at = [5443.7, -7851.9]
+end_at = [5472.9, -8624.0]
+curbs = [3.72, -3.72]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.02, 2.02]
+numbers_grow = [0, -1]
+speed_limit = 60
+is_main = true
+margins = [75, 0]
+gardens = false
+
+[[streets]]
+key = "construction_access_4"
+name = "Construction Access Road"
+start = "Spit Singletrack"
+end = "Tommy Thompson Park Road"
+start_at = [5193.7, -9202.4]
+end_at = [4398.1, -9255.1]
+curbs = [3.68, -3.68]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.58, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.98, 1.98]
+numbers_grow = [-1, 0]
+speed_limit = 60
+is_main = true
+margins = [0, 75]
+gardens = false
+
+[[streets]]
+key = "strada"
+name = "Strada Lane"
+start = "Leslie Street"
+end = "Leslie Street"
+start_at = [5399.4, -5765.1]
+end_at = [5331.0, -5807.7]
+curbs = [5.09, -5.09]
+sidewalks = [[5.25, 6.11], [-6.39, -5.25]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.39, 3.39]
+numbers_grow = [-1, 0]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "eastern_east_shore_1"
+name = "Eastern Avenue"
+start = "Leslie Street"
+end = "Minto Street"
+start_at = [4879.8, -4876.7]
+end_at = [5392.4, -4693.7]
+curbs = [6.89, -6.89]
+sidewalks = [[7.05, 8.66], [-8.8, -7.05]]
+lanes = { middle = 0.0, width = 3.34, count = 4 }
+drive = [-1.67, 1.67]
+ride = [-5.19, 5.19]
+numbers_grow = [1, 0]
+speed_limit = 50
+signals_at = ["Leslie Street", "Knox Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "eastern_east_shore_3"
+name = "Eastern Avenue"
+start = "Woodfield Road"
+end = "Kingston Road"
+start_at = [5633.2, -4609.5]
+end_at = [6265.1, -4193.8]
+curbs = [7.46, -7.46]
+sidewalks = [[7.62, 9.5], [-9.48, -7.62]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.76, 5.76]
+numbers_grow = [1, 0]
+speed_limit = 50
+signals_at = ["Woodfield Road", "Emdaabiimok Avenue", "Kingston Road", "Queen Street East"]
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "boardwalk"
+name = "Boardwalk Drive"
+start = "Northern Dancer Boulevard"
+end = "Queen Street East"
+start_at = [6472.4, -4515.5]
+end_at = [6719.9, -4042.5]
+curbs = [3.77, -3.77]
+sidewalks = [[3.93, 5.38], [-5.59, -3.93]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.07, 2.07]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "wineva"
+name = "Wineva Avenue"
+start = "Queen Street East"
+end = "Alfresco Lawn"
+start_at = [7636.9, -3743.6]
+end_at = [7759.5, -4123.6]
+curbs = [4.38, -4.38]
+sidewalks = [[4.54, 5.91], [-6.15, -4.54]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.68, 2.68]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Queen Street East"]
+margins = [75, 75]
+
+[[streets]]
+key = "kippendavie"
+name = "Kippendavie Avenue"
+start = "Queen Street East"
+end = "Kewbeach Avenue"
+start_at = [6963.2, -3961.6]
+end_at = [7073.6, -4304.7]
+curbs = [3.76, -3.76]
+sidewalks = [[3.92, 5.28], [-5.32, -3.92]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.06, -2.06]
+numbers_grow = [0, 1]
+speed_limit = 30
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "munro_park"
+name = "Munro Park Avenue"
+start = "Queen Street East"
+end = "Lake Front"
+start_at = [8595.4, -3449.6]
+end_at = [8682.2, -3721.8]
+curbs = [3.65, -3.65]
+sidewalks = [[3.81, 5.24], [-5.06, -3.81]]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.78, 1.78]
+ride = [-1.95, 1.95]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "willow"
+name = "Willow Avenue"
+start = "Queen Street East"
+end = "Park Avenue"
+start_at = [8362.7, -3520.7]
+end_at = [8445.7, -3762.5]
+curbs = [4.13, -4.13]
+sidewalks = [[], [-5.91, -4.31]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.43, 2.43]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "glen_manor"
+name = "Glen Manor Drive"
+start = "Hubbard Boulevard"
+end = "Queen Street East"
+start_at = [7980.3, -4019.0]
+end_at = [7869.0, -3672.4]
+curbs = [4.25, -4.25]
+sidewalks = [[4.41, 5.92], [-6.07, -4.41]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.55, 2.55]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Queen Street East"]
+margins = [75, 75]
+
+[[streets]]
+key = "waverley"
+name = "Waverley Road"
+start = "Queen Street East"
+end = "Kewbeach Avenue"
+start_at = [7208.2, -3881.0]
+end_at = [7310.5, -4214.1]
+curbs = [3.81, -3.81]
+sidewalks = [[3.97, 5.27], [-5.3, -3.97]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.11, -2.11]
+numbers_grow = [0, 1]
+speed_limit = 30
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "rockaway"
+name = "Rockaway Crescent"
+start = "Queen Street East"
+end = "Fallingbrook Road"
+start_at = [9145.0, -3317.0]
+end_at = [9159.3, -3227.3]
+curbs = [3.75, -3.75]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.88, 1.88]
+ride = [-1.88, 1.88]
+numbers_grow = [0, 1]
+surface = "asphalt"
+margins = [75, 75]
+
+[[streets]]
+key = "construction_access_3"
+name = "Construction Access Road"
+start = "Spit Singletrack"
+end = "Spit Singletrack"
+start_at = [5472.9, -8624.0]
+end_at = [5193.7, -9202.4]
+curbs = [3.62, -3.62]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.52, count = 2 }
+drive = [-1.76, 1.76]
+ride = [-1.92, 1.92]
+numbers_grow = [0, -1]
+speed_limit = 60
+is_main = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "construction_access_1"
+name = "Construction Access Road"
+start = "Spit Singletrack"
+end = "Leslie Street Spit Trail"
+start_at = [5512.1, -7926.3]
+end_at = [5430.1, -7889.5]
+curbs = [3.64, -3.64]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.54, count = 2 }
+drive = [-1.77, 1.77]
+ride = [-1.94, 1.94]
+numbers_grow = [-1, 0]
+speed_limit = 60
+is_main = true
+margins = [75, 75]
+gardens = false
+
+[[streets]]
+key = "sears"
+name = "Sears Street"
+start = "Leslie Street"
+end = "Minto Street"
+start_at = [4894.1, -4784.6]
+end_at = [5289.2, -4654.7]
+curbs = [2.56, -2.56]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.46, count = 2 }
+drive = [-1.23, 1.23]
+ride = [-1.28, 1.28]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+surveyed = false # the survey shows yards or bare ground where part of it runs
+
+[[streets]]
+key = "kishigo"
+name = "Kishigo Lane"
+start = "Queen Street East"
+end = "Eastern Avenue"
+start_at = [6079.8, -4254.5]
+end_at = [6076.2, -4358.6]
+curbs = [7.07, -7.07]
+sidewalks = [[7.23, 9.09], [-9.54, -8.06]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-5.37, 5.37]
+numbers_grow = [0, -1]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "northern_dancer"
+name = "Northern Dancer Boulevard"
+start = "Lake Shore Boulevard East"
+end = "Queen Street East"
+start_at = [6507.0, -4618.1]
+end_at = [6360.6, -4164.1]
+curbs = [4.26, -4.26]
+sidewalks = [[4.42, 5.85], [-5.98, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Lake Shore Boulevard East"]
+margins = [75, 75]
+
+[[streets]]
+key = "woodfield_1"
+name = "Woodfield Road"
+start = "Eastern Avenue"
+end = "Queen Street East"
+start_at = [5633.2, -4609.5]
+end_at = [5570.1, -4424.4]
+curbs = [3.63, -3.63]
+sidewalks = [[3.79, 4.81], [-4.95, -3.79]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.93, -1.93]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Eastern Avenue", "Queen Street East"]
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "joseph_duggan"
+name = "Joseph Duggan Road"
+start = "Lake Shore Boulevard East"
+end = "Brookmount Road"
+start_at = [6756.2, -4471.4]
+end_at = [6628.2, -4072.8]
+curbs = [3.8, -3.8]
+sidewalks = [[3.96, 5.5], [-5.45, -3.96]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.1, 2.1]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "maclean"
+name = "MacLean Avenue"
+start = "Hubbard Boulevard"
+end = "Queen Street East"
+start_at = [8092.8, -3938.6]
+end_at = [7991.4, -3626.3]
+curbs = [4.25, -4.25]
+sidewalks = [[4.41, 5.93], [-7.2, -5.85]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.55, 2.55]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "kenilworth"
+name = "Kenilworth Avenue"
+start = "Kewbeach Avenue"
+end = "Queen Street East"
+start_at = [7229.8, -4241.0]
+end_at = [7121.9, -3909.3]
+curbs = [3.76, -3.76]
+sidewalks = [[3.92, 5.6], [-5.23, -3.92]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.06, -2.06]
+numbers_grow = [0, 1]
+speed_limit = 30
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "neville_park"
+name = "Neville Park Boulevard"
+start = "Queen Street East"
+end = "Lake Front"
+start_at = [8684.6, -3422.2]
+end_at = [8761.5, -3661.4]
+curbs = [4.35, -4.35]
+sidewalks = [[4.51, 5.97], [-5.84, -4.51]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.65, 2.65]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "lee"
+name = "Lee Avenue"
+start = "Alfresco Lawn"
+end = "Queen Street East"
+start_at = [7552.7, -4161.4]
+end_at = [7434.5, -3807.7]
+curbs = [3.66, -3.66]
+sidewalks = [[3.82, 5.34], [-5.37, -3.82]]
+lanes = { middle = 0.0, width = 3.56, count = 2 }
+drive = [-1.78, 1.78]
+ride = [-1.96, 1.96]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Queen Street East"]
+margins = [75, 75]
+
+[[streets]]
+key = "silver_birch"
+name = "Silver Birch Avenue"
+start = "Queen Street East"
+end = "Glenfern Avenue"
+start_at = [8456.6, -3492.1]
+end_at = [8534.8, -3735.2]
+curbs = [3.69, -3.69]
+sidewalks = [[3.85, 5.25], [-5.24, -3.85]]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.99, 1.99]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Queen Street East"]
+margins = [75, 75]
+
+[[streets]]
+key = "hammersmith"
+name = "Hammersmith Avenue"
+start = "Waterfront Recreational Trail"
+end = "Queen Street East"
+start_at = [7832.9, -4087.3]
+end_at = [7717.7, -3718.7]
+curbs = [4.23, -4.23]
+sidewalks = [[4.39, 6.01], [-5.92, -4.39]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.53, 2.53]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "laing"
+name = "Laing Street"
+start = "Eastern Avenue"
+end = "Queen Street East"
+start_at = [5145.4, -4773.8]
+end_at = [5082.0, -4586.6]
+curbs = [3.54, -3.54]
+sidewalks = [[3.7, 5.07], [-5.24, -3.7]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.84, -1.84]
+numbers_grow = [0, 1]
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "eastern_east_shore_2"
+name = "Eastern Avenue"
+start = "Minto Street"
+end = "Woodfield Road"
+start_at = [5392.4, -4693.7]
+end_at = [5633.2, -4609.5]
+curbs = [4.08, -4.08]
+sidewalks = [[4.32, 5.96], [-6.25, -4.31]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.38, 2.38]
+numbers_grow = [1, 0]
+speed_limit = 50
+signals_at = ["Woodfield Road"]
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "leslie_east_shore"
+name = "Leslie Street"
+start = "Wendy's drive thru"
+end = "Queen Street East"
+start_at = [4985.3, -5049.7]
+end_at = [4853.7, -4663.0]
+curbs = [7.05, -7.05]
+sidewalks = [[7.21, 9.03], [-9.24, -7.21]]
+lanes = { middle = 0.0, width = 3.43, count = 4 }
+drive = [-1.71, 1.71]
+ride = [-5.35, 5.35]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Eastern Avenue", "Queen Street East"]
+margins = [75, 75]
+
+[[streets]]
+key = "winners_circle"
+name = "Winners Circle"
+start = "Lake Shore Boulevard East"
+end = "Lark Street"
+start_at = [6589.7, -4580.1]
+end_at = [6446.0, -4133.4]
+curbs = [3.78, -3.78]
+sidewalks = [[3.94, 5.44], [-5.45, -3.94]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.08, 2.08]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "leuty"
+name = "Leuty Avenue"
+start = "Queen Street East"
+end = "Alfresco Lawn"
+start_at = [7547.2, -3771.6]
+end_at = [7661.5, -4128.4]
+curbs = [3.75, -3.75]
+sidewalks = [[3.91, 5.28], [-5.36, -3.91]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.05, 2.05]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "scarboro_beach"
+name = "Scarboro Beach Boulevard"
+start = "Queen Street East"
+end = "Hubbard Boulevard"
+start_at = [7792.2, -3695.7]
+end_at = [7906.7, -4052.3]
+curbs = [4.27, -4.27]
+sidewalks = [[4.43, 6.05], [-5.97, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "nursewood"
+name = "Nursewood Road"
+start = "Lake Front"
+end = "Queen Street East"
+start_at = [8855.9, -3629.9]
+end_at = [8777.4, -3393.1]
+curbs = [4.42, -4.42]
+sidewalks = [[4.58, 5.74], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.72, 2.72]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "balmy"
+name = "Balmy Avenue"
+start = "Munro Park Avenue"
+end = "Silver Birch Avenue"
+start_at = [8581.7, -3568.8]
+end_at = [8491.1, -3598.6]
+curbs = [3.69, -3.69]
+sidewalks = [[3.85, 4.67], [-5.51, -3.88]]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.99, 1.99]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "woodbine_mews"
+name = "Woodbine Mews"
+start = "Woodbine Avenue"
+end = "Woodbine Avenue"
+start_at = [6835.7, -4086.6]
+end_at = [6900.1, -4065.0]
+curbs = [3.5, -3.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.75, 1.75]
+ride = [-1.75, 1.75]
+numbers_grow = [1, 0]
+surface = "asphalt"
+margins = [75, 75]
+
+[[streets]]
+key = "kewbeach_1"
+name = "Kewbeach Avenue"
+start = "Woodbine Avenue"
+end = "Kenilworth Avenue"
+start_at = [6925.1, -4355.7]
+end_at = [7229.8, -4241.0]
+curbs = [6.13, -6.13]
+sidewalks = [[6.29, 7.69], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-4.43, 4.43]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "balsam"
+name = "Balsam Avenue"
+start = "Queen Street East"
+end = "Hubbard Boulevard"
+start_at = [8079.9, -3607.8]
+end_at = [8176.1, -3902.5]
+curbs = [3.38, -3.38]
+sidewalks = [[3.54, 4.44], [-4.67, -3.54]]
+lanes = { middle = 0.0, width = 3.28, count = 2 }
+drive = [-1.64, -1.64]
+ride = [-1.68, -1.68]
+numbers_grow = [0, 1]
+speed_limit = 30
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "brick"
+name = "Brick Court"
+start = "Memory Lane"
+end = "Sears Street"
+start_at = [4950.9, -4697.4]
+end_at = [4971.3, -4760.1]
+curbs = [4.02, -4.02]
+sidewalks = [[4.18, 5.79], [-5.98, -4.18]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.32, 2.32]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "knox_2"
+name = "Knox Avenue"
+start = "Woodfield Road"
+end = "Eastern Avenue"
+start_at = [5335.4, -4952.4]
+end_at = [5254.7, -4736.9]
+curbs = [4.89, -4.89]
+sidewalks = [[5.05, 6.69], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.19, 3.19]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Eastern Avenue"]
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "woodward"
+name = "Woodward Avenue"
+start = "Queen Street East"
+end = "Eastern Avenue"
+start_at = [5691.2, -4383.9]
+end_at = [5748.2, -4539.4]
+curbs = [4.76, -4.76]
+sidewalks = [[4.92, 6.4], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.06, 3.06]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "sarah_ashbridge"
+name = "Sarah Ashbridge Avenue"
+start = "Lake Shore Boulevard East"
+end = "Lockwood Road"
+start_at = [6666.6, -4506.0]
+end_at = [6536.9, -4102.9]
+curbs = [3.8, -3.8]
+sidewalks = [[3.96, 5.49], [-5.45, -3.96]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.1, 2.1]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "woodbine_2"
+name = "Woodbine Avenue"
+start = "Kewbeach Avenue"
+end = "Lake Shore Boulevard East"
+start_at = [6925.1, -4355.7]
+end_at = [6884.0, -4244.2]
+curbs = [3.8, -3.8]
+sidewalks = [[18.21, 21.85], [-5.26, -3.96]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.1, -2.1]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+one_way = true
+margins = [75, 0]
+
+[[streets]]
+key = "hubbard_1"
+name = "Hubbard Boulevard"
+start = "Alfresco Lawn"
+end = "Glen Manor Drive"
+start_at = [7747.4, -4088.2]
+end_at = [7970.4, -3986.6]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 5.91], [-5.77, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "avion"
+name = "Avion Avenue"
+start = "Glen Manor Drive"
+end = "MacLean Avenue"
+start_at = [7894.7, -3751.2]
+end_at = [8018.0, -3709.6]
+curbs = [4.13, -4.13]
+sidewalks = [[4.29, 6.01], [-5.51, -4.29]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.43, 2.43]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "kewbeach_2"
+name = "Kewbeach Avenue"
+start = "Waverley Road"
+end = "Kenilworth Avenue"
+start_at = [7310.5, -4214.1]
+end_at = [7229.8, -4241.0]
+curbs = [6.06, -6.06]
+sidewalks = [[], [-7.53, -6.22]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-4.36, -4.36]
+numbers_grow = [-1, 0]
+speed_limit = 30
+one_way = true
+margins = [75, 0]
+
+[[streets]]
+key = "beech"
+name = "Beech Avenue"
+start = "Fir Avenue"
+end = "Queen Street East"
+start_at = [8337.3, -3755.1]
+end_at = [8268.6, -3549.9]
+curbs = [3.38, -3.38]
+sidewalks = [[3.54, 4.87], [-4.55, -3.54]]
+lanes = { middle = 0.0, width = 3.28, count = 2 }
+drive = [-1.64, -1.64]
+ride = [-1.68, -1.68]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Queen Street East"]
+one_way = true
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "knox_1"
+name = "Knox Avenue"
+start = "Queen Street East"
+end = "Eastern Avenue"
+start_at = [5192.0, -4549.5]
+end_at = [5254.7, -4736.9]
+curbs = [3.52, -3.52]
+sidewalks = [[3.68, 5.03], [-5.46, -3.68]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.82, -1.82]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Eastern Avenue"]
+one_way = true
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "mosley_east_shore"
+name = "Mosley Street"
+start = "Tim Hortons drive thru"
+end = "Leslie Street"
+start_at = [4891.0, -4982.1]
+end_at = [4953.7, -4961.6]
+curbs = [6.36, -6.36]
+sidewalks = [[6.52, 8.11], [-10.22, -8.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-4.66, 4.66]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "connaught_1"
+name = "Connaught Avenue"
+start = "Queen Street East"
+end = "Woodfield Road"
+start_at = [5482.1, -4453.4]
+end_at = [5513.6, -4547.9]
+curbs = [6.0, -6.0]
+sidewalks = [[6.16, 8.01], [-7.95, -6.16]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-4.3, 4.3]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "glenfern"
+name = "Glenfern Avenue"
+start = "Munro Park Avenue"
+end = "Silver Birch Avenue"
+start_at = [8614.5, -3676.3]
+end_at = [8525.2, -3704.0]
+curbs = [4.44, -4.44]
+sidewalks = [[4.6, 5.97], [-5.79, -4.6]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.74, 2.74]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "buller"
+name = "Buller Avenue"
+start = "Kippendavie Avenue"
+end = "Andy Olvet Lane"
+start_at = [7039.7, -4199.3]
+end_at = [6963.9, -4224.3]
+curbs = [3.86, -3.86]
+sidewalks = [[4.02, 4.98], [-5.1, -4.02]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.16, 2.16]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "alfresco_lawn"
+name = "Alfresco Lawn"
+start = "Hubbard Boulevard"
+end = "Lee Avenue"
+start_at = [7747.4, -4088.2]
+end_at = [7552.7, -4161.4]
+curbs = [5.55, -5.55]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.85, 3.85]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "hubbard_2"
+name = "Hubbard Boulevard"
+start = "Balsam Avenue"
+end = "Glen Manor Drive"
+start_at = [8176.1, -3902.5]
+end_at = [7970.4, -3986.6]
+curbs = [4.18, -4.18]
+sidewalks = [[4.34, 5.84], [-5.85, -4.34]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.48, -2.48]
+numbers_grow = [1, 0]
+speed_limit = 30
+one_way = true
+margins = [75, 0]
+
+[[streets]]
+key = "agnes"
+name = "Agnes Lane"
+start = "Memory Lane"
+end = "Alton Avenue"
+start_at = [5059.6, -4660.8]
+end_at = [5041.0, -4600.3]
+curbs = [3.75, -3.75]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.88, 1.88]
+ride = [-1.88, 1.88]
+numbers_grow = [0, 1]
+surface = "asphalt"
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "connaught_2"
+name = "Connaught Avenue"
+start = "Woodfield Road"
+end = "Eastern Avenue"
+start_at = [5513.6, -4547.9]
+end_at = [5543.7, -4642.6]
+curbs = [3.81, -3.81]
+sidewalks = [[3.97, 5.27], [-5.43, -3.97]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.11, -2.11]
+numbers_grow = [0, 1]
+speed_limit = 40
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "violet"
+name = "Violet Avenue"
+start = "Leuty Avenue"
+end = "Lee Avenue"
+start_at = [7623.2, -4006.9]
+end_at = [7511.5, -4042.3]
+curbs = [4.38, -4.38]
+sidewalks = [[4.54, 6.03], [-5.96, -4.54]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.68, 2.68]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "fir"
+name = "Fir Avenue"
+start = "Balsam Avenue"
+end = "Beech Avenue"
+start_at = [8151.7, -3827.1]
+end_at = [8337.3, -3755.1]
+curbs = [2.87, -2.87]
+sidewalks = [[], [-3.98, -3.03]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.17, -1.17]
+numbers_grow = [1, 0]
+speed_limit = 30
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "minto_1"
+name = "Minto Street"
+start = "Sears Street"
+end = "Eastern Avenue"
+start_at = [5286.2, -4631.4]
+end_at = [5374.2, -4602.0]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 6.66], [-6.29, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [1, 0]
+margins = [75, 0]
+
+[[streets]]
+key = "hazel"
+name = "Hazel Avenue"
+start = "Balsam Avenue"
+end = "Beech Avenue"
+start_at = [8106.8, -3688.2]
+end_at = [8300.5, -3648.0]
+curbs = [2.11, -2.11]
+sidewalks = [[2.27, 3.3], []]
+lanes = { middle = 0.0, width = 2.01, count = 2 }
+drive = [-0.84, 0.84]
+ride = [-1.06, 1.06]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "minto_2"
+name = "Minto Street"
+start = "Sears Street"
+end = "Eastern Avenue"
+start_at = [5363.4, -4605.7]
+end_at = [5392.4, -4693.7]
+curbs = [4.34, -4.34]
+sidewalks = [[], [-6.02, -4.5]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [0, -1]
+margins = [0, 75]
+
+[[streets]]
+key = "fernwood_park_1"
+name = "Fernwood Park Avenue"
+start = "Hazel Avenue"
+end = "Fir Avenue"
+start_at = [8199.9, -3677.3]
+end_at = [8226.9, -3805.6]
+curbs = [3.14, -3.14]
+sidewalks = [[3.3, 4.22], [-4.58, -3.3]]
+lanes = { middle = 0.0, width = 3.04, count = 2 }
+drive = [-1.52, -1.52]
+ride = [-1.44, -1.44]
+numbers_grow = [0, 1]
+speed_limit = 30
+one_way = true
+margins = [75, 0]
+
+[[streets]]
+key = "bonfield"
+name = "Bonfield Avenue"
+start = "Glen Manor Drive"
+end = "MacLean Avenue"
+start_at = [7919.6, -3828.8]
+end_at = [8043.5, -3787.2]
+curbs = [4.38, -4.38]
+sidewalks = [[4.54, 6.15], [-5.75, -4.54]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.68, 2.68]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "park"
+name = "Park Avenue"
+start = "Willow Avenue"
+end = "Beech Avenue"
+start_at = [8431.2, -3724.7]
+end_at = [8337.3, -3755.1]
+curbs = [4.27, -4.27]
+sidewalks = [[4.43, 5.74], [-5.88, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.57, -2.57]
+numbers_grow = [1, 0]
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "selwood"
+name = "Selwood Avenue"
+start = "MacLean Avenue"
+end = "Glen Manor Drive"
+start_at = [8068.5, -3864.8]
+end_at = [7943.6, -3904.5]
+curbs = [4.38, -4.38]
+sidewalks = [[4.54, 5.9], [-6.0, -4.54]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.68, 2.68]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "fernwood_park_2"
+name = "Fernwood Park Avenue"
+start = "Fir Avenue"
+end = "Waterfront Recreational Trail"
+start_at = [8226.9, -3805.6]
+end_at = [8252.0, -3884.3]
+curbs = [3.19, -3.19]
+sidewalks = [[4.15, 5.58], [-6.63, -5.27]]
+lanes = { middle = 0.0, width = 3.09, count = 2 }
+drive = [-1.55, 1.55]
+ride = [-1.49, 1.49]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "outer_harbour_marina_driveway"
+name = "Outer Harbour Marina Driveway"
+start = "Leslie Spit Connector"
+end = "Waterfront Recreational Trail"
+start_at = [5160.3, -6437.4]
+end_at = [5030.6, -6339.8]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 75]
+
+[[streets]]
+key = "south_service"
+name = "South Service Road"
+start = "Waterfront Recreational Trail"
+end = "its end"
+start_at = [5362.7, -5679.8]
+end_at = [5986.2, -5237.7]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "apsc_access_2"
+name = "APSC Access Road"
+start = "Leslie Street"
+end = "APSC Loop"
+via = [[5220.0, -8202.3], [4940.2, -8150.7]]
+along = ["service"]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 0]
+
+[[streets]]
+key = "north_service"
+name = "North Service Road"
+start = "Waterfront Recreational Trail"
+end = "Leslie Street"
+start_at = [5560.5, -5120.4]
+end_at = [5186.3, -5399.8]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "tim_hortons_thru"
+name = "Tim Hortons drive thru"
+start = "Wendy's drive thru"
+end = "Leslie Street"
+start_at = [4906.9, -5037.9]
+end_at = [4971.8, -5070.5]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+one_way = true
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "woodfield_2"
+name = "Woodfield Road"
+start = "Eastern Avenue"
+end = "Knox Avenue"
+start_at = [5633.2, -4609.5]
+end_at = [5335.4, -4952.4]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 75]
+
+[[streets]]
+key = "ashbridges_bay_park_3"
+name = "Ashbridges Bay Park Road"
+start = "Waterfront Recreational Trail"
+end = "Waterfront Recreational Trail"
+via = [[6285.6, -4946.1], [6327.6, -4998.7], [6381.8, -4946.4], [6285.6, -4946.1]]
+along = ["service"]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+one_way = true
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [10, 0]
+
+[[streets]]
+key = "peggy_delaney"
+name = "Peggy Delaney Way"
+start = "Lee Avenue"
+end = "Leuty Avenue"
+start_at = [7449.6, -3854.4]
+end_at = [7562.0, -3817.2]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "ashbridges_bay_loop"
+name = "Ashbridge's Bay Loop"
+start = "Lake Shore Boulevard East"
+end = "Lake Shore Boulevard East"
+start_at = [6514.4, -4639.9]
+end_at = [6569.7, -4595.8]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+one_way = true
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "bloomsday"
+name = "Bloomsday Way"
+start = "Scarboro Beach Boulevard"
+end = "Glen Manor Drive"
+start_at = [7806.2, -3740.0]
+end_at = [7883.4, -3716.6]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "apsc_access_1"
+name = "APSC Access Road"
+start = "APSC Loop"
+end = "APSC Loop"
+via = [[4940.2, -8150.7], [4893.6, -8143.2], [4904.5, -8160.9], [4940.2, -8150.7]]
+along = ["service"]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 0]
+
+[[streets]]
+key = "ashbridges_bay_park_1"
+name = "Ashbridges Bay Park Road"
+start = "Emdaabiimok Avenue"
+end = "Waterfront Recreational Trail"
+start_at = [6100.2, -4753.0]
+end_at = [6283.9, -4813.4]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 0]
+
+[[streets]]
+key = "sandycove"
+name = "Sandycove Way"
+start = "Leuty Avenue"
+end = "Wineva Avenue"
+start_at = [7562.0, -3817.2]
+end_at = [7650.9, -3788.8]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "ashbridges_bay_park_2"
+name = "Ashbridges Bay Park Road"
+start = "Waterfront Recreational Trail"
+end = "Waterfront Recreational Trail"
+start_at = [6289.0, -4819.6]
+end_at = [6285.6, -4946.1]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 0]
+
+[[streets]]
+key = "stephens_green"
+name = "Stephen's Green Way"
+start = "Wineva Avenue"
+end = "Hammersmith Avenue"
+start_at = [7650.7, -3787.9]
+end_at = [7728.8, -3763.0]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "liffey"
+name = "Liffey Way"
+start = "Hammersmith Avenue"
+end = "Scarboro Beach Boulevard"
+start_at = [7728.8, -3763.0]
+end_at = [7806.2, -3740.0]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "martin_goodman_east_shore_1"
+name = "Martin Goodman Trail"
+start = "Waterfront Recreational Trail"
+end = "Waterfront Recreational Trail"
+via = [[5162.6, -5092.7], [5905.3, -4835.0], [6091.5, -4768.9]]
+along = ["cycleway", "footway", "path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [75, 0]
+
+[[streets]]
+key = "martin_goodman_east_shore_3"
+name = "Martin Goodman Trail"
+start = "Waterfront Recreational Trail"
+end = "Waterfront Recreational Trail"
+via = [[6348.2, -4821.2], [7209.3, -4347.2]]
+along = ["cycleway", "footway", "path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "martin_goodman_east_shore_5"
+name = "Martin Goodman Trail"
+start = "Waterfront Recreational Trail"
+end = "Silver Birch Avenue"
+via = [[7896.1, -4060.3], [8536.0, -3739.1]]
+along = ["cycleway", "footway", "path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 75]
+
+[[streets]]
+key = "waterfront_east_shore_7"
+name = "Waterfront Recreational Trail"
+start = "Unwin Avenue"
+end = "Leslie Street"
+via = [[4984.5, -6375.8], [5467.5, -5877.3]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "leslie_spit_connector_2"
+name = "Leslie Spit Connector"
+start = "Leslie Street"
+end = "Outer Harbour Marina Driveway"
+via = [[5642.2, -6522.3], [5408.6, -6489.0]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "east_shore_path_7"
+name = "Lakeside path"
+start = "Emdaabiimok Avenue"
+end = "Eastern Avenue"
+via = [[6007.9, -4410.6], [6120.3, -4495.8], [6070.6, -4368.4]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "east_shore_path_19"
+name = "Lakeside path"
+start = "The Boardwalk"
+end = "its end"
+via = [[6655.0, -5381.8], [6647.4, -5435.4]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "east_shore_path_3"
+name = "Lakeside path"
+start = "Len Stanley Way"
+end = "Waterfront Recreational Trail"
+via = [[7459.4, -4104.7], [7481.0, -4267.0]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "martin_goodman_east_shore_4"
+name = "Martin Goodman Trail"
+start = "Waterfront Recreational Trail"
+end = "Waterfront Recreational Trail"
+via = [[7209.3, -4347.2], [7896.1, -4060.3]]
+along = ["cycleway", "footway", "path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "waterfront_east_shore_6"
+name = "Waterfront Recreational Trail"
+start = "North Service Road"
+end = "Leslie Street"
+via = [[5193.0, -5395.3], [5514.3, -5929.8]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "leslie_spit_connector_1"
+name = "Leslie Spit Connector"
+start = "Waterfront Recreational Trail"
+end = "Outer Harbour Marina Driveway"
+via = [[5040.1, -6339.0], [5319.6, -6433.0]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "waterfront_east_shore_3"
+name = "Waterfront Recreational Trail"
+start = "Lake Shore Boulevard Recreational Trail"
+end = "Lake Shore Boulevard Recreational Trail"
+via = [[4989.9, -5110.0], [5552.1, -4914.6]]
+along = ["cycleway", "path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "east_shore_path_12"
+name = "Lakeside path"
+start = "Lake Shore Boulevard Recreational Trail"
+end = "Lake Shore Boulevard Recreational Trail"
+via = [[6191.9, -4689.4], [6234.6, -4457.1], [6442.1, -4607.7]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "east_shore_path_17"
+name = "Lakeside path"
+start = "The Boardwalk"
+end = "The Boardwalk"
+via = [[6467.5, -4892.0], [6655.0, -5381.8]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "waterfront_east_shore_1"
+name = "Waterfront Recreational Trail"
+start = "Lake Shore Boulevard East"
+end = "Lake Shore Boulevard East"
+via = [[6901.8, -4385.5], [6729.0, -4552.9]]
+along = ["cycleway", "path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "waterfront_east_shore_5"
+name = "Waterfront Recreational Trail"
+start = "Lake Shore Boulevard East"
+end = "North Service Road"
+via = [[5045.9, -5135.9], [5193.0, -5395.3]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "waterfront_east_shore_2"
+name = "Waterfront Recreational Trail"
+start = "Lake Shore Boulevard Recreational Trail"
+end = "Lake Shore Boulevard East"
+via = [[5552.1, -4914.6], [6091.5, -4764.9]]
+along = ["cycleway", "path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "east_shore_path_9"
+name = "Lakeside path"
+start = "Emdaabiimok Avenue"
+end = "Eastern Avenue"
+via = [[6034.4, -4460.6], [6069.5, -4377.4]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "east_shore_path_15"
+name = "Lakeside path"
+start = "Waterfront Recreational Trail"
+end = "The Boardwalk"
+via = [[6348.6, -4825.2], [6485.9, -4890.0]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "east_shore_path_6"
+name = "Lakeside path"
+start = "Northern Dancer Boulevard"
+end = "Northern Dancer Boulevard"
+via = [[6487.0, -4590.9], [6355.8, -4175.2]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "east_shore_path_2"
+name = "Lakeside path"
+start = "Kewbeach Avenue"
+end = "Queen Street East"
+via = [[7321.8, -4221.5], [7464.1, -3934.6], [7365.9, -3839.0]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "east_shore_path_18"
+name = "Lakeside path"
+start = "The Boardwalk"
+end = "The Boardwalk"
+via = [[6757.1, -5265.4], [6854.5, -4985.6], [6600.0, -5144.1]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "waterfront_east_shore_4"
+name = "Waterfront Recreational Trail"
+start = "Lake Shore Boulevard East"
+end = "Leslie Street"
+via = [[5159.0, -5094.4], [5029.8, -5140.8]]
+along = ["cycleway", "path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "east_shore_path_4"
+name = "Lakeside path"
+start = "Eastern Avenue"
+end = "Northern Dancer Boulevard"
+via = [[6278.9, -4278.4], [6355.5, -4180.3]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "east_shore_path_16"
+name = "Lakeside path"
+start = "The Boardwalk"
+end = "The Boardwalk"
+via = [[6410.9, -5031.6], [6576.9, -5138.8]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "lake_shore_east_shore"
+name = "Lake Shore Boulevard Recreational Trail"
+start = "Emdaabiimok Avenue"
+end = "Lake Shore Boulevard East"
+via = [[6081.2, -4736.2], [6520.8, -4618.6]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "east_shore_path_1"
+name = "Lakeside path"
+start = "Lee Avenue"
+end = "Lee Avenue"
+via = [[7462.5, -4029.5], [7404.5, -3886.9]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "east_shore_path_13"
+name = "Lakeside path"
+start = "Lake Shore Boulevard Recreational Trail"
+end = "Lake Shore Boulevard Recreational Trail"
+via = [[6113.7, -4724.6], [6300.3, -4583.5], [6440.8, -4604.8]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "martin_goodman_east_shore_2"
+name = "Martin Goodman Trail"
+start = "Waterfront Recreational Trail"
+end = "Waterfront Recreational Trail"
+via = [[6091.5, -4768.9], [6348.2, -4821.2]]
+along = ["cycleway", "footway", "path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "east_shore_path_5"
+name = "Lakeside path"
+start = "Eastern Avenue"
+end = "Northern Dancer Boulevard"
+via = [[6250.5, -4282.4], [6346.9, -4446.9]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "east_shore_path_10"
+name = "Lakeside path"
+start = "Northern Dancer Boulevard"
+end = "Lake Shore Boulevard Recreational Trail"
+via = [[6319.9, -4443.5], [6261.0, -4592.9]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "east_shore_path_11"
+name = "Lakeside path"
+start = "Lake Shore Boulevard Recreational Trail"
+end = "Lake Shore Boulevard Recreational Trail"
+via = [[6482.7, -4594.7], [6427.9, -4566.1], [6360.1, -4645.9]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "east_shore_path_14"
+name = "Lakeside path"
+start = "Lake Shore Boulevard Recreational Trail"
+end = "Lake Shore Boulevard Recreational Trail"
+via = [[6098.1, -4723.7], [6167.6, -4643.2]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "east_shore_path_8"
+name = "Lakeside path"
+start = "Northern Dancer Boulevard"
+end = "Northern Dancer Boulevard"
+via = [[6311.0, -4442.6], [6420.5, -4357.0]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+
+# ---- the rides
+
+[[rides]]
+name = "Martin Goodman Trail: Leslie Street to the Beaches"
+streets = ["lake_shore_east_east_shore_3", "martin_goodman_east_shore_1", "martin_goodman_east_shore_2", "martin_goodman_east_shore_3", "martin_goodman_east_shore_4", "martin_goodman_east_shore_5", "-silver_birch"]
+
+[[rides]]
+name = "Queen Street East: Yonge Street to Fallingbrook Road"
+streets = ["queen_east", "queen_east_downtown_1", "queen_east_downtown_2", "queen_east_downtown_3", "queen_east_downtown_4", "queen_east_downtown_5", "queen_east_east_shore_1", "queen_east_east_shore_2", "queen_east_east_shore_3", "queen_east_east_shore_4", "queen_east_east_shore_5", "queen_east_east_shore_6", "queen_east_east_shore_7"]

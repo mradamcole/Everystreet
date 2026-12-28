@@ -1,0 +1,2411 @@
+# Lawrence Avenue and Eglinton Avenue, from Scarlett Road to Victoria Park Avenue.
+# Named in "street_files" of place.toml, whose streets come first. places/README.md explains every field.
+# Widths, sidewalks and lanes were measured on the outlines of the City (pipeline/measure_streets.py) or, for trails and drives, taken from the map. Main streets come first, as those that come first own the ground; trails come last.
+
+# From curb to curb, in metres; of a street in several widths, the one in the middle.
+[road_widths_m]
+"Lawrence Avenue West" = 15.0
+"Lawrence Avenue East" = 15.1
+"Eglinton Avenue West" = 15.9
+"Eglinton Avenue East" = 9.1
+
+
+[[streets]]
+key = "lawrence_west_37"
+name = "Lawrence Avenue West"
+start = "Avenue Road"
+end = "Greer Road"
+start_at = [-2102.3, 1769.8]
+end_at = [-1607.8, 1928.5]
+curbs = [7.65, -7.65]
+sidewalks = [[7.81, 9.51], [-9.7, -7.86]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.95, 5.95]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Chatsworth Drive"]
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_1"
+name = "Lawrence Avenue West"
+start = "Scarlett Road"
+end = "Humber River Recreational Trail"
+start_at = [-10795.9, -1086.5]
+end_at = [-10578.7, -986.9]
+curbs = [6.43, -6.43]
+sidewalks = [[6.59, 8.41], [-8.2, -6.59]]
+lanes = { middle = 0.0, width = 3.11, count = 4 }
+drive = [-1.56, 1.56]
+ride = [-4.73, 4.73]
+numbers_grow = [-1, 0]
+is_main = true
+signals_at = ["Scarlett Road"]
+margins = [75, 0]
+
+[[streets]]
+key = "lawrence_west_5"
+name = "Lawrence Avenue West"
+start = "Rosemount Avenue"
+end = "Vimy Avenue"
+start_at = [-9945.8, -758.8]
+end_at = [-9301.6, -541.8]
+curbs = [7.52, -7.52]
+sidewalks = [[7.68, 9.28], [-13.38, -11.24]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.82, 5.82]
+numbers_grow = [-1, 0]
+is_main = true
+signals_at = ["Ralph Street", "Pine Street"]
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_14"
+name = "Lawrence Avenue West"
+start = "De Marco Boulevard"
+end = "Keele Street"
+start_at = [-8156.6, -195.4]
+end_at = [-7309.7, 82.7]
+curbs = [7.69, -7.69]
+sidewalks = [[9.15, 10.48], [-10.32, -8.85]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.99, 5.99]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Culford Road", "Pimlico Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_26"
+name = "Lawrence Avenue West"
+start = "Marlee Avenue"
+end = "Corona Street"
+start_at = [-4579.1, 984.9]
+end_at = [-5103.3, 819.2]
+curbs = [9.17, -9.17]
+sidewalks = [[12.72, 14.11], [-11.89, -10.39]]
+lanes = { middle = 0.0, width = 3.01, count = 6 }
+drive = [-1.8, 1.8]
+ride = [-7.47, 7.47]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Marlee Avenue", "Blossomfield Drive", "Bolingbroke Road", "Corona Street", "Via Bagnato"]
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_22"
+name = "Lawrence Avenue West"
+start = "Caledonia Road"
+end = "Dufferin Street"
+start_at = [-6179.0, 499.3]
+end_at = [-5344.6, 774.5]
+curbs = [7.71, -7.71]
+sidewalks = [[11.15, 12.54], [-13.29, -11.47]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.01, 6.01]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Dufflaw Road", "Apex Road", "Good Shepherd Court"]
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_19"
+name = "Lawrence Avenue West"
+start = "Redberry Parkway"
+end = "Benton Road"
+start_at = [-6784.7, 302.8]
+end_at = [-6634.1, 350.9]
+curbs = [11.19, -11.19]
+sidewalks = [[11.35, 12.81], [-14.24, -12.83]]
+lanes = { middle = 0.0, width = 3.6, count = 6 }
+drive = [-1.8, 1.8]
+ride = [-9.49, 9.49]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Benton Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_30"
+name = "Lawrence Avenue West"
+start = "Varna Drive"
+end = "Bathurst Street"
+start_at = [-3921.3, 1192.7]
+end_at = [-3341.8, 1384.2]
+curbs = [7.73, -7.73]
+sidewalks = [[9.28, 10.96], [-13.22, -11.76]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.03, 6.03]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Varna Drive", "Brookview Drive", "Brucewood Crescent", "Glenmount Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_6"
+name = "Lawrence Avenue East"
+start = "Bayview Wood"
+end = "Bayview Avenue"
+start_at = [428.8, 2417.7]
+end_at = [518.3, 2397.9]
+curbs = [4.2, -4.2]
+sidewalks = [[13.6, 15.17], [-5.79, -4.36]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.5, -2.5]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_4"
+name = "Lawrence Avenue East"
+start = "Mount Pleasant Road"
+end = "Wanless Crescent"
+start_at = [-613.9, 2238.4]
+end_at = [-70.7, 2408.8]
+curbs = [8.27, -8.27]
+sidewalks = [[8.43, 9.83], [-9.99, -8.43]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.57, 6.57]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Mount Pleasant Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_32"
+name = "Lawrence Avenue East"
+start = "Victoria Park Avenue"
+end = "Carnforth Road"
+start_at = [6243.9, 4105.9]
+end_at = [5879.9, 4044.4]
+curbs = [11.82, -11.82]
+sidewalks = [[14.83, 16.16], [-19.37, -17.72]]
+lanes = { middle = 0.0, width = 3.6, count = 6 }
+drive = [-1.8, 1.8]
+ride = [-10.12, 10.12]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["Carnforth Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_23"
+name = "Lawrence Avenue East"
+start = "Underhill Drive"
+end = "Don Valley Parkway"
+start_at = [5080.6, 3947.2]
+end_at = [4607.6, 3817.9]
+curbs = [12.69, -12.69]
+sidewalks = [[13.98, 15.6], [-14.75, -13.48]]
+lanes = { middle = 0.0, width = 3.6, count = 6 }
+drive = [-1.8, 1.8]
+ride = [-10.99, 10.99]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "lawrence_east_21"
+name = "Lawrence Avenue East"
+start = "Woodcliff Place"
+end = "Don Mills Road"
+start_at = [4135.4, 3684.2]
+end_at = [3695.9, 3546.9]
+curbs = [7.7, -7.7]
+sidewalks = [[12.71, 14.16], [-11.17, -9.57]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.0, 6.0]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["The Donway East"]
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_15"
+name = "Lawrence Avenue East"
+start = "The Donway West"
+end = "Don Mills Trail"
+start_at = [3327.9, 3429.9]
+end_at = [2719.8, 3240.5]
+curbs = [7.68, -7.68]
+sidewalks = [[10.56, 12.06], [-11.61, -10.15]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.98, 5.98]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_27"
+name = "Lawrence Avenue East"
+start = "Railside Road"
+end = "Marthclare Avenue"
+via = [[5630.9, 4018.3], [5587.7, 4021.4], [5469.1, 3999.9]]
+along = ["secondary"]
+curbs = [6.8, -6.8]
+sidewalks = [[], [-10.97, -9.72]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-5.1, -5.1]
+numbers_grow = [-1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["Curlew Drive", "Railside Road"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_22"
+name = "Eglinton Avenue West"
+start = "Bathurst Street"
+end = "Latimer Avenue"
+start_at = [-2912.6, -622.3]
+end_at = [-2143.2, -383.2]
+curbs = [8.31, -8.31]
+sidewalks = [[8.47, 10.19], [-10.06, -8.47]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.61, 6.61]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Bathurst Street", "Old Forest Hill Road", "Vesta Drive", "Spadina Road", "Chaplin Crescent"]
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_28"
+name = "Eglinton Avenue West"
+start = "Highbourne Road"
+end = "Yonge Street"
+start_at = [-1457.0, -168.2]
+end_at = [-737.6, 56.7]
+curbs = [8.31, -8.31]
+sidewalks = [[8.47, 11.75], [-11.47, -8.48]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.61, 6.61]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Oriole Parkway", "Oriole Parkway", "Lascelles Boulevard", "Duplex Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_8"
+name = "Eglinton Avenue West"
+start = "Guestville Avenue"
+end = "Black Creek Drive"
+via = [[-8112.1, -2299.9], [-7330.4, -2056.6]]
+along = ["primary"]
+curbs = [5.81, -5.81]
+sidewalks = [[], [-10.33, -8.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-4.11, -4.11]
+numbers_grow = [-1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["Weston Road", "Keelesdale Road", "Black Creek Drive"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_3"
+name = "Eglinton Avenue West"
+start = "Eglinton West Path"
+end = "Eglinton West Path"
+start_at = [-8858.7, -2590.9]
+end_at = [-9542.8, -2579.3]
+curbs = [7.97, -7.97]
+sidewalks = [[10.58, 12.68], []]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.27, 6.27]
+numbers_grow = [-1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["Emmett Avenue"]
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "eglinton_west_17"
+name = "Eglinton Avenue West"
+start = "Park Hill Road"
+end = "Jimmy Wisdom Way"
+start_at = [-3853.9, -920.7]
+end_at = [-4655.8, -1172.5]
+curbs = [7.84, -7.84]
+sidewalks = [[8.0, 10.04], [-10.02, -8.0]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.14, 6.14]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Marlee Avenue", "Oakwood Avenue", "Glenholme Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_15"
+name = "Eglinton Avenue West"
+start = "Chamberlain Avenue"
+end = "Blackthorn Avenue"
+start_at = [-5371.6, -1404.3]
+end_at = [-6101.9, -1687.5]
+curbs = [7.68, -7.68]
+sidewalks = [[7.84, 9.74], [-9.95, -7.84]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.98, 5.98]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Harvie Avenue", "Ronald Avenue", "Caledonia Road", "Blackthorn Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_12"
+name = "Eglinton Avenue West"
+start = "Glenhaven Street"
+end = "Keele Street"
+start_at = [-6440.6, -1754.9]
+end_at = [-6785.3, -1869.2]
+curbs = [7.64, -7.64]
+sidewalks = [[7.8, 9.51], [-9.97, -7.8]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.94, 5.94]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Richardson Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_2"
+name = "Eglinton Avenue East"
+start = "Mount Pleasant Road"
+end = "Marmot Street"
+start_at = [-70.3, 257.4]
+end_at = [450.0, 413.7]
+curbs = [8.26, -8.26]
+sidewalks = [[8.42, 10.88], [-10.78, -8.42]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.56, 6.56]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Forman Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_4"
+name = "Eglinton Avenue East"
+start = "Mann Avenue"
+end = "Donlea Drive"
+start_at = [868.7, 541.0]
+end_at = [1251.6, 656.7]
+curbs = [9.77, -9.77]
+sidewalks = [[9.93, 11.66], [-11.92, -9.93]]
+lanes = { middle = 0.0, width = 3.21, count = 6 }
+drive = [-1.8, 1.8]
+ride = [-8.07, 8.07]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Bayview Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_6"
+name = "Eglinton Avenue East"
+start = "Sutherland Drive"
+end = "Brentcliffe Road"
+start_at = [1761.0, 812.4]
+end_at = [2354.3, 993.3]
+curbs = [9.03, -9.03]
+sidewalks = [[9.19, 10.91], [-11.72, -10.14]]
+lanes = { middle = 0.0, width = 2.96, count = 6 }
+drive = [-1.8, 1.8]
+ride = [-7.33, 7.33]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Sutherland Drive", "Laird Drive", "Brentcliffe Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_13"
+name = "Eglinton Avenue East"
+start = "Mike Palmateer Road"
+end = "Leslie Street"
+start_at = [3837.4, 1605.3]
+end_at = [3141.6, 1288.9]
+curbs = [5.99, -5.99]
+sidewalks = [[], [-10.45, -8.94]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-4.29, -4.29]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Leslie Street"]
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "eglinton_east_19"
+name = "Eglinton Avenue East"
+start = "Gervais Drive"
+end = "Wynford Drive"
+start_at = [4240.0, 1766.7]
+end_at = [5117.6, 2128.4]
+curbs = [4.54, -4.54]
+sidewalks = [[], [-8.68, -7.19]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.84, -2.84]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Gervais Drive"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_24"
+name = "Eglinton Avenue East"
+start = "Bermondsey Road"
+end = "Victoria Park Avenue"
+start_at = [6057.0, 2323.9]
+end_at = [6959.0, 2199.9]
+curbs = [4.43, -4.43]
+sidewalks = [[], [-7.15, -5.23]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.73, -2.73]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Bermondsey Road", "Victoria Park Avenue", "Victoria Park Avenue"]
+one_way = true
+margins = [0, 4]
+
+[[streets]]
+key = "lawrence_west_33"
+name = "Lawrence Avenue West"
+start = "Bathurst Street"
+end = "Ledbury Street"
+start_at = [-3242.1, 1416.1]
+end_at = [-2705.1, 1584.2]
+curbs = [7.54, -7.54]
+sidewalks = [[8.67, 10.22], [-9.57, -8.05]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.84, 5.84]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Glen Rush Boulevard", "Ledbury Street"]
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_38"
+name = "Lawrence Avenue West"
+start = "Greer Road"
+end = "Yonge Street"
+start_at = [-1607.8, 1928.5]
+end_at = [-1136.1, 2075.0]
+curbs = [7.65, -7.65]
+sidewalks = [[7.81, 9.46], [-9.37, -7.81]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.95, 5.95]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Duplex Avenue", "Jedburgh Road"]
+margins = [0, 75]
+
+[[streets]]
+key = "lawrence_west_36"
+name = "Lawrence Avenue West"
+start = "Avenue Road"
+end = "Edgecombe Avenue"
+via = [[-2102.3, 1769.8], [-2147.9, 1761.6], [-2211.7, 1736.9]]
+along = ["secondary"]
+curbs = [4.97, -4.97]
+sidewalks = [[14.37, 16.21], [-7.21, -5.13]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.27, -3.27]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Avenue Road"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_2"
+name = "Lawrence Avenue West"
+start = "Humber River Recreational Trail"
+end = "South Station Street"
+start_at = [-10571.5, -983.5]
+end_at = [-10127.9, -820.9]
+curbs = [6.44, -6.44]
+sidewalks = [[6.6, 8.09], [-8.16, -6.6]]
+lanes = { middle = 0.0, width = 3.12, count = 4 }
+drive = [-1.56, 1.56]
+ride = [-4.74, 4.74]
+numbers_grow = [-1, 0]
+is_main = true
+signals_at = ["Hickory Tree Road", "Little Avenue", "Weston Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_8"
+name = "Lawrence Avenue West"
+start = "Hearne Avenue"
+end = "Black Creek Drive"
+start_at = [-9153.8, -516.6]
+end_at = [-8531.5, -316.3]
+curbs = [7.66, -7.66]
+sidewalks = [[11.07, 12.36], [-9.92, -8.61]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.96, 5.96]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Blackstone Street", "Duckworth Street", "Brookhaven Drive"]
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_13"
+name = "Lawrence Avenue West"
+start = "De Marco Boulevard"
+end = "Olympia Drive"
+via = [[-8156.6, -195.4], [-8194.9, -199.4], [-8216.4, -213.9]]
+along = ["secondary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_25"
+name = "Lawrence Avenue West"
+start = "Corona Street"
+end = "Dufferin Street"
+start_at = [-5103.3, 819.2]
+end_at = [-5245.4, 792.0]
+curbs = [10.78, -10.78]
+sidewalks = [[13.0, 14.27], [-14.8, -13.42]]
+lanes = { middle = 0.0, width = 3.54, count = 6 }
+drive = [-1.8, 1.8]
+ride = [-9.08, 9.08]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Corona Street", "Via Bagnato"]
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_21"
+name = "Lawrence Avenue West"
+start = "Benton Road"
+end = "Caledonia Road"
+via = [[-6634.1, 350.9], [-6256.9, 468.2], [-6179.0, 499.3]]
+along = ["secondary"]
+curbs = [5.46, -5.46]
+sidewalks = [[], [-7.38, -5.62]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.76, -3.76]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Caledonia Road"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_15"
+name = "Lawrence Avenue West"
+start = "Keele Street"
+end = "Keele Street"
+via = [[-7152.8, 159.0], [-7309.7, 82.7]]
+along = ["secondary"]
+curbs = [3.85, -3.85]
+sidewalks = [[], [-8.36, -6.9]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.15, -2.15]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Keele Street"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_29"
+name = "Lawrence Avenue West"
+start = "Replin Road"
+end = "Varna Drive"
+start_at = [-4303.4, 1071.5]
+end_at = [-3921.3, 1192.7]
+curbs = [7.69, -7.69]
+sidewalks = [[9.53, 10.94], [-12.69, -11.27]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.99, 5.99]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Shermount Avenue", "Varna Drive"]
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_5"
+name = "Lawrence Avenue East"
+start = "Wanless Crescent"
+end = "Bayview Wood"
+start_at = [-70.7, 2408.8]
+end_at = [428.8, 2417.7]
+curbs = [7.53, -7.53]
+sidewalks = [[7.69, 9.28], [-9.15, -7.69]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.83, 5.83]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Mildenhall Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_2"
+name = "Lawrence Avenue East"
+start = "Mount Pleasant Road"
+end = "Mount Pleasant Road"
+start_at = [-613.9, 2238.4]
+end_at = [-685.3, 2215.7]
+curbs = [3.76, -3.76]
+sidewalks = [[14.58, 16.44], [-5.51, -3.92]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.06, -2.06]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Mount Pleasant Road", "Mount Pleasant Road"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_34"
+name = "Lawrence Avenue East"
+start = "Victoria Park Avenue"
+end = "Victoria Park Avenue"
+via = [[6331.3, 4139.2], [6243.9, 4105.9]]
+along = ["secondary"]
+curbs = [5.32, -5.32]
+sidewalks = [[], [-16.24, -14.61]]
+lanes = { middle = 0.0, width = 3.45, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.62, -3.62]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["Victoria Park Avenue"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_22"
+name = "Lawrence Avenue East"
+start = "Don Valley Parkway"
+end = "Woodcliff Place"
+start_at = [4607.6, 3817.9]
+end_at = [4135.4, 3684.2]
+curbs = [11.19, -11.19]
+sidewalks = [[13.23, 15.01], [-13.22, -11.75]]
+lanes = { middle = 0.0, width = 3.6, count = 6 }
+drive = [-1.8, 1.8]
+ride = [-9.49, 9.49]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_20"
+name = "Lawrence Avenue East"
+start = "Don Mills Road"
+end = "Karl Fraser Road"
+via = [[3695.9, 3546.9], [3639.7, 3535.8], [3547.9, 3499.0]]
+along = ["secondary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [-1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["Don Mills Road", "Don Mills Road"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_30"
+name = "Lawrence Avenue East"
+start = "Carnforth Road"
+end = "Curlew Drive"
+via = [[5879.9, 4044.4], [5746.5, 4031.6]]
+along = ["secondary"]
+curbs = [5.26, -5.26]
+sidewalks = [[], [-8.37, -6.9]]
+lanes = { middle = 0.0, width = 3.4, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.56, -3.56]
+numbers_grow = [-1, 0]
+speed_limit = 60
+is_main = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_26"
+name = "Lawrence Avenue East"
+start = "Marthclare Avenue"
+end = "Marthclare Avenue"
+start_at = [5469.1, 3999.9]
+end_at = [5205.9, 3967.9]
+curbs = [11.98, -11.98]
+sidewalks = [[15.33, 16.83], [-14.12, -12.14]]
+lanes = { middle = 0.0, width = 3.6, count = 6 }
+drive = [-1.8, 1.8]
+ride = [-10.28, 10.28]
+numbers_grow = [-1, 0]
+speed_limit = 60
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_13"
+name = "Lawrence Avenue East"
+start = "Banbury Road"
+end = "Don Mills Trail"
+via = [[2527.8, 3209.3], [2629.3, 3206.8], [2719.8, 3240.5]]
+along = ["secondary", "tertiary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Leslie Street", "Leslie Street"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_21"
+name = "Eglinton Avenue West"
+start = "Flanders Road"
+end = "Bathurst Street"
+start_at = [-3585.3, -836.2]
+end_at = [-2912.6, -622.3]
+curbs = [8.24, -8.24]
+sidewalks = [[8.4, 12.04], [-10.91, -8.4]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.54, 6.54]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Glen Cedar Road", "Old Park Road", "Rostrevor Road", "Bathurst Street"]
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_25"
+name = "Eglinton Avenue West"
+start = "Latimer Avenue"
+end = "Highbourne Road"
+start_at = [-2143.2, -383.2]
+end_at = [-1457.0, -168.2]
+curbs = [8.27, -8.27]
+sidewalks = [[8.43, 12.93], [-12.54, -8.43]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.57, 6.57]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Heddington Avenue", "Castle Knock Road", "Avenue Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_1"
+name = "Eglinton Avenue West"
+start = "Eglinton West Path"
+end = "Scarlett Road"
+via = [[-9542.8, -2579.3], [-9780.6, -2634.6]]
+along = ["primary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [-1, 0]
+speed_limit = 60
+is_main = true
+is_centred = false
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "eglinton_west_6"
+name = "Eglinton Avenue West"
+start = "Guestville Avenue"
+end = "Jane Street"
+start_at = [-8112.1, -2299.9]
+end_at = [-8697.3, -2538.2]
+curbs = [8.28, -8.28]
+sidewalks = [[13.51, 15.12], [-9.99, -8.44]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.58, 6.58]
+numbers_grow = [-1, 0]
+speed_limit = 60
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_16"
+name = "Eglinton Avenue West"
+start = "Jimmy Wisdom Way"
+end = "Chamberlain Avenue"
+start_at = [-4655.8, -1172.5]
+end_at = [-5371.6, -1404.3]
+curbs = [7.54, -7.54]
+sidewalks = [[7.73, 9.83], [-10.14, -7.72]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.84, 5.84]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Northcliffe Boulevard", "Dufferin Street", "Ennerdale Road", "Hartley Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_14"
+name = "Eglinton Avenue West"
+start = "Blackthorn Avenue"
+end = "Gabian Way"
+start_at = [-6101.9, -1687.5]
+end_at = [-6289.2, -1707.9]
+curbs = [9.7, -9.7]
+sidewalks = [[14.16, 16.35], [-16.43, -12.62]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-8.0, 8.0]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Blackthorn Avenue", "Gabian Way"]
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_11"
+name = "Eglinton Avenue West"
+start = "Keele Street"
+end = "Black Creek Drive"
+start_at = [-6785.3, -1869.2]
+end_at = [-7330.4, -2056.6]
+curbs = [9.84, -9.84]
+sidewalks = [[10.0, 11.47], [-13.35, -10.23]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-8.14, 8.14]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Keele Street", "Trethewey Drive", "Bicknell Avenue", "Municipal Drive"]
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_1"
+name = "Eglinton Avenue East"
+start = "Yonge Street"
+end = "Mount Pleasant Road"
+start_at = [-726.0, 60.0]
+end_at = [-81.8, 253.9]
+curbs = [8.24, -8.24]
+sidewalks = [[8.4, 13.36], [-13.23, -8.4]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.54, 6.54]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Dunfield Avenue", "Redpath Avenue"]
+margins = [75, 0]
+
+[[streets]]
+key = "eglinton_east_3"
+name = "Eglinton Avenue East"
+start = "Marmot Street"
+end = "Mann Avenue"
+start_at = [450.0, 413.7]
+end_at = [868.7, 541.0]
+curbs = [8.31, -8.31]
+sidewalks = [[8.47, 10.25], [-10.59, -8.47]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.61, 6.61]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Banff Road", "Hoyle Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_5"
+name = "Eglinton Avenue East"
+start = "Donlea Drive"
+end = "Sutherland Drive"
+start_at = [1251.6, 656.7]
+end_at = [1761.0, 812.4]
+curbs = [7.63, -7.63]
+sidewalks = [[7.79, 9.16], [-9.75, -7.79]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.93, 5.93]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Rumsey Road", "Sutherland Drive"]
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_7"
+name = "Eglinton Avenue East"
+start = "Brentcliffe Road"
+end = "Thursfield Crescent"
+start_at = [2354.3, 993.3]
+end_at = [2613.3, 1078.0]
+curbs = [10.42, -10.42]
+sidewalks = [[10.58, 12.21], [-12.28, -10.58]]
+lanes = { middle = 0.0, width = 3.42, count = 6 }
+drive = [-1.8, 1.8]
+ride = [-8.72, 8.72]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Brentcliffe Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_25"
+name = "Eglinton Avenue East"
+start = "Victoria Park Avenue"
+end = "Bermondsey Road"
+start_at = [6959.0, 2221.9]
+end_at = [6061.0, 2346.7]
+curbs = [4.55, -4.55]
+sidewalks = [[], [-8.68, -7.13]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.85, -2.85]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Victoria Park Avenue", "Victoria Park Avenue", "Bermondsey Road", "Sloane Avenue"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_18"
+name = "Eglinton Avenue East"
+start = "Wynford Drive"
+end = "Gervais Drive"
+start_at = [5108.5, 2143.3]
+end_at = [4231.7, 1784.6]
+curbs = [5.14, -5.14]
+sidewalks = [[], [-9.07, -7.27]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.44, -3.44]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Gervais Drive"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_15"
+name = "Eglinton Avenue East"
+start = "Don Mills Road"
+end = "Mike Palmateer Road"
+start_at = [4018.6, 1686.1]
+end_at = [3837.4, 1605.3]
+curbs = [4.83, -4.83]
+sidewalks = [[], [-16.88, -15.32]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.13, -3.13]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Don Mills Road"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_12"
+name = "Eglinton Avenue East"
+start = "Leslie Street"
+end = "Yukon Striker"
+start_at = [3150.0, 1267.6]
+end_at = [3591.9, 1473.2]
+curbs = [4.12, -4.12]
+sidewalks = [[], [-6.34, -4.54]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.42, -2.42]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Leslie Street"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_34"
+name = "Lawrence Avenue West"
+start = "Ledbury Street"
+end = "Edgecombe Avenue"
+start_at = [-2705.1, 1584.2]
+end_at = [-2211.7, 1736.9]
+curbs = [7.51, -7.51]
+sidewalks = [[8.69, 10.14], [-9.54, -8.08]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.81, 5.81]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Ledbury Street"]
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_6"
+name = "Lawrence Avenue West"
+start = "Hearne Avenue"
+end = "Vimy Avenue"
+via = [[-9153.8, -516.6], [-9241.7, -524.7], [-9301.6, -541.8]]
+along = ["secondary"]
+curbs = [5.35, -5.35]
+sidewalks = [[16.36, 17.9], [-7.78, -6.49]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.65, -3.65]
+numbers_grow = [-1, 0]
+is_main = true
+signals_at = ["Jane Street"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_3"
+name = "Lawrence Avenue West"
+start = "South Station Street"
+end = "Rosemount Avenue"
+via = [[-10127.9, -820.9], [-10006.2, -785.0], [-9945.8, -758.8]]
+along = ["secondary"]
+curbs = [4.35, -4.35]
+sidewalks = [[15.31, 17.07], [-6.24, -4.51]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.65, -2.65]
+numbers_grow = [1, 0]
+is_main = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_9"
+name = "Lawrence Avenue West"
+start = "Black Creek Drive"
+end = "Goldcrest Boulevard"
+via = [[-8531.5, -316.3], [-8328.3, -249.5]]
+along = ["secondary"]
+curbs = [5.35, -5.35]
+sidewalks = [[15.85, 17.44], [-8.8, -7.27]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.65, -3.65]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Black Creek Drive"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_20"
+name = "Lawrence Avenue West"
+start = "Caledonia Road"
+end = "Benton Road"
+via = [[-6179.0, 499.3], [-6634.1, 350.9]]
+along = ["secondary"]
+curbs = [5.49, -5.49]
+sidewalks = [[18.58, 20.5], [-8.03, -6.04]]
+lanes = { middle = 0.0, width = 3.56, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.79, -3.79]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Caledonia Road"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_16"
+name = "Lawrence Avenue West"
+start = "Keele Street"
+end = "Keele Street"
+via = [[-7309.7, 82.7], [-7150.3, 147.6]]
+along = ["secondary"]
+curbs = [5.5, -5.5]
+sidewalks = [[18.0, 19.52], [-10.19, -8.86]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.8, -3.8]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Keele Street", "Keele Street"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_23"
+name = "Lawrence Avenue West"
+start = "Dufferin Street"
+end = "Dufferin Street"
+start_at = [-5344.6, 774.5]
+end_at = [-5245.4, 792.0]
+curbs = [6.48, -6.48]
+sidewalks = [[], [-8.36, -6.64]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.78, -4.78]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Dufferin Street"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_28"
+name = "Lawrence Avenue West"
+start = "Replin Road"
+end = "Marlee Avenue"
+via = [[-4303.4, 1071.5], [-4386.7, 1054.2], [-4579.1, 984.9]]
+along = ["secondary"]
+curbs = [7.48, -7.48]
+sidewalks = [[], [-9.97, -8.24]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-5.78, -5.78]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_31"
+name = "Lawrence Avenue West"
+start = "Bathurst Street"
+end = "Bathurst Street"
+via = [[-3341.8, 1384.2], [-3303.9, 1388.7], [-3242.1, 1416.1]]
+along = ["secondary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Bathurst Street"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_7"
+name = "Lawrence Avenue East"
+start = "Bayview Avenue"
+end = "Bayview Wood"
+start_at = [518.3, 2397.9]
+end_at = [428.8, 2417.7]
+curbs = [4.26, -4.26]
+sidewalks = [[13.52, 15.11], [-5.76, -4.42]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.56, -2.56]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_1"
+name = "Lawrence Avenue East"
+start = "Yonge Street"
+end = "Mount Pleasant Road"
+start_at = [-1031.4, 2104.7]
+end_at = [-685.3, 2215.7]
+curbs = [8.23, -8.23]
+sidewalks = [[8.39, 9.85], [-9.93, -8.39]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.53, 6.53]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Mount Pleasant Road"]
+margins = [75, 0]
+
+[[streets]]
+key = "lawrence_east_33"
+name = "Lawrence Avenue East"
+start = "Victoria Park Avenue"
+end = "Victoria Park Avenue"
+via = [[6243.9, 4105.9], [6331.3, 4126.5]]
+along = ["secondary"]
+curbs = [8.32, -8.32]
+sidewalks = [[], [-15.95, -14.43]]
+lanes = { middle = 0.0, width = 3.23, count = 5 }
+drive = [0.0, 0.0]
+ride = [-6.62, -6.62]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["Victoria Park Avenue"]
+one_way = true
+margins = [0, 4]
+
+[[streets]]
+key = "lawrence_east_25"
+name = "Lawrence Avenue East"
+start = "Marthclare Avenue"
+end = "Underhill Drive"
+via = [[5205.9, 3967.9], [5165.1, 3970.9], [5080.6, 3947.2]]
+along = ["secondary"]
+curbs = [6.7, -6.7]
+sidewalks = [[], [-10.42, -6.86]]
+lanes = { middle = 0.0, width = 3.25, count = 4 }
+drive = [-1.62, -1.62]
+ride = [-5.0, -5.0]
+numbers_grow = [-1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["Underhill Drive"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_19"
+name = "Lawrence Avenue East"
+start = "Karl Fraser Road"
+end = "Don Mills Road"
+via = [[3547.9, 3499.0], [3695.9, 3546.9]]
+along = ["secondary"]
+curbs = [7.08, -7.08]
+sidewalks = [[18.41, 20.49], [-12.74, -7.24]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-5.38, -5.38]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["Don Mills Road", "Don Mills Road"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_28"
+name = "Lawrence Avenue East"
+start = "Marthclare Avenue"
+end = "Railside Road"
+via = [[5469.1, 3999.9], [5630.9, 4018.3]]
+along = ["secondary"]
+curbs = [6.62, -6.62]
+sidewalks = [[], [-11.33, -9.79]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.92, -4.92]
+numbers_grow = [-1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["Railside Road"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_14"
+name = "Lawrence Avenue East"
+start = "Don Mills Trail"
+end = "Banbury Road"
+via = [[2719.8, 3240.5], [2527.8, 3209.3]]
+along = ["secondary", "tertiary"]
+curbs = [6.84, -6.84]
+sidewalks = [[18.86, 20.46], [-8.62, -7.0]]
+lanes = { middle = 0.0, width = 3.32, count = 4 }
+drive = [-1.66, -1.66]
+ride = [-5.14, -5.14]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Leslie Street", "Leslie Street"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_10"
+name = "Eglinton Avenue West"
+start = "Black Creek Drive"
+end = "Black Creek Drive"
+via = [[-7330.4, -2056.6], [-7514.0, -2108.1]]
+along = ["primary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Black Creek Drive"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "eglinton_west_7"
+name = "Eglinton Avenue West"
+start = "Photography Drive"
+end = "Guestville Avenue"
+via = [[-7774.8, -2196.2], [-8112.1, -2299.9]]
+along = ["primary"]
+curbs = [3.54, -3.54]
+sidewalks = [[], [-10.46, -8.49]]
+lanes = { middle = 0.0, width = 3.44, count = 2 }
+drive = [-1.72, -1.72]
+ride = [-1.84, -1.84]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Weston Road"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_4"
+name = "Eglinton Avenue West"
+start = "Eglinton West Path"
+end = "Jane Street"
+via = [[-8858.7, -2590.9], [-8766.2, -2567.5], [-8697.3, -2538.2]]
+along = ["primary"]
+curbs = [5.47, -5.47]
+sidewalks = [[], [-10.37, -8.33]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.77, -3.77]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["Jane Street"]
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "eglinton_west_2"
+name = "Eglinton Avenue West"
+start = "Eglinton West Path"
+end = "Eglinton West Path"
+via = [[-9772.2, -2645.4], [-9542.8, -2579.3]]
+along = ["primary"]
+curbs = [4.21, -4.21]
+sidewalks = [[18.84, 20.28], [-9.61, -7.86]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.51, -2.51]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "eglinton_west_18"
+name = "Eglinton Avenue West"
+start = "Allen Pathway"
+end = "Park Hill Road"
+start_at = [-3677.6, -864.1]
+end_at = [-3853.9, -920.7]
+curbs = [9.14, -9.14]
+sidewalks = [[9.88, 11.36], [-13.83, -9.3]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-7.44, 7.44]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Everden Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_13"
+name = "Eglinton Avenue West"
+start = "Gabian Way"
+end = "Glenhaven Street"
+start_at = [-6289.2, -1707.9]
+end_at = [-6440.6, -1754.9]
+curbs = [8.73, -8.73]
+sidewalks = [[9.76, 12.05], [-12.89, -11.43]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-7.03, 7.03]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Gabian Way"]
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_20"
+name = "Eglinton Avenue East"
+start = "Swift Drive"
+end = "Wynford Drive"
+start_at = [5671.7, 2348.3]
+end_at = [5108.5, 2143.3]
+curbs = [4.43, -4.43]
+sidewalks = [[], [-5.44, -4.59]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.73, -2.73]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Swift Drive"]
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "eglinton_east_9"
+name = "Eglinton Avenue East"
+start = "Thursfield Crescent"
+end = "Beaver Tail"
+start_at = [2613.3, 1078.0]
+end_at = [2957.1, 1185.3]
+curbs = [4.38, -4.38]
+sidewalks = [[], [-9.51, -7.64]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.68, -2.68]
+numbers_grow = [-1, 0]
+speed_limit = 60
+is_main = true
+one_way = true
+margins = [0, 4]
+gardens = false
+
+[[streets]]
+key = "eglinton_east_14"
+name = "Eglinton Avenue East"
+start = "Yukon Striker"
+end = "Don Mills Road"
+start_at = [3591.9, 1473.2]
+end_at = [4035.8, 1675.6]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Don Mills Road", "Don Mills Road"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "lawrence_west_35"
+name = "Lawrence Avenue West"
+start = "Edgecombe Avenue"
+end = "Avenue Road"
+via = [[-2211.7, 1736.9], [-2102.3, 1769.8]]
+along = ["secondary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Avenue Road"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_7"
+name = "Lawrence Avenue West"
+start = "Vimy Avenue"
+end = "Hearne Avenue"
+via = [[-9301.6, -541.8], [-9153.8, -516.6]]
+along = ["secondary"]
+curbs = [5.38, -5.38]
+sidewalks = [[17.26, 18.77], [-7.18, -5.7]]
+lanes = { middle = 0.0, width = 3.49, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.68, -3.68]
+numbers_grow = [-1, 0]
+is_main = true
+signals_at = ["Jane Street"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_4"
+name = "Lawrence Avenue West"
+start = "Rosemount Avenue"
+end = "South Station Street"
+via = [[-9945.8, -758.8], [-10127.9, -820.9]]
+along = ["secondary"]
+curbs = [5.38, -5.38]
+sidewalks = [[13.97, 16.38], [-6.77, -5.54]]
+lanes = { middle = 0.0, width = 3.49, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.68, -3.68]
+numbers_grow = [-1, 0]
+is_main = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_10"
+name = "Lawrence Avenue West"
+start = "Goldcrest Boulevard"
+end = "Black Creek Drive"
+via = [[-8328.3, -249.5], [-8433.0, -277.2], [-8531.5, -316.3]]
+along = ["secondary"]
+curbs = [6.95, -6.95]
+sidewalks = [[18.52, 19.96], [-11.49, -10.09]]
+lanes = { middle = 0.0, width = 3.38, count = 4 }
+drive = [-1.69, -1.69]
+ride = [-5.25, -5.25]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Black Creek Drive"]
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "lawrence_west_27"
+name = "Lawrence Avenue West"
+start = "Marlee Avenue"
+end = "Replin Road"
+via = [[-4579.1, 984.9], [-4303.4, 1071.5]]
+along = ["secondary"]
+curbs = [7.44, -7.44]
+sidewalks = [[], [-9.26, -7.6]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-5.74, -5.74]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_18"
+name = "Lawrence Avenue West"
+start = "Keele Street"
+end = "Redberry Parkway"
+via = [[-7150.3, 147.6], [-6784.7, 302.8]]
+along = ["secondary"]
+curbs = [3.82, -3.82]
+sidewalks = [[17.53, 18.94], [-7.85, -6.42]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.12, -2.12]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Keele Street", "Duval Drive"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_24"
+name = "Lawrence Avenue West"
+start = "Dufferin Street"
+end = "Dufferin Street"
+start_at = [-5245.4, 792.0]
+end_at = [-5344.6, 774.5]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Dufferin Street"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_32"
+name = "Lawrence Avenue West"
+start = "Bathurst Street"
+end = "Bathurst Street"
+via = [[-3242.1, 1416.1], [-3341.8, 1384.2]]
+along = ["secondary"]
+curbs = [5.29, -5.29]
+sidewalks = [[], [-8.33, -6.7]]
+lanes = { middle = 0.0, width = 3.43, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.59, -3.59]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Bathurst Street"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_3"
+name = "Lawrence Avenue East"
+start = "Mount Pleasant Road"
+end = "Mount Pleasant Road"
+start_at = [-685.3, 2215.7]
+end_at = [-613.9, 2238.4]
+curbs = [3.94, -3.94]
+sidewalks = [[13.92, 15.63], [-5.58, -4.1]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.24, -2.24]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Mount Pleasant Road", "Mount Pleasant Road"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_24"
+name = "Lawrence Avenue East"
+start = "Underhill Drive"
+end = "Marthclare Avenue"
+via = [[5080.6, 3947.2], [5205.9, 3967.9]]
+along = ["secondary"]
+curbs = [6.59, -6.59]
+sidewalks = [[], [-8.6, -6.75]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.89, -4.89]
+numbers_grow = [-1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["Railside Road", "Underhill Drive"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_18"
+name = "Lawrence Avenue East"
+start = "Karl Fraser Road"
+end = "Karl Fraser Road"
+start_at = [3547.9, 3499.0]
+end_at = [3433.9, 3463.9]
+curbs = [11.71, -11.71]
+sidewalks = [[11.87, 14.59], [-13.73, -12.26]]
+lanes = { middle = 0.0, width = 3.6, count = 6 }
+drive = [-1.8, 1.8]
+ride = [-10.01, 10.01]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_31"
+name = "Lawrence Avenue East"
+start = "Curlew Drive"
+end = "Carnforth Road"
+via = [[5746.5, 4031.6], [5827.4, 4033.8], [5879.9, 4044.4]]
+along = ["secondary"]
+curbs = [5.69, -5.69]
+sidewalks = [[18.88, 20.33], [-9.63, -7.88]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.99, -3.99]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_9"
+name = "Eglinton Avenue West"
+start = "Black Creek Drive"
+end = "Photography Drive"
+via = [[-7514.0, -2108.1], [-7774.8, -2196.2]]
+along = ["primary"]
+curbs = [5.08, -5.08]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.38, -3.38]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Black Creek Drive"]
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "eglinton_west_5"
+name = "Eglinton Avenue West"
+start = "Jane Street"
+end = "Eglinton West Path"
+via = [[-8697.3, -2538.2], [-8858.7, -2590.9]]
+along = ["primary"]
+curbs = [6.83, -6.83]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.31, count = 4 }
+drive = [-1.66, -1.66]
+ride = [-5.13, -5.13]
+numbers_grow = [-1, 0]
+speed_limit = 60
+is_main = true
+signals_at = ["Jane Street"]
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "eglinton_west_19"
+name = "Eglinton Avenue West"
+start = "Strathearn Road"
+end = "Flanders Road"
+via = [[-3677.6, -864.1], [-3585.3, -836.2]]
+along = ["primary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Strathearn Road"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_8"
+name = "Eglinton Avenue East"
+start = "Beaver Tail"
+end = "Thursfield Crescent"
+start_at = [2950.8, 1198.7]
+end_at = [2613.3, 1078.0]
+curbs = [4.39, -4.39]
+sidewalks = [[], [-6.25, -4.55]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.69, -2.69]
+numbers_grow = [-1, 0]
+speed_limit = 60
+is_main = true
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "eglinton_east_16"
+name = "Eglinton Avenue East"
+start = "Gervais Drive"
+end = "Don Mills Road"
+start_at = [4231.7, 1784.6]
+end_at = [4018.6, 1686.1]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Gervais Drive", "Don Mills Road", "Don Mills Road"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "eglinton_east_21"
+name = "Eglinton Avenue East"
+start = "Wynford Drive"
+end = "Credit Union Drive"
+start_at = [5117.6, 2128.4]
+end_at = [5677.2, 2329.9]
+curbs = [4.39, -4.39]
+sidewalks = [[], [-6.14, -4.71]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.69, -2.69]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Credit Union Drive", "Swift Drive"]
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "lawrence_west_11"
+name = "Lawrence Avenue West"
+start = "Goldcrest Boulevard"
+end = "Olympia Drive"
+start_at = [-8328.3, -249.5]
+end_at = [-8216.4, -213.9]
+curbs = [11.22, -11.22]
+sidewalks = [[14.32, 15.78], [-14.33, -12.76]]
+lanes = { middle = 0.0, width = 3.6, count = 6 }
+drive = [-1.8, 1.8]
+ride = [-9.52, 9.52]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_west_17"
+name = "Lawrence Avenue West"
+start = "Redberry Parkway"
+end = "Keele Street"
+via = [[-6784.7, 302.8], [-7152.8, 159.0]]
+along = ["secondary"]
+curbs = [5.37, -5.37]
+sidewalks = [[17.27, 18.75], [-8.14, -6.78]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.67, -3.67]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Duval Drive", "Keele Street"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_16"
+name = "Lawrence Avenue East"
+start = "Karl Fraser Road"
+end = "The Donway West"
+via = [[3433.9, 3463.9], [3408.9, 3462.5], [3327.9, 3429.9]]
+along = ["secondary"]
+curbs = [6.75, -6.75]
+sidewalks = [[15.96, 20.22], [-8.38, -6.91]]
+lanes = { middle = 0.0, width = 3.27, count = 4 }
+drive = [-1.64, -1.64]
+ride = [-5.05, -5.05]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["The Donway West"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_29"
+name = "Lawrence Avenue East"
+start = "Curlew Drive"
+end = "Railside Road"
+start_at = [5746.5, 4031.6]
+end_at = [5630.9, 4018.3]
+curbs = [11.94, -11.94]
+sidewalks = [[16.65, 18.05], [-15.83, -14.36]]
+lanes = { middle = 0.0, width = 3.6, count = 6 }
+drive = [-1.8, 1.8]
+ride = [-10.24, 10.24]
+numbers_grow = [1, 0]
+speed_limit = 60
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_20"
+name = "Eglinton Avenue West"
+start = "Flanders Road"
+end = "Allen Pathway"
+via = [[-3585.3, -836.2], [-3654.0, -850.4], [-3677.6, -864.1]]
+along = ["primary"]
+curbs = [7.5, -7.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, -1.8]
+ride = [-5.8, -5.8]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_22"
+name = "Eglinton Avenue East"
+start = "Bermondsey Road"
+end = "Swift Drive"
+start_at = [6061.0, 2346.7]
+end_at = [5671.7, 2348.3]
+curbs = [4.67, -4.67]
+sidewalks = [[], [-16.2, -14.77]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.97, -2.97]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Bermondsey Road", "Sloane Avenue", "Swift Drive"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_10"
+name = "Eglinton Avenue East"
+start = "Leslie Street"
+end = "Beaver Tail"
+start_at = [3141.6, 1288.9]
+end_at = [2958.2, 1201.8]
+curbs = [4.43, -4.43]
+sidewalks = [[], [-8.82, -4.78]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.73, -2.73]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Leslie Street"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_17"
+name = "Eglinton Avenue East"
+start = "Don Mills Road"
+end = "Gervais Drive"
+start_at = [4035.8, 1675.6]
+end_at = [4240.0, 1766.7]
+curbs = [6.02, -6.02]
+sidewalks = [[], [-10.36, -8.84]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-4.32, -4.32]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Don Mills Road", "Gervais Drive"]
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "lawrence_west_12"
+name = "Lawrence Avenue West"
+start = "Olympia Drive"
+end = "De Marco Boulevard"
+via = [[-8216.4, -213.9], [-8156.6, -195.4]]
+along = ["secondary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_17"
+name = "Lawrence Avenue East"
+start = "The Donway West"
+end = "Karl Fraser Road"
+via = [[3327.9, 3429.9], [3433.9, 3463.9]]
+along = ["secondary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["The Donway West"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_11"
+name = "Eglinton Avenue East"
+start = "Beaver Tail"
+end = "Leslie Street"
+start_at = [2964.5, 1188.4]
+end_at = [3150.0, 1267.6]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Leslie Street"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_east_23"
+name = "Eglinton Avenue East"
+start = "Credit Union Drive"
+end = "Bermondsey Road"
+start_at = [5677.2, 2329.9]
+end_at = [6057.0, 2323.9]
+curbs = [4.62, -4.62]
+sidewalks = [[], [-11.89, -10.23]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.92, -2.92]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Credit Union Drive", "Swift Drive", "Bermondsey Road"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_9"
+name = "Lawrence Avenue East"
+start = "Bayview Avenue"
+end = "High Point Road"
+start_at = [649.8, 2696.8]
+end_at = [1610.9, 2992.9]
+curbs = [4.12, -4.12]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.42, 2.42]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "lawrence_east_11"
+name = "Lawrence Avenue East"
+start = "Blaine Drive"
+end = "Banbury Road"
+start_at = [2321.7, 3216.9]
+end_at = [2527.8, 3209.3]
+curbs = [8.93, -8.93]
+sidewalks = [[14.02, 15.4], [-12.87, -11.41]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-7.23, 7.23]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_8"
+name = "Lawrence Avenue East"
+start = "Bayview Avenue"
+end = "Glendon College"
+start_at = [518.3, 2397.9]
+end_at = [581.0, 2382.2]
+curbs = [10.55, -10.55]
+sidewalks = [[10.71, 13.72], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-8.85, 8.85]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Bayview Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_10"
+name = "Lawrence Avenue East"
+start = "High Point Road"
+end = "Blaine Drive"
+start_at = [1610.9, 2992.9]
+end_at = [2321.7, 3216.9]
+curbs = [3.78, -3.78]
+sidewalks = [[], [-7.22, -5.3]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.08, 2.08]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "lawrence_east_12"
+name = "Lawrence Avenue East"
+start = "Banbury Road"
+end = "Blaine Drive"
+start_at = [2499.3, 3275.6]
+end_at = [2353.8, 3225.9]
+curbs = [3.34, -3.34]
+sidewalks = [[17.9, 19.62], [-9.9, -8.42]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.64, -1.64]
+numbers_grow = [-1, 0]
+speed_limit = 50
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "eglinton_west_26"
+name = "Eglinton Avenue West"
+start = "Subway Level"
+end = "Avenue Road"
+via = [[-738.5, 63.0], [-1547.6, -188.3]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_27"
+name = "Eglinton Avenue West"
+start = "Avenue Road"
+end = "Subway Level"
+via = [[-1542.1, -202.9], [-736.7, 50.9]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_23"
+name = "Eglinton Avenue West"
+start = "Kay Gardiner Beltline Trail"
+end = "Avenue Road"
+via = [[-2320.3, -437.5], [-1542.1, -202.9]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "eglinton_west_30"
+name = "Eglinton Avenue West"
+start = "Eglinton Avenue East"
+end = "Eglinton Avenue East"
+via = [[-725.1, 54.3], [-573.3, 106.4]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "eglinton_west_24"
+name = "Eglinton Avenue West"
+start = "Avenue Road"
+end = "Gilgorm Road"
+via = [[-1547.6, -188.3], [-2232.6, -411.0]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "eglinton_west_29"
+name = "Eglinton Avenue West"
+start = "Eglinton Avenue East"
+end = "Eglinton Avenue East"
+via = [[-582.8, 103.5], [-726.9, 66.5]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+# Bayview Avenue crosses the valley of the West Don on a high bridge, and Lawrence Avenue goes on below it. This path is the way down for bicycles.
+[[streets]]                 # a road of Glendon College, open to all, which the City's outlines do not have
+key = "lawrence_campus"
+name = "Lawrence Avenue East"
+start = "Glendon College"
+end = "Campus Road"
+start_at = [581.0, 2382.2]
+end_at = [668.0, 2370.1]
+curbs = [3.5, -3.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.5, count = 2 }
+drive = [-1.75, 1.75]
+ride = [-1.9, 1.9]
+speed_limit = 40
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 75]
+
+[[streets]]
+key = "glendon_path"
+name = "Glendon Valley Path"
+start = "Campus Road"
+end = "Lawrence Avenue East"
+via = [[668.0, 2370.1], [639.4, 2618.6], [649.8, 2696.8]]
+along = ["path", "service"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+margins = [6, 6]
+
+
+# ---- the rides
+
+[[rides]]
+name = "Lawrence Avenue: Scarlett Road to Victoria Park Avenue"
+streets = ["lawrence_west_1", "lawrence_west_2", "lawrence_west_3", "lawrence_west_5", "lawrence_west_7", "lawrence_west_8", "lawrence_west_9", "lawrence_west_11", "lawrence_west_12", "lawrence_west_14", "lawrence_west_16", "lawrence_west_18", "lawrence_west_19", "lawrence_west_21", "lawrence_west_22", "lawrence_west_23", "-lawrence_west_25", "-lawrence_west_26", "lawrence_west_27", "lawrence_west_29", "lawrence_west_30", "lawrence_west_31", "lawrence_west_33", "lawrence_west_34", "lawrence_west_35", "lawrence_west_37", "lawrence_west_38", "lawrence_east_1", "lawrence_east_3", "lawrence_east_4", "lawrence_east_5", "lawrence_east_6", "lawrence_east_8", "lawrence_campus", "glendon_path", "lawrence_east_9", "lawrence_east_10", "lawrence_east_11", "lawrence_east_13", "-lawrence_east_15", "lawrence_east_17", "-lawrence_east_18", "lawrence_east_19", "-lawrence_east_21", "-lawrence_east_22", "-lawrence_east_23", "lawrence_east_24", "-lawrence_east_26", "lawrence_east_28", "-lawrence_east_29", "lawrence_east_31", "-lawrence_east_32", "lawrence_east_33"]
+
+[[rides]]
+name = "Eglinton Avenue: Scarlett Road to Victoria Park Avenue"
+streets = ["eglinton_west_2", "-eglinton_west_3", "eglinton_west_4", "-eglinton_west_6", "eglinton_west_8", "-eglinton_west_11", "-eglinton_west_12", "-eglinton_west_13", "-eglinton_west_14", "-eglinton_west_15", "-eglinton_west_16", "-eglinton_west_17", "-eglinton_west_18", "eglinton_west_19", "eglinton_west_21", "eglinton_west_22", "eglinton_west_25", "eglinton_west_28", "eglinton_east_1", "eglinton_east_2", "eglinton_east_3", "eglinton_east_4", "eglinton_east_5", "eglinton_east_6", "eglinton_east_7", "eglinton_east_9", "eglinton_east_11", "eglinton_east_12", "eglinton_east_14", "eglinton_east_17", "eglinton_east_19", "eglinton_east_21", "eglinton_east_23"]

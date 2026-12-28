@@ -1,6 +1,7 @@
 {
   "about": "Facts read off imagery by eye, kept apart from measured data so each can be checked or undone.",
   "removed_buildings": {
+    "osm-way-729770610": "Low box beside Lake Shore Boulevard, 1.8 m high in the City's block model: no room for a floor inside",
     "osm-way-115684884": "Part of a floating landing stage beside the fire hall on Queens Quay, not a building, in the City's 2025 aerial photo",
     "osm-way-110480779": "Cleared lot in the City's 2025 aerial photo; still standing in the 2023 LiDAR",
     "osm-way-113536984": "Cleared lot in the City's 2025 aerial photo; still standing in the 2023 LiDAR",
@@ -16,6 +17,7 @@
     "osm-way-785229034"
   ],
   "dug_up_in_2023": [
+    {"box": [1072, -6721, 1152, -6674], "below": -84, "note": "Garage pit of the tower at Yonge Street and The Esplanade, down to -92 beside the road in the 2023 LiDAR; covered by the finished building since"},
     {
       "box": [
         -690,
@@ -65,6 +67,16 @@
       ],
       "below": 1000,
       "note": "Southern end of the pit south of College"
+    },
+    {
+      "box": [
+        689,
+        -5311,
+        762,
+        -5201
+      ],
+      "below": -66.5,
+      "note": "Building pit on the east side of Yonge from Gerrard to the lane south of Walton (363 to 391 Yonge, the five outlines of this lot under drawn_buildings), down to -86 in the 2023 LiDAR. In the City's 2025 aerial photo floors stand above ground on all of the lot, behind the old fronts kept along Yonge and Gerrard. Street level there is -63 to -65"
     },
     {
       "box": [
@@ -475,7 +487,134 @@
       ],
       "below": 1000,
       "note": "Step of a building site on Tank House Lane in the 2023 LiDAR"
-    }
+    },
+    {
+      "box": [1183, -6012, 1240, -5953],
+      "below": -74.5,
+      "note": "Pit of ALiAS Condos, Church and Lombard Streets, down to about -89 in the 2023 LiDAR. The tower stands there now. Street level is -72.1 in the north and -73.4 in the south"
+    },
+    {
+      "box": [1318, -5808, 1364, -5763],
+      "below": -73.6,
+      "note": "Pit of the new building at Queen and Mutual Streets, about 9 m deep in the 2023 LiDAR. The building stands there in the City's 2025 aerial photo. Street level is -71.5 in the north and -72.9 on Queen Street"
+    },
+    {"box": [3594, -6100, 3690, -6014], "below": 1000, "note": "heaps of soil up to -73 between Lake Shore Boulevard and Villiers Street in 2023; a level meadow in 2025"},
+    {"box": [3690, -6052, 3724, -5972], "below": 1000, "note": "the same field, its eastern half: heaps up to -76"},
+    {"box": [3724, -6036, 3772, -5972], "below": 1000, "note": "the same field, north of the bend of Villiers Street, whose road is left as it was measured"},
+    {"box": [3628, -6225, 3715, -6135], "below": 1000, "note": "heaps of soil up to -72 between Villiers and Commissioners Street; 2025 levelled ground with excavators"},
+    {"box": [3700, -6250, 3870, -6084], "below": 1000, "note": "the same site, its eastern part"},
+    {
+      "box": [3335, -6445, 3505, -6282],
+      "below": 1000,
+      "note": "hill of soil up to -66 north of Commissioners Street; in the photos of 2025 the ground there is level, half meadow, half yard"
+    },
+    {"box": [3305, -6525, 3400, -6440], "below": 1000, "note": "small heaps beside the building site of Commissioners Street, level in 2025"},
+    {"box": [3478, -6528, 3584, -6452], "below": 1000, "note": "heap of soil up to -73 where the loop path and the picnic terrace of the park lie level in 2025"},
+    {"box": [3590, -6694, 3692, -6600], "below": 1000, "note": "platform and heaps up to -75 south of the river; 2025 a graded slope with the park's path"},
+    {
+      "box": [3570, -5992, 3650, -5938],
+      "below": -82.2,
+      "note": "trench up to 2 m deep where the piers of the expressway were taken out; the new westbound carriageway lies there in 2025, level"
+    },
+    {"box": [3640, -5950, 3780, -5858], "below": -82.2, "note": "the same trench further east"},
+    {"box": [3828, -5822, 3960, -5742], "below": -82.2, "note": "the same trench, east of Bouchette Street"},
+    {
+      "box": [3772, -7036, 3922, -6902],
+      "below": 1000,
+      "note": "heap of road salt under tarpaulins, up to 18 m high in 2023. The heaps are moved all the time: those of 2025 are in structures.json"
+    },
+    {"box": [3648, -7136, 3726, -7062], "below": 1000, "note": "another heap of road salt of 2023, see structures.json for those of 2025"},
+    {"box": [3508, -7204, 3664, -7120], "below": 1000, "note": "two more heaps of road salt of 2023, see structures.json for those of 2025"},
+    {"box": [3908, -6976, 3948, -6942], "below": 1000, "note": "heap up to -74 in a yard beside the salt, gone in 2025"},
+    {"box": [3744, -6084, 3828, -6060], "below": 1000, "note": "the same site between Villiers and Saulter Street: a heap up to -73"},
+    {"box": [3766, -6060, 3812, -6052], "below": 1000, "note": "the northern foot of that heap"},
+    {
+      "box": [1075, -6728, 1145, -6685],
+      "below": -82,
+      "note": "Building pit of 141 Bay Street, down to -91 in the 2023 LiDAR. In the 2025 aerial photo the eastern base of the tower covers it. Box in world metres"
+    },
+    {
+      "box": [-213, -6695, -166, -6643],
+      "below": -73,
+      "note": "Pit of a building site between Charlotte, Mercer and King Street, 11 m deep in the 2023 LiDAR. In the City's 2025 aerial photo a tower stands on it. Its edge on the street is at about -71.8"
+    },
+    {
+      "box": [3331, -6552, 3353, -6529],
+      "below": -80.75,
+      "note": "Commissioners Street west of the new bridge: a trench 2 m deep across the road in the 2023 LiDAR, gone in the City's 2025 aerial photo"
+    },
+    {"box": [3252, -6557, 3271, -6545], "below": 1000, "note": "Munition Street: a heap 1.5 m high across the road in the 2023 LiDAR, while the street was a building site"},
+    {"box": [1222, -6528, 1238, -6517], "below": -79.65, "note": "Scott Street: a pit 1 m deep in the roadway in the 2023 LiDAR"},
+    {
+      "box": [-257, -4376.5, -242, -4356.5],
+      "below": 1000,
+      "note": "Queen's Park between the museum and the Gardiner Museum: a pit 3 m deep in the middle of the road in the 2023 LiDAR, for the new entrances of Museum station. In the City's 2025 aerial photo it is closed here, though work goes on around it and the traffic passes on both sides. The road is nearly level, so all points are left out and the gap is bridged from its edges"
+    },
+    {
+      "box": [-610, 101, -590, 110.5],
+      "below": 1000,
+      "note": "North lane of Eglinton Avenue in front of the Yonge Eglinton Centre: a pit 2 m deep in the 2023 LiDAR, from the building of the Crosstown's Eglinton station. Gone in the City's 2025 aerial photo, where the lane is paved"
+    },
+    {"box": [1451, -7005, 1478, -6975], "below": 1000, "note": "Heap of earth 3 m high in the 2023 LiDAR; a track runs through here in the City's 2025 aerial photo"},
+    {
+      "box": [5463, -5694, 5525, -5622],
+      "below": -82.1,
+      "note": "western arm of the conduit trench beside the treatment plant, 5 m deep in 2023 across the south service road; filled and level in the 2025 photo, with only a small concrete chamber left at 5485,-5650"
+    },
+    {
+      "box": [5525, -5680, 5597, -5600],
+      "below": -82,
+      "note": "middle part of the same conduit trench, between the western arm and the part already corrected east of x 5595; level ground in 2025"
+    },
+    {
+      "box": [5733, -5448, 5803, -5386],
+      "below": -81.0,
+      "note": "sheet-piled trench along the south service road between the settling tanks and the pumping building, 4 m deep in 2023; in 2025 it is filled and the ground is level"
+    },
+    {
+      "box": [3507, -6700, 3535, -6672],
+      "below": 1000,
+      "note": "heap of soil up to -72 across the Lower East Don Trail in the 2023 LiDAR: the south-western end of the heaps between river and Ship Channel, beyond the boxes that begin at x 3510 and 3525. In the City's 2025 aerial photo the trail lies level here, with young trees on both sides"
+    },
+    {"box": [3530, -6696, 3606, -6688], "below": 1000, "note": "the strip between two boxes of the same heaps, up to -76 in 2023; level and planted in 2025"},
+    {"box": [3500, -6738, 3512, -6711], "below": 1000, "note": "western foot of a heap up to -72 where the path south of the Lower East Don Trail runs; level in 2025"},
+    {"box": [3505, -6711, 3512, -6703], "below": 1000, "note": "the same heap, the corner beside the trail"},
+    {
+      "box": [3452, -6507, 3480, -6476],
+      "below": 1000,
+      "note": "western end of the heap of soil under the loop path and the picnic terrace, up to -76 in 2023; a level gravel path in 2025"
+    },
+    {
+      "box": [3206, -6948, 3226, -6926],
+      "below": 1000,
+      "note": "eastern foot of the heap north of Polson Street (box that ends at x 3212), up to -78 in 2023; level ground with the asphalt of the new River Trail South in 2025"
+    },
+    {
+      "box": [2913, -6862, 2942, -6798],
+      "below": 1000,
+      "note": "eastern foot of the heap on the west end of the island, up to -76 in 2023, beyond the boxes that end at x 2915 and begin at 2940; graded ground with gravel paths in 2025"
+    },
+    {"box": [2940, -6842, 3015, -6836], "below": 1000, "note": "southern foot of the heaps north-west of the new Cherry Street bridge, beside a park path"},
+    {"box": [2790, -6803, 2832, -6768], "below": 1000, "note": "ridge of soil up to -76 on the west end of the island in 2023; graded ground in 2025"},
+    {
+      "box": [2740, -6912, 2806, -6899],
+      "below": 1000,
+      "note": "southern foot of the great heap on the west end of the island, where the park's spiral path is being built in 2025"
+    },
+    {
+      "box": [2745, -6936, 2787, -6899],
+      "below": 1000,
+      "note": "foot of the great heap on the island and the hollow beside it, where the park's curved path runs: fresh asphalt on graded ground in the City's 2025 aerial photo, and level ground below the long stone wall in street photos of 2026"
+    },
+    {"box": [2755, -6992, 2773, -6976], "below": 1000, "note": "small heap up to -79.2 across a new park path near the west end of the island; level asphalt in 2025"},
+    {"box": [3344, -6858, 3360, -6842], "below": 1000, "note": "ridge up to -78.8 across the path south of the Lower East Don Trail; a level, driven building road in 2025"},
+    {"box": [3449, -6769, 3463, -6757], "below": 1000, "note": "edge of a building pit across the same path; a building road in 2025"},
+    {
+      "box": [3352, -6530, 3366, -6514],
+      "below": 1000,
+      "note": "western foot of a heap up to -77.8 under the northern sidewalk of Commissioners Street, beyond the box that ends there; finished pavement as high as the road in 2025"
+    },
+    {"box": [3464, -6514, 3484, -6503], "below": 1000, "note": "edge of the heap under the loop path at the picnic terrace, beyond the box that ends at x 3480"}
   ],
   "heights_by_eye": {
     "osm-way-1382156023": {
@@ -525,6 +664,127 @@
     "osm-way-43805347": {
       "height": 7.4,
       "note": "Only the two storeys of old wall around the foot of 80 Mill Street (osm-way-340214381); the LiDAR shows the tower inside it"
+    },
+    "osm-way-141694433": {
+      "height": 149.6,
+      "note": "The Saint, 89 Church Street: about 39 m high with a crane on it in the 2023 LiDAR. At full height in a photo of March 2024 and finished in one of September 2026. Height of the finished tower from the City's massing"
+    },
+    "osm-way-1373751066": {
+      "height": 22,
+      "note": "ALiAS Condos, Church and Lombard Streets: a building pit in the 2023 LiDAR, complete in outline in a photo of September 2026. This is the height of the lower floors only, from the City's massing (16 to 22 m); the tower on them, 145 m, 151 m with its roof plant, is described as a tower in landmarks.json"
+    },
+    "osm-way-1551442415": {
+      "height": 24,
+      "note": "141 Bay Street, north tower of CIBC Square: a pit with a 46 m core in the 2023 LiDAR. Height of its base only, as that of the south tower beside it; the finished tower is a structure in structures.json. The City's massing says 34 m"
+    },
+    "osm-way-1385650394": {
+      "height": 33,
+      "note": "Canada House, 23 Spadina Avenue: base with its terrace only, measured in 2023. Both towers were half built with cranes then; finished in the 2025 aerial photo, they are a structure in structures.json"
+    },
+    "osm-relation-4102670": {
+      "height": 12,
+      "note": "Canopy between the two ICE towers: 10 to 12 m in the 2023 LiDAR where no tower overhangs it; the list of buildings gives 202 m because the tower stands in its outline"
+    },
+    "osm-way-150431484": {
+      "height": 27.4,
+      "note": "TIFF Lightbox: the lowest roof along Widmer and King Street. Festival Tower stands inside its outline as a building of its own. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"
+    },
+    "osm-way-6694663": {"height": 15.1, "note": "Opera house: roof of the foyers along Queen Street. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-34121572": {"height": 38.4, "note": "Canada Life Building: roof of the two wings. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-96144517": {"height": 16.8, "note": "Metro Hall: roof of the low wings. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-7969162": {
+      "height": 46.2,
+      "note": "Canadian Broadcasting Centre: the roof behind its parapet. The dark glass cubes and the drum stand on it as a structure. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"
+    },
+    "osm-way-44076451": {
+      "height": 31.6,
+      "note": "The Ritz-Carlton: roof of the podium on Wellington Street. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"
+    },
+    "osm-way-32742066": {
+      "height": 19.3,
+      "note": "Simcoe Place: roof of the podium. The tower steps out like a diamond. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"
+    },
+    "osm-way-686163960": {"height": 24.5, "note": "TD Terrace: roof of the podium at its north side. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-25491342": {"height": 18.4, "note": "Shangri-La: roof of the podium. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-231773827": {
+      "height": 7.4,
+      "note": "Podium shared by three towers, which stand inside its outline as buildings of their own. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"
+    },
+    "osm-way-27767638": {
+      "height": 13.6,
+      "note": "Podium of 200 King Street West; the tower stands inside its outline as a building of its own. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"
+    },
+    "osm-way-179222093": {
+      "height": 10,
+      "note": "Podium of 150 King Street West; the tower stands inside its outline as a building of its own. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"
+    },
+    "osm-way-62255451": {"height": 39.4, "note": "Two towers on one podium. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-944508308": {"height": 27.2, "note": "Two towers on one podium. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-1364949525": {"height": 37.4, "note": "Two towers on one podium. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-365310168": {"height": 47.3, "note": "One tower on a podium. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-416989000": {"height": 23.2, "note": "One tower on a podium. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-1300977506": {"height": 13.4, "note": "A tower and a lower block on a low podium. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-1590026147": {"height": 8.6, "note": "Its foot on Widmer Street. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-302352938": {"height": 25.6, "note": "One tower on a podium. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-299145005": {"height": 36.5, "note": "One tower on a podium. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-170490468": {"height": 14.4, "note": "One tower between two low wings. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-304742256": {"height": 20, "note": "One tower on a podium. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-298948111": {"height": 11.4, "note": "Its low wing. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-22244757": {"height": 43.2, "note": "Its lower north wing. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-22252078": {"height": 21.4, "note": "The foot of the tower on King Street. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-952825621": {"height": 21.3, "note": "One tower on a podium. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-299144760": {"height": 32.4, "note": "One tower on a podium. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-61698683": {"height": 22.6, "note": "One tower on a tall open frame. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-302352939": {"height": 23.4, "note": "One tower beside old houses. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-1082773038": {"height": 32.4, "note": "One tower on a podium. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-302352940": {"height": 19.5, "note": "One tower on a podium. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-952519892": {"height": 27.6, "note": "One tower on a podium. Heights read off the LiDAR of 2023; what stands above it are the 'towers' of its landmark"},
+    "osm-way-43417400": {"height": 37, "note": "Commerce Court North: the lower floors only; the stepped tower on them is a tower of its landmark, with the heights of the 2023 LiDAR"},
+    "osm-way-151519194": {
+      "height": 52.5,
+      "note": "Royal Bank Plaza, banking hall: its roof in the 2023 LiDAR. The outline on the map reaches a little under both towers, which would give strips of it their height"
+    },
+    "osm-way-34111207": {
+      "height": 30,
+      "note": "TD Canada Trust Tower: the lower floors only. The tower on them narrows in many small steps on all sides, which the builder levels to 216 m; it is a tower of its landmark, with the heights of the 2023 LiDAR"
+    },
+    "osm-way-31728272": {
+      "height": 30.5,
+      "note": "Former Simpson's store (Hudson's Bay), Queen Street: its lower half on Yonge Street in the 2023 LiDAR, the higher blocks behind it are towers of its landmark. The outline on the map reaches a little under Simpson Tower, which would give a strip of the store the height of that tower"
+    },
+    "osm-way-31728160": {"height": 62, "note": "Fairmont Royal York: its wings in the 2023 LiDAR; the higher middle blocks are towers of its landmark, the copper roof is in structures.json"},
+    "osm-way-1555870082": {
+      "height": 46,
+      "note": "The Capital, Yonge Street and Castlefield Avenue, on the site of the Capitol Theatre: the 2023 LiDAR still has the old two-storey building, and in the City's 2025 aerial photo the first floors are being built behind the propped-up old fronts. The map gives 14 floors; 46 m is a guess from that"
+    },
+    "osm-way-1446986107": {
+      "height": 61.3,
+      "note": "88 Bathurst Street: a pit in the 2023 LiDAR, finished with planted terraces in the City's 2025 aerial photo. Height of the City's 3D Massing; 17 floors on the map"
+    },
+    "osm-way-300136082": {
+      "height": 7.3,
+      "note": "Fort York Visitor Centre: the 2023 LiDAR marks no point of it as a building. Unmarked points on its roof lie between -73.9 in the west and -71.3 in the east, so -72.7 on average, 7.3 m above the ground in front of its steel wall"
+    },
+    "osm-way-43810946": {"height": 8.5, "note": "Todmorden Mills: the LiDAR height (24 m) is that of the chimney, which structures.json describes. 8.5 m is the height in the City massing model"},
+    "drawn-concord-sky": {
+      "height": 17.2,
+      "note": "Its lowest part only, level with the cornice of the Richard S. Williams Block beside it; in the City's 3D Massing it is higher than the three-storey fronts and lower than the podium, and that file has no heights for its steps. The podium and the tower are 'towers' of its landmark, up to the City's 299.5 m. A pit in the 2023 LiDAR"
+    },
+    "drawn-gerrard-building": {
+      "height": 13.6,
+      "note": "A pit in the 2023 LiDAR, behind the kept wall. The wall itself is in that LiDAR: 13.4 to 13.8 m above Yonge Street and 13.0 above Gerrard, its piers 0.9 m more"
+    },
+    "drawn-yonge-street-mission": {
+      "height": 8.0,
+      "note": "A pit in the 2023 LiDAR, behind the kept wall. The wall itself is in that LiDAR: 8.0 m at its ends and 9.0 in the middle, where its low gable is; the gable is a 'pediment' of its landmark"
+    },
+    "drawn-367-yonge": {
+      "height": 10.8,
+      "note": "A pit in the 2023 LiDAR, behind the kept wall. The wall itself is in that LiDAR, 10.8 m above Yonge Street"
+    },
+    "drawn-williams-block": {
+      "height": 17.2,
+      "note": "A pit in the 2023 LiDAR, behind the kept wall. The wall itself is in that LiDAR, 17.2 m above Yonge Street"
     }
   },
   "cleared_blocks": [
@@ -590,7 +850,46 @@
         -7030
       ],
       "note": "Rogers Centre: described in structures.json instead of the flat slices of the City's 3D Massing"
-    }
+    },
+    {
+      "box": [1199, -5844, 1240, -5808],
+      "note": "Queen and Church Streets, north-east corner: low buildings in the 2023 LiDAR, cleared but for the fronts on Church Street in the City's 2025 aerial photo, concrete frame of a new building in September 2026. The frame and the kept fronts are in structures.json"
+    },
+    {"box": [3252, -6394, 3302, -6358], "note": "A low building on the south bank of the Keating Channel in the City's massing, bare ground in 2025"},
+    {
+      "box": [4565, -5715, 4698, -5560],
+      "note": "The City's massing has 14.5 m over the whole car park of 281 m by 60 m between two halls; the 2025 photo and the LiDAR show a parking deck about 5 m high with vans on it, which is in structures.json"
+    },
+    {
+      "box": [-500, -6430, -456, -6399],
+      "note": "South-west corner of Queen Street and Spadina Avenue: shops 12 to 14 m high in the LiDAR of 2023, an open pit of the Ontario Line in the City's 2025 aerial photo"
+    },
+    {
+      "box": [-456, -6358, -426, -6299],
+      "note": "North-east corner of Queen Street and Spadina Avenue: a brick bank in the LiDAR of 2023. In the City's 2025 aerial photo only its two street fronts stand, in front of the pit of the Ontario Line. The fronts are structures"
+    },
+    {
+      "box": [-352, -6650, -321, -6612],
+      "note": "101 Spadina Avenue, at Adelaide Street: buildings 7 to 14 m high in the LiDAR of 2023, bare ground in the City's 2025 aerial photo"
+    },
+    {
+      "box": [205, -6556, 248, -6513],
+      "note": "Site of the east tower of Forma, already bare ground in the LiDAR of 2023; the City's 3D Massing may still have the old buildings. The new tower is one of the 'towers' of the old warehouse beside it, osm-way-61429978"
+    },
+    {
+      "box": [-7345, -9085, -7135, -8975],
+      "note": "Event tents on the former factory ground at Lake Shore Boulevard and Park Lawn Road. They stand in the 2023 LiDAR, the City's massing and the City's 2025 aerial photo; street pictures of 11 April 2026 (Panoramax 44eaa910, 5c140f00) show an empty paved lot. The water tower north-west of them, still there, is in structures.json"
+    },
+    {
+      "box": [-629, -6900, -488, -6804],
+      "note": "KING Toronto, a building site in the 2023 LiDAR. Its hills of cubes, up in the City's 2025 aerial photo, are in structures.json, with the two brick buildings that were kept"
+    },
+    {
+      "box": [-949, -6910, -894, -6866],
+      "note": "North-eastern corner of King and Bathurst: the City's 2025 aerial photo has a building site here, under a bright white deck; the two buildings of the 2023 LiDAR are gone"
+    },
+    {"box": [-932, -6951, -901, -6928], "note": "South-eastern corner of King and Bathurst: a braced pit with a crane in the City's 2025 aerial photo, northern part"},
+    {"box": [-926, -6992, -888, -6951], "note": "South-eastern corner of King and Bathurst: building site in the City's 2025 aerial photo, southern part"}
   ],
   "removed_roads": [
     {
@@ -667,9 +966,47 @@
         ]
       ],
       "note": "Old Cherry Street south of Commissioners Street, still in the City's road outlines; it lies in the new river mouth now"
+    },
+    {
+      "outline": [
+        [3129.1, -6704.0], [3180.5, -6672.7], [3231.7, -6641.5], [3283.0, -6610.2], [3334.2, -6578.8], [3385.2, -6546.9], [3436.1, -6515.1], [3487.5, -6482.9],
+        [3537.4, -6448.0], [3586.4, -6413.6], [3635.4, -6379.3], [3664.1, -6359.3], [3672.4, -6363.3], [3739.2, -6321.9], [3822.1, -6282.2], [3803.6, -6236.3],
+        [3768.2, -6249.6], [3713.3, -6279.8], [3662.0, -6311.3], [3611.8, -6345.3], [3562.6, -6379.7], [3513.4, -6414.3], [3464.6, -6448.3], [3414.1, -6480.0],
+        [3363.3, -6511.8], [3312.5, -6543.6], [3261.4, -6575.0], [3210.2, -6606.2], [3158.9, -6637.4], [3107.8, -6668.5]
+      ],
+      "note": "Old Commissioners Street from Munition Street to 120 m past Don Roadway, still in the City's outlines of roads and sidewalks; rebuilt with a new bridge over the river, see the 2025 aerial photo"
+    },
+    {
+      "outline": [[3525.8, -6072.1], [3556.2, -6124.1], [3566.8, -6142.2], [3608.6, -6117.6], [3598.0, -6099.5], [3567.8, -6048.0]],
+      "note": "Old Don Roadway north of Villiers Street, 7 m east of where it is being rebuilt in the 2025 aerial photo"
+    },
+    {
+      "outline": [[3546.5, -6154.1], [3563.7, -6183.4], [3608.1, -6157.3], [3590.9, -6128.0]],
+      "note": "The crossing of the old Don Roadway and Villiers Street; its western half lies in the river mouth now"
+    },
+    {
+      "outline": [[3584.0, -6171.5], [3614.4, -6223.3], [3644.7, -6275.0], [3665.0, -6309.5], [3706.8, -6285.0], [3686.6, -6250.5], [3656.2, -6198.7], [3625.8, -6147.0]],
+      "note": "Old Don Roadway south of Villiers Street, now being rebuilt further west"
+    },
+    {
+      "outline": [
+        [3549.5, -6058.7], [3563.1, -6050.3], [3579.9, -6039.9], [3595.9, -6030.0], [3611.9, -6020.2], [3629.6, -6009.2], [3647.8, -5998.0], [3732.9, -5945.6],
+        [3730.7, -5940.1], [3757.5, -5923.7], [3761.3, -5928.1], [3800.8, -5904.4], [3835.1, -5883.8], [3869.1, -5862.8], [3922.8, -5829.9], [3920.5, -5824.2],
+        [3948.7, -5807.1], [3952.7, -5811.7], [4013.6, -5773.3], [3993.5, -5745.8], [3960.7, -5764.2], [3935.2, -5779.2], [3909.5, -5794.9], [3884.0, -5810.7],
+        [3862.1, -5823.5], [3789.5, -5867.8], [3721.4, -5909.7], [3635.1, -5960.1], [3538.1, -6016.1]
+      ],
+      "note": "Lake Shore Boulevard beside the ramps of the Gardiner Expressway, which were taken down; both carriageways were moved, as the 2025 aerial photo shows"
+    },
+    {
+      "outline": [[3460, -6200], [3536, -6151], [3560, -6130], [3606, -6160], [3585, -6180], [3482, -6242], [3462, -6226]],
+      "note": "Villiers Street east of the stretch already taken away, as far as Don Roadway: still in the City's outlines, but the mouth of the Don lies here now"
     }
   ],
   "built_since_2023": [
+    {"outline": [[841.0, -3703.5], [860.0, -3703.5], [860.0, -3697.5], [841.0, -3697.5]], "height": -47.75, "note": "The road at the southern abutment of the bridge of Mount Pleasant Road over Rosedale Valley Road. The part of the street south of it sees only the end of the bridge and takes it for ground, the part north of it does not, which left a trench across the road where they meet. Height from the road and the deck beside it"},
+    {"outline": [[-1530.6, -7626.7], [-1519.7, -7664.2], [-1538.9, -7669.8], [-1549.8, -7632.3]], "height": [-69.95, -71.25, -71.25, -69.95], "note": "Strachan Avenue below the Gardiner Expressway, which hides it from the air: the LiDAR has a hole of 6 m there. Height from the road before and behind"},
+    {"outline": [[-3503.0, -8117.0], [-3495.0, -8117.0], [-3493.0, -8131.0], [-3502.0, -8131.0]], "height": [-71.2, -71.2, -71.45, -71.45], "note": "The corner at the south-eastern end of the bridge of Jameson Avenue, where who turns right would ride over the slope beside it. Height from the road beside it"},
+    {"outline": [[-574.7, -7301.7], [-524.7, -7282.3], [-522.9, -7287.0], [-572.9, -7306.4]], "height": [-72.7, -72.0, -72.0, -72.7], "note": "The path beside the railway from Queens Wharf Road to Spadina Avenue, below the south end of the Puente de Luz: the LiDAR has the bank towards the tracks there, 2 m lower, and the path would dive into it. It is level with Iceboat Terrace beside it. Heights from the path before and behind"},
     {
       "outline": [
         [
@@ -713,6 +1050,890 @@
       ],
       "height": -80.9,
       "note": "The Lower Don Trail under the railway bridge, which hides it from the LiDAR: as high as the trail on both sides"
+    },
+    {
+      "outline": [[3665.0, -6243.4], [3698.4, -6300.3], [3677.7, -6312.5], [3644.3, -6255.5]],
+      "height": [-82.7, -79.1, -79.1, -82.7],
+      "note": "Don Roadway where it climbs to Commissioners Street: a pit in the 2023 LiDAR, and the new road is not finished in the City's 2025 aerial photo either. An even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[-9809.5, -5060.4], [-9817.6, -5057.7], [-9840.3, -5034.4], [-9836.5, -5030.8], [-9814.8, -5053.1], [-9808.5, -5055.2], [-9796.9, -5055.6], [-9797.1, -5060.8]],
+      "height": -62.97,
+      "note": "Humber trail at Lambton. The wooden walkway west of the footbridge is level and 2.7 m wide in the 2023 LiDAR, but not marked as ground or bridge, so the trail fell 2 to 4 m to the river bank below it. It stands on posts; ground of its height is only there so that riders stay on it, as the build puts trails onto a bridge only over water. The last 8 m lie below the railway bridge, whose deck this leaves alone"
+    },
+    {
+      "outline": [[-9752.1, -5017.5], [-9764.1, -5028.6], [-9767.7, -5024.8], [-9755.7, -5013.7]],
+      "height": [-63.75, -62.98, -62.98, -63.75],
+      "note": "East approach of the same footbridge: a deck that climbs from the ground to the bridge while the bank below falls to the river. It stands on posts; ground of its height is only there so that riders stay on it, as the build puts trails onto a bridge only over water. Heights of the deck in the 2023 LiDAR"
+    },
+    {
+      "outline": [[-9767.6, -5032.2], [-9771.4, -5028.6], [-9767.8, -5024.9], [-9764.0, -5028.5]],
+      "height": -62.96,
+      "note": "The level end of the same approach, up to the river"
+    },
+    {
+      "outline": [[-9555.2, -2596.4], [-9747.9, -2646.5], [-9749.3, -2641.5], [-9556.6, -2591.4]],
+      "height": [-45.95, -43.95, -43.95, -45.95],
+      "note": "The same path: the deck climbs evenly westward in the 2023 LiDAR, within 0.2 m of this slope; the few ground points of the river bank 9 to 12 m below are left out"
+    },
+    {
+      "outline": [
+        [2945.9, -8488.6], [2941.2, -8500.7], [2933.2, -8522.8], [2925.1, -8545.1], [2917.1, -8565.7], [2897.2, -8613.1], [2892.1, -8610.8], [2912.0, -8563.6],
+        [2919.8, -8543.1], [2927.9, -8520.9], [2935.9, -8498.7], [2940.6, -8486.6]
+      ],
+      "height": -81.9,
+      "note": "Boardwalk along Lakeshore Avenue on the lake side of Ward's Island: its planks are in the LiDAR of 2023, level at -81.90, but not classified as ground or bridge, so that the trail fell to the lower ground beside it (three jumps of 0.7 to 0.8 m). Height from the unclassified points, checked every 30 m. The outline takes in the foot of the sea wall, where only the water below was classified."
+    },
+    {
+      "outline": [
+        [2897.2, -8613.1], [2888.4, -8631.3], [2880.6, -8646.1], [2843.4, -8713.9], [2829.4, -8738.7], [2824.6, -8735.8], [2838.5, -8711.2], [2875.7, -8643.4],
+        [2883.4, -8628.8], [2892.1, -8610.8]
+      ],
+      "height": -81.9,
+      "note": "Boardwalk along Lakeshore Avenue on the lake side of Ward's Island: its planks are in the LiDAR of 2023, level at -81.90, but not classified as ground or bridge, so that the trail fell to the lower ground beside it (three jumps of 0.7 to 0.8 m). Height from the unclassified points, checked every 30 m. The outline takes in the foot of the sea wall, where only the water below was classified."
+    },
+    {
+      "outline": [
+        [2829.4, -8738.7], [2803.5, -8779.9], [2783.6, -8808.3], [2760.7, -8839.5], [2716.9, -8892.9], [2712.6, -8889.3], [2756.3, -8836.0], [2779.0, -8805.0],
+        [2798.9, -8776.8], [2824.6, -8735.8]
+      ],
+      "height": -81.9,
+      "note": "Boardwalk along Lakeshore Avenue on the lake side of Ward's Island: its planks are in the LiDAR of 2023, level at -81.90, but not classified as ground or bridge, so that the trail fell to the lower ground beside it (three jumps of 0.7 to 0.8 m). Height from the unclassified points, checked every 30 m. The outline takes in the foot of the sea wall, where only the water below was classified."
+    },
+    {
+      "outline": [[2716.9, -8892.9], [2667.9, -8948.0], [2643.4, -8973.4], [2576.5, -9042.6], [2572.5, -9038.7], [2639.4, -8969.5], [2663.8, -8944.2], [2712.6, -8889.3]],
+      "height": -81.9,
+      "note": "Boardwalk along Lakeshore Avenue on the lake side of Ward's Island: its planks are in the LiDAR of 2023, level at -81.90, but not classified as ground or bridge, so that the trail fell to the lower ground beside it (three jumps of 0.7 to 0.8 m). Height from the unclassified points, checked every 30 m. The outline takes in the foot of the sea wall, where only the water below was classified."
+    },
+    {
+      "outline": [[2576.5, -9042.6], [2500.8, -9117.4], [2468.0, -9150.1], [2399.7, -9221.9], [2395.7, -9218.0], [2464.0, -9146.2], [2496.9, -9113.4], [2572.5, -9038.7]],
+      "height": -81.9,
+      "note": "Boardwalk along Lakeshore Avenue on the lake side of Ward's Island: its planks are in the LiDAR of 2023, level at -81.90, but not classified as ground or bridge, so that the trail fell to the lower ground beside it (three jumps of 0.7 to 0.8 m). Height from the unclassified points, checked every 30 m. The outline takes in the foot of the sea wall, where only the water below was classified."
+    },
+    {
+      "outline": [[2399.7, -9221.9], [2352.7, -9268.6], [2200.2, -9423.8], [2196.2, -9419.9], [2348.7, -9264.7], [2395.7, -9218.0]],
+      "height": -81.9,
+      "note": "Boardwalk along Lakeshore Avenue on the lake side of Ward's Island: its planks are in the LiDAR of 2023, level at -81.90, but not classified as ground or bridge, so that the trail fell to the lower ground beside it (three jumps of 0.7 to 0.8 m). Height from the unclassified points, checked every 30 m. The outline takes in the foot of the sea wall, where only the water below was classified."
+    },
+    {
+      "outline": [[2200.2, -9423.8], [2174.6, -9449.6], [2156.3, -9467.7], [2123.1, -9501.4], [2119.1, -9497.5], [2152.3, -9463.7], [2170.6, -9445.6], [2196.2, -9419.9]],
+      "height": -81.9,
+      "note": "Boardwalk along Lakeshore Avenue on the lake side of Ward's Island: its planks are in the LiDAR of 2023, level at -81.90, but not classified as ground or bridge, so that the trail fell to the lower ground beside it (three jumps of 0.7 to 0.8 m). Height from the unclassified points, checked every 30 m. The outline takes in the foot of the sea wall, where only the water below was classified."
+    },
+    {
+      "outline": [[2123.1, -9501.4], [2095.1, -9529.7], [2048.7, -9576.7], [2044.7, -9572.8], [2091.1, -9525.8], [2119.1, -9497.5]],
+      "height": -81.9,
+      "note": "Boardwalk along Lakeshore Avenue on the lake side of Ward's Island: its planks are in the LiDAR of 2023, level at -81.90, but not classified as ground or bridge, so that the trail fell to the lower ground beside it (three jumps of 0.7 to 0.8 m). Height from the unclassified points, checked every 30 m. The outline takes in the foot of the sea wall, where only the water below was classified."
+    },
+    {
+      "outline": [[1177.1, -7248.9], [1177.4, -7250.8], [1168.8, -7252.4], [1167.9, -7250.6], [1175.6, -7246.3]],
+      "height": -82.9,
+      "note": "Lowest end of the Harbour Square ramp, at the mouth of its tunnel. The 2023 LiDAR has the lawn above the mouth here, 3.4 m higher. Height of the ramp in front of it"
+    },
+    {
+      "outline": [[-1337, -7629.3], [-1201.5, -7610.7], [-1180, -7608.5], [-1180, -7634], [-1250, -7640], [-1334, -7642]],
+      "height": -80.0,
+      "note": "Ground of the Bentway below the Gardiner, in front of the Fort York Visitor Centre. The 2023 LiDAR sees nothing beneath the expressway, so the lawn behind the building, 5 m higher, ran down across the trail. Height as measured along the open southern side"
+    },
+    {
+      "outline": [[433.5, -6419.0], [404.5, -6428.0], [402.5, -6435.6], [431.0, -6427.2]],
+      "height": [-71.95, -71.5, -71.5, -71.95],
+      "note": "Pearl Street west of the corner: the few LiDAR points marked as ground lie up to 2 m below the road, the many on its surface are not marked. Height of those; a plain street with parked vans in the City's 2025 aerial photo"
+    },
+    {
+      "outline": [[1532.0, -6884.8], [1517.0, -6891.9], [1519.2, -6897.4], [1534.4, -6890.9]],
+      "height": [-81.8, -80.5, -80.5, -81.8],
+      "note": "Where the gravel track leaves the street: a bank 1.3 m high in the 2023 LiDAR, a gateway with wheel tracks in the City's 2025 aerial photo. The length of the ramp is a guess"
+    },
+    {
+      "outline": [[-2376.6, -7363.2], [-2205.9, -7313.0], [-2271.4, -7309.9], [-2415.3, -7352.2]],
+      "height": [-74.6, -75.5, -75.7, -74.9],
+      "note": "King Street West below the railway, which hides it from the LiDAR: an even slope between the heights measured at both ends of the underpass. Both carriageways and the pavements"
+    },
+    {
+      "outline": [[-2500, -8612], [-2320, -8598], [-2318, -8690], [-2335, -8762], [-2440, -8772], [-2500, -8755]],
+      "height": -81.3,
+      "note": "West Island of Ontario Place: the artificial hill of the log ride (7 m) and the trees in the 2023 LiDAR are gone in the 2025 aerial photo, which shows level, pale building ground. The height is a guess from the ground at the island's edge, and south of y -8695, where the photo is missing, so is the clearing itself"
+    },
+    {
+      "outline": [[3156, -6882], [3166, -6884], [3180, -6843], [3168, -6843]],
+      "height": -82.1,
+      "note": "Lower East Don Trail below the southern end of the Cherry Street bridge, which hides it from the LiDAR, so that the ground was bridged from the road's bank beside it. As high as the ground on both sides"
+    },
+    {
+      "outline": [[3151, -6891], [3164, -6880], [3208, -6910], [3197, -6926]],
+      "height": [-82.0, -82.0, -79.6, -79.6],
+      "note": "Ramp of the Lower East Don Trail down to the underpass at Cherry Street: new asphalt in the City's 2025 aerial photo, a bank in the 2023 LiDAR. An even slope between the heights at both ends; a guess"
+    },
+    {
+      "outline": [[3250, -6868], [3247, -6875], [3262, -6889], [3280, -6890], [3297, -6880], [3291, -6871], [3276, -6878], [3262, -6876]],
+      "height": [-80.1, -80.23, -79.57, -78.77, -78.01, -78.28, -78.94, -79.57],
+      "note": "Bank on which the Lower East Don Trail climbs to a new bridge over a side path (next entry). In the 2023 LiDAR a heap up to -73, which is gone; in the City's 2025 aerial photo a graded bank. Even slope of 4 % between the ground in the west and the bridge; its height is a guess"
+    },
+    {
+      "outline": [[3290.6, -6875.2], [3295, -6881.3], [3323, -6859.5], [3318, -6853]],
+      "height": -78.05,
+      "note": "Bridge of the Lower East Don Trail over a side path, brown deck between asphalt ramps in the City's 2025 aerial photo; only the bank on its eastern side stood in 2023, whose height it takes. Modelled as ground, so nobody can pass below it. Its railings are in structures.json"
+    },
+    {
+      "outline": [[3427, -6761.5], [3433.5, -6765], [3448.5, -6739.5], [3442, -6736]],
+      "height": [-79.2, -79.2, -78.7, -78.7],
+      "note": "A second bridge of the same kind, over a side path to the footbridge. In the 2023 LiDAR the cut below it is open, down to -82.3, and the banks on both sides are finished; the deck takes their heights. Modelled as ground, so nobody can pass below it"
+    },
+    {
+      "outline": [[3478, -6506], [3478, -6513], [3512, -6524], [3546, -6533], [3546, -6525], [3512, -6515]],
+      "height": [-79.2, -79.2, -80.0, -80.8, -80.8, -80.0],
+      "note": "Wetland loop trail along the southern foot of the picnic terrace: under a heap of soil in the 2023 LiDAR, a gravel path in 2025. Even slope between the measured heights at both ends"
+    },
+    {
+      "outline": [[3180, -6772], [3180, -6781], [3205, -6776], [3232, -6772], [3264, -6770], [3264, -6762], [3232, -6763], [3205, -6767]],
+      "height": -82.2,
+      "note": "River Trail North on the bank between river and wetland pond: the open pit of the river mouth in the 2023 LiDAR. In the City's 2025 aerial photo the path runs dry on a bank. Height as measured where the path goes on in the east"
+    },
+    {
+      "outline": [[3236, -6812], [3236, -6822], [3252, -6819], [3275, -6818], [3290, -6817], [3290, -6808], [3275, -6810], [3252, -6810]],
+      "height": -82.8,
+      "note": "River Trail South on the western tip of the bank between river and side channel: unfinished and below the lake in the 2023 LiDAR, dry gravel in 2025. Height as measured 10 m further east"
+    },
+    {
+      "outline": [[3529, -6389], [3520, -6389], [3510, -6355], [3519, -6353]],
+      "height": [-82.6, -82.6, -81.2, -81.2],
+      "note": "Wetland loop trail north of the Commissioners Street bridge: a pit down to -83.8, below the lake, in the 2023 LiDAR; asphalt on dry ground in 2025. Even slope between the measured heights at both ends"
+    },
+    {
+      "outline": [[3644.3, -6255.5], [3677.7, -6312.5], [3667.5, -6318.5], [3634, -6261.5]],
+      "height": [-82.7, -79.1, -79.1, -82.7],
+      "note": "Cycle path on the western side of Don Roadway where it climbs to Commissioners Street: a pit in the 2023 LiDAR and building ground in 2025. The same even slope as the entry for the roadway itself, which it lies beside; a guess"
+    },
+    {
+      "outline": [[3665.0, -6243.4], [3676, -6237], [3709.5, -6294], [3698.4, -6300.3]],
+      "height": [-82.7, -82.7, -79.1, -79.1],
+      "note": "The same for the path on the eastern side of Don Roadway"
+    },
+    {
+      "outline": [[2771.6, -6968.9], [2781.2, -6971.7], [2782.9, -6963.4], [2773.1, -6961.6]],
+      "height": [-80.8, -80.8, -81.23, -81.23],
+      "note": "Step of 1 m across a park path in the 2023 LiDAR, building ground then; asphalt in the City's 2025 aerial photo. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[2773.1, -6961.6], [2782.9, -6963.4], [2784.6, -6956.1], [2775.0, -6953.3]],
+      "height": [-81.23, -81.23, -81.67, -81.67],
+      "note": "The next piece of the same slope: Step of 1 m across a park path in the 2023 LiDAR, building ground then; asphalt in the City's 2025 aerial photo. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[2775.0, -6953.3], [2784.6, -6956.1], [2787.3, -6949.9], [2778.6, -6944.9]],
+      "height": [-81.67, -81.67, -82.1, -82.1],
+      "note": "The next piece of the same slope: Step of 1 m across a park path in the 2023 LiDAR, building ground then; asphalt in the City's 2025 aerial photo. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[3702.0, -6381.6], [3708.5, -6377.0], [3704.8, -6371.1], [3697.9, -6375.2]],
+      "height": [-80.9, -80.9, -80.38, -80.38],
+      "note": "Ramp of the Lower East Don Trail up to the bank south of the Commissioners Street bridge: uneven building ground in 2023, a graded gravel path in 2025. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[3697.9, -6375.2], [3704.8, -6371.1], [3701.7, -6365.1], [3694.4, -6368.3]],
+      "height": [-80.38, -80.38, -79.85, -79.85],
+      "note": "The next piece of the same slope: Ramp of the Lower East Don Trail up to the bank south of the Commissioners Street bridge: uneven building ground in 2023, a graded gravel path in 2025. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[3694.4, -6368.3], [3701.7, -6365.1], [3698.9, -6358.5], [3691.5, -6361.6]],
+      "height": [-79.85, -79.85, -79.32, -79.32],
+      "note": "The next piece of the same slope: Ramp of the Lower East Don Trail up to the bank south of the Commissioners Street bridge: uneven building ground in 2023, a graded gravel path in 2025. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[3691.5, -6361.6], [3698.9, -6358.5], [3696.0, -6351.7], [3688.7, -6355.0]],
+      "height": [-79.32, -79.32, -78.8, -78.8],
+      "note": "The next piece of the same slope: Ramp of the Lower East Don Trail up to the bank south of the Commissioners Street bridge: uneven building ground in 2023, a graded gravel path in 2025. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[3570.8, -6643.4], [3577.3, -6648.1], [3581.4, -6642.3], [3574.8, -6637.8]],
+      "height": [-80.1, -80.1, -80.52, -80.52],
+      "note": "Lower East Don Trail where it comes down from the heaps' place to the river bank: a step in the 2023 LiDAR, a graded path between young trees in 2025. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[3574.8, -6637.8], [3581.4, -6642.3], [3585.4, -6636.3], [3578.6, -6632.1]],
+      "height": [-80.52, -80.52, -80.95, -80.95],
+      "note": "The next piece of the same slope: Lower East Don Trail where it comes down from the heaps' place to the river bank: a step in the 2023 LiDAR, a graded path between young trees in 2025. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[3578.6, -6632.1], [3585.4, -6636.3], [3589.0, -6629.7], [3581.6, -6626.5]],
+      "height": [-80.95, -80.95, -81.38, -81.38],
+      "note": "The next piece of the same slope: Lower East Don Trail where it comes down from the heaps' place to the river bank: a step in the 2023 LiDAR, a graded path between young trees in 2025. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[3581.6, -6626.5], [3589.0, -6629.7], [3591.4, -6622.3], [3583.6, -6620.5]],
+      "height": [-81.38, -81.38, -81.8, -81.8],
+      "note": "The next piece of the same slope: Lower East Don Trail where it comes down from the heaps' place to the river bank: a step in the 2023 LiDAR, a graded path between young trees in 2025. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[3171.0, -6914.1], [3171.6, -6906.2], [3165.5, -6904.7], [3162.3, -6912.1]],
+      "height": [-79.8, -79.8, -80.32, -80.32],
+      "note": "River Trail South beside the Cherry Street bridge: a bank in the 2023 LiDAR, graded ground in 2025. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[3162.3, -6912.1], [3165.5, -6904.7], [3160.2, -6901.4], [3154.9, -6907.3]],
+      "height": [-80.32, -80.32, -80.84, -80.84],
+      "note": "The next piece of the same slope: River Trail South beside the Cherry Street bridge: a bank in the 2023 LiDAR, graded ground in 2025. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[3154.9, -6907.3], [3160.2, -6901.4], [3156.3, -6896.4], [3149.4, -6900.5]],
+      "height": [-80.84, -80.84, -81.36, -81.36],
+      "note": "The next piece of the same slope: River Trail South beside the Cherry Street bridge: a bank in the 2023 LiDAR, graded ground in 2025. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[3149.4, -6900.5], [3156.3, -6896.4], [3153.2, -6890.2], [3145.7, -6893.2]],
+      "height": [-81.36, -81.36, -81.88, -81.88],
+      "note": "The next piece of the same slope: River Trail South beside the Cherry Street bridge: a bank in the 2023 LiDAR, graded ground in 2025. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[3145.7, -6893.2], [3153.2, -6890.2], [3151.3, -6883.7], [3143.4, -6885.1]],
+      "height": [-81.88, -81.88, -82.4, -82.4],
+      "note": "The next piece of the same slope: River Trail South beside the Cherry Street bridge: a bank in the 2023 LiDAR, graded ground in 2025. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[3449.8, -6284.5], [3457.6, -6282.9], [3456.9, -6276.9], [3448.9, -6277.1]],
+      "height": [-80.5, -80.5, -80.92, -80.92],
+      "note": "Wetland loop trail: a step of 1.5 m in the 2023 LiDAR, smooth asphalt in 2025. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[3448.9, -6277.1], [3456.9, -6276.9], [3457.3, -6270.8], [3449.4, -6269.8]],
+      "height": [-80.92, -80.92, -81.35, -81.35],
+      "note": "The next piece of the same slope: Wetland loop trail: a step of 1.5 m in the 2023 LiDAR, smooth asphalt in 2025. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[3449.4, -6269.8], [3457.3, -6270.8], [3458.5, -6264.8], [3450.8, -6262.5]],
+      "height": [-81.35, -81.35, -81.78, -81.78],
+      "note": "The next piece of the same slope: Wetland loop trail: a step of 1.5 m in the 2023 LiDAR, smooth asphalt in 2025. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[3450.8, -6262.5], [3458.5, -6264.8], [3460.7, -6259.5], [3453.8, -6255.4]],
+      "height": [-81.78, -81.78, -82.2, -82.2],
+      "note": "The next piece of the same slope: Wetland loop trail: a step of 1.5 m in the 2023 LiDAR, smooth asphalt in 2025. Even slope between the measured heights at both ends; a guess"
+    },
+    {
+      "outline": [[2739.7, -6864.9], [2747.7, -6865.6], [2748.9, -6859.9], [2741.5, -6856.9]],
+      "height": [-81.4, -81.4, -81.26, -81.26],
+      "note": "Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2741.5, -6856.9], [2748.9, -6859.9], [2751.9, -6855.4], [2746.3, -6849.7]],
+      "height": [-81.26, -81.26, -81.12, -81.12],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2746.3, -6849.7], [2751.9, -6855.4], [2756.6, -6852.3], [2753.3, -6845.0]],
+      "height": [-81.12, -81.12, -80.97, -80.97],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2753.3, -6845.0], [2756.6, -6852.3], [2762.3, -6850.6], [2761.1, -6842.7]],
+      "height": [-80.97, -80.97, -80.83, -80.83],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2761.1, -6842.7], [2762.3, -6850.6], [2768.8, -6850.1], [2768.7, -6842.1]],
+      "height": [-80.83, -80.83, -80.69, -80.69],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2768.7, -6842.1], [2768.8, -6850.1], [2775.5, -6850.4], [2776.2, -6842.5]],
+      "height": [-80.69, -80.69, -80.55, -80.55],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2776.2, -6842.5], [2775.5, -6850.4], [2782.2, -6851.3], [2783.5, -6843.4]],
+      "height": [-80.55, -80.55, -80.4, -80.4],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2783.5, -6843.4], [2782.2, -6851.3], [2789.0, -6852.6], [2790.6, -6844.7]],
+      "height": [-80.4, -80.4, -80.26, -80.26],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2790.6, -6844.7], [2789.0, -6852.6], [2794.7, -6854.2], [2798.4, -6847.2]],
+      "height": [-80.26, -80.26, -80.12, -80.12],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2798.4, -6847.2], [2794.7, -6854.2], [2796.8, -6857.1], [2804.6, -6855.0]],
+      "height": [-80.12, -80.12, -79.98, -79.98],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2804.6, -6855.0], [2796.8, -6857.1], [2797.6, -6863.5], [2805.6, -6862.7]],
+      "height": [-79.98, -79.98, -79.83, -79.83],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2805.6, -6862.7], [2797.6, -6863.5], [2798.4, -6870.7], [2806.3, -6869.6]],
+      "height": [-79.83, -79.83, -79.69, -79.69],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2806.3, -6869.6], [2798.4, -6870.7], [2799.7, -6877.9], [2807.6, -6876.3]],
+      "height": [-79.69, -79.69, -79.55, -79.55],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2807.6, -6876.3], [2799.7, -6877.9], [2800.9, -6884.4], [2808.9, -6883.7]],
+      "height": [-79.55, -79.55, -79.41, -79.41],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2808.9, -6883.7], [2800.9, -6884.4], [2800.5, -6889.9], [2808.1, -6892.2]],
+      "height": [-79.41, -79.41, -79.27, -79.27],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2808.1, -6892.2], [2800.5, -6889.9], [2797.9, -6894.2], [2803.5, -6899.9]],
+      "height": [-79.27, -79.27, -79.12, -79.12],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2803.5, -6899.9], [2797.9, -6894.2], [2793.1, -6897.5], [2796.7, -6904.6]],
+      "height": [-79.12, -79.12, -78.98, -78.98],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2796.7, -6904.6], [2793.1, -6897.5], [2786.8, -6900.4], [2790.1, -6907.7]],
+      "height": [-78.98, -78.98, -78.84, -78.84],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2790.1, -6907.7], [2786.8, -6900.4], [2780.0, -6904.2], [2784.6, -6910.7]],
+      "height": [-78.84, -78.84, -78.7, -78.7],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2784.6, -6910.7], [2780.0, -6904.2], [2774.1, -6910.1], [2780.6, -6914.8]],
+      "height": [-78.7, -78.7, -78.55, -78.55],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2780.6, -6914.8], [2774.1, -6910.1], [2770.2, -6916.6], [2777.2, -6920.4]],
+      "height": [-78.55, -78.55, -78.41, -78.41],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2777.2, -6920.4], [2770.2, -6916.6], [2766.9, -6922.2], [2773.3, -6927.0]],
+      "height": [-78.41, -78.41, -78.27, -78.27],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2773.3, -6927.0], [2766.9, -6922.2], [2763.0, -6925.8], [2766.7, -6932.8]],
+      "height": [-78.27, -78.27, -78.13, -78.13],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2766.7, -6932.8], [2763.0, -6925.8], [2758.7, -6926.6], [2757.4, -6934.5]],
+      "height": [-78.13, -78.13, -77.98, -77.98],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2757.4, -6934.5], [2758.7, -6926.6], [2755.1, -6924.5], [2749.0, -6929.6]],
+      "height": [-77.98, -77.98, -77.84, -77.84],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2749.0, -6929.6], [2755.1, -6924.5], [2753.6, -6920.4], [2745.6, -6920.8]],
+      "height": [-77.84, -77.84, -77.7, -77.7],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2745.6, -6920.8], [2753.6, -6920.4], [2754.7, -6915.3], [2747.3, -6912.3]],
+      "height": [-77.7, -77.7, -78.01, -78.01],
+      "note": "Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2747.3, -6912.3], [2754.7, -6915.3], [2757.7, -6909.9], [2751.1, -6905.5]],
+      "height": [-78.01, -78.01, -78.32, -78.32],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2751.1, -6905.5], [2757.7, -6909.9], [2761.7, -6904.8], [2755.6, -6899.6]],
+      "height": [-78.32, -78.32, -78.62, -78.62],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2755.6, -6899.6], [2761.7, -6904.8], [2766.4, -6899.7], [2760.5, -6894.3]],
+      "height": [-78.62, -78.62, -78.93, -78.93],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2760.5, -6894.3], [2766.4, -6899.7], [2771.2, -6894.2], [2764.8, -6889.3]],
+      "height": [-78.93, -78.93, -79.24, -79.24],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2764.8, -6889.3], [2771.2, -6894.2], [2775.4, -6887.6], [2768.2, -6884.2]],
+      "height": [-79.24, -79.24, -79.55, -79.55],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2768.2, -6884.2], [2775.4, -6887.6], [2777.6, -6879.3], [2769.6, -6879.0]],
+      "height": [-79.55, -79.55, -79.86, -79.86],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2769.6, -6879.0], [2777.6, -6879.3], [2775.9, -6870.6], [2768.7, -6874.1]],
+      "height": [-79.86, -79.86, -80.17, -80.17],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2768.7, -6874.1], [2775.9, -6870.6], [2769.7, -6863.8], [2765.5, -6870.7]],
+      "height": [-80.17, -80.17, -80.48, -80.48],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2765.5, -6870.7], [2769.7, -6863.8], [2761.0, -6861.4], [2760.8, -6869.4]],
+      "height": [-80.48, -80.48, -80.78, -80.78],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2760.8, -6869.4], [2761.0, -6861.4], [2753.3, -6862.2], [2754.7, -6870.1]],
+      "height": [-80.78, -80.78, -81.09, -81.09],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2754.7, -6870.1], [2753.3, -6862.2], [2746.8, -6863.2], [2747.4, -6871.2]],
+      "height": [-81.09, -81.09, -81.4, -81.4],
+      "note": "The next piece of the same slope: Hill on the west end of the island, which the park's path climbs in a loop: in 2023 a building site with heaps up to -73. In the City's 2025 aerial photo the path is asphalted, steps lead from its southern bend down to the lower path, and a curved stone wall about 4 m high (its shadow, and street photos of 2026) holds the hill in the west. An even slope from the lower ground to the top of the wall; the heights are a guess"
+    },
+    {
+      "outline": [[2735.3, -6904.0], [2738.7, -6908.9], [2744.2, -6903.4], [2739.3, -6899.9]],
+      "height": [-81.1, -81.1, -81.15, -81.15],
+      "note": "Lower path along the foot of the stone wall that holds the hill on the west end of the island: level asphalt in street photos of 2026, a heap in the 2023 LiDAR"
+    },
+    {
+      "outline": [[2739.3, -6899.9], [2744.2, -6903.4], [2747.6, -6896.5], [2741.9, -6894.7]],
+      "height": [-81.15, -81.15, -81.2, -81.2],
+      "note": "The next piece of the same slope: Lower path along the foot of the stone wall that holds the hill on the west end of the island: level asphalt in street photos of 2026, a heap in the 2023 LiDAR"
+    },
+    {
+      "outline": [[2741.9, -6894.7], [2747.6, -6896.5], [2749.1, -6889.1], [2743.1, -6888.8]],
+      "height": [-81.2, -81.2, -81.25, -81.25],
+      "note": "The next piece of the same slope: Lower path along the foot of the stone wall that holds the hill on the west end of the island: level asphalt in street photos of 2026, a heap in the 2023 LiDAR"
+    },
+    {
+      "outline": [[2743.1, -6888.8], [2749.1, -6889.1], [2749.0, -6881.9], [2743.0, -6882.4]],
+      "height": [-81.25, -81.25, -81.3, -81.3],
+      "note": "The next piece of the same slope: Lower path along the foot of the stone wall that holds the hill on the west end of the island: level asphalt in street photos of 2026, a heap in the 2023 LiDAR"
+    },
+    {
+      "outline": [[2743.0, -6882.4], [2749.0, -6881.9], [2748.1, -6874.9], [2742.2, -6875.9]],
+      "height": [-81.3, -81.3, -81.35, -81.35],
+      "note": "The next piece of the same slope: Lower path along the foot of the stone wall that holds the hill on the west end of the island: level asphalt in street photos of 2026, a heap in the 2023 LiDAR"
+    },
+    {
+      "outline": [[2742.2, -6875.9], [2748.1, -6874.9], [2746.8, -6868.2], [2740.9, -6869.4]],
+      "height": [-81.35, -81.35, -81.4, -81.4],
+      "note": "The next piece of the same slope: Lower path along the foot of the stone wall that holds the hill on the west end of the island: level asphalt in street photos of 2026, a heap in the 2023 LiDAR"
+    },
+    {
+      "outline": [[4502.2, 52.2], [4494.9, 47.0], [4491.1, 51.0], [4499.0, 56.8]],
+      "height": [-57.4, -57.5, -57.5, -57.4],
+      "note": "Trail ramp down from the footbridge over the railway, under Don Mills Road, to the picnic ground: it stands on posts with railings, up to 3 m above the slope. The 2023 LiDAR has it as unclassified points (heights from those), and only the slope beneath as ground, so the trail fell off it. Drawn as a bank; under the bridge an even slope between the ends"
+    },
+    {
+      "outline": [[4494.9, 47.0], [4490.7, 41.2], [4486.3, 44.8], [4491.1, 51.0]],
+      "height": [-57.5, -58.2, -58.2, -57.5],
+      "note": "Stretch 2 of the same: Trail ramp down from the footbridge over the railway, under Don Mills Road, to the picnic ground"
+    },
+    {
+      "outline": [[4490.7, 41.2], [4484.9, 35.0], [4481.1, 39.0], [4486.3, 44.8]],
+      "height": [-58.2, -59.2, -59.2, -58.2],
+      "note": "Stretch 3 of the same: Trail ramp down from the footbridge over the railway, under Don Mills Road, to the picnic ground"
+    },
+    {
+      "outline": [[4484.9, 35.0], [4475.8, 26.9], [4472.2, 31.1], [4481.1, 39.0]],
+      "height": [-59.2, -60.6, -60.6, -59.2],
+      "note": "Stretch 4 of the same: Trail ramp down from the footbridge over the railway, under Don Mills Road, to the picnic ground"
+    },
+    {
+      "outline": [[4475.8, 26.9], [4454.8, 8.9], [4451.2, 13.1], [4472.2, 31.1]],
+      "height": [-60.6, -62.0, -62.0, -60.6],
+      "note": "Stretch 5 of the same: Trail ramp down from the footbridge over the railway, under Don Mills Road, to the picnic ground"
+    },
+    {
+      "outline": [[4454.8, 8.9], [4448.7, 3.8], [4445.3, 8.2], [4451.2, 13.1]],
+      "height": [-62.0, -62.9, -62.9, -62.0],
+      "note": "Stretch 6 of the same: Trail ramp down from the footbridge over the railway, under Don Mills Road, to the picnic ground"
+    },
+    {
+      "outline": [[4448.7, 3.8], [4441.5, -1.4], [4438.5, 3.4], [4445.3, 8.2]],
+      "height": [-62.9, -63.7, -63.7, -62.9],
+      "note": "Stretch 7 of the same: Trail ramp down from the footbridge over the railway, under Don Mills Road, to the picnic ground"
+    },
+    {
+      "outline": [[4441.5, -1.4], [4434.1, -5.6], [4431.9, -0.4], [4438.5, 3.4]],
+      "height": [-63.7, -64.4, -64.4, -63.7],
+      "note": "Stretch 8 of the same: Trail ramp down from the footbridge over the railway, under Don Mills Road, to the picnic ground"
+    },
+    {
+      "outline": [[4434.1, -5.6], [4427.1, -7.6], [4424.9, -2.4], [4431.9, -0.4]],
+      "height": [-64.4, -64.75, -64.75, -64.4],
+      "note": "Stretch 9 of the same: Trail ramp down from the footbridge over the railway, under Don Mills Road, to the picnic ground"
+    },
+    {
+      "outline": [[4427.1, -7.6], [4420.8, -11.0], [4418.2, -6.0], [4424.9, -2.4]],
+      "height": [-64.75, -65.2, -65.2, -64.75],
+      "note": "Stretch 10 of the same: Trail ramp down from the footbridge over the railway, under Don Mills Road, to the picnic ground"
+    },
+    {
+      "outline": [[1830.2, -2988.0], [1830.2, -2983.0], [1835.8, -2983.0], [1835.8, -2988.0]],
+      "height": [-75.6, -76.05, -76.05, -75.6],
+      "note": "Bayview trail on its wooden walk under the bridge of the Bayview-Bloor ramp: the walk is unclassified in the 2023 LiDAR (heights from those points), the ground 1 to 2 m below it was taken for the trail. Nothing was measured below the bridge, so an even slope there"
+    },
+    {
+      "outline": [[1830.2, -2983.0], [1830.2, -2976.1], [1835.8, -2975.9], [1835.8, -2983.0]],
+      "height": [-76.05, -76.65, -76.65, -76.05],
+      "note": "Stretch 2 of the same: Bayview trail on its wooden walk under the bridge of the Bayview-Bloor ramp"
+    },
+    {
+      "outline": [[1830.2, -2976.1], [1829.9, -2968.3], [1835.5, -2967.7], [1835.8, -2975.9]],
+      "height": [-76.65, -77.2, -77.2, -76.65],
+      "note": "Stretch 3 of the same: Bayview trail on its wooden walk under the bridge of the Bayview-Bloor ramp"
+    },
+    {
+      "outline": [[1829.9, -2968.3], [1828.4, -2961.0], [1833.6, -2959.0], [1835.5, -2967.7]],
+      "height": [-77.2, -77.7, -77.7, -77.2],
+      "note": "Stretch 4 of the same: Bayview trail on its wooden walk under the bridge of the Bayview-Bloor ramp"
+    },
+    {
+      "outline": [[1828.4, -2961.0], [1820.0, -2943.2], [1825.0, -2940.8], [1833.6, -2959.0]],
+      "height": [-77.7, -78.1, -78.1, -77.7],
+      "note": "Stretch 5 of the same: Bayview trail on its wooden walk under the bridge of the Bayview-Bloor ramp"
+    },
+    {
+      "outline": [[1820.0, -2943.2], [1816.5, -2936.3], [1821.5, -2933.7], [1825.0, -2940.8]],
+      "height": [-78.1, -78.95, -78.95, -78.1],
+      "note": "Stretch 6 of the same: Bayview trail on its wooden walk under the bridge of the Bayview-Bloor ramp"
+    },
+    {
+      "outline": [[1816.5, -2936.3], [1812.6, -2929.4], [1817.4, -2926.6], [1821.5, -2933.7]],
+      "height": [-78.95, -79.8, -79.8, -78.95],
+      "note": "Stretch 7 of the same: Bayview trail on its wooden walk under the bridge of the Bayview-Bloor ramp"
+    },
+    {
+      "outline": [[1812.6, -2929.4], [1809.6, -2924.4], [1814.4, -2921.6], [1817.4, -2926.6]],
+      "height": [-79.8, -80.0, -80.0, -79.8],
+      "note": "Stretch 8 of the same: Bayview trail on its wooden walk under the bridge of the Bayview-Bloor ramp"
+    },
+    {
+      "outline": [[4378.2, -253.1], [4381.2, -252.2], [4382.8, -257.6], [4379.8, -258.5]],
+      "height": [-69.3, -69.5, -69.5, -69.3],
+      "note": "Boardwalk of the trail beside the river under the bridge of Don Mills Road, which hides it from the LiDAR; its ends are unclassified points. Heights of both ends, an even slope between"
+    },
+    {
+      "outline": [[4381.2, -252.2], [4386.6, -251.1], [4385.4, -256.5], [4382.8, -257.6]],
+      "height": [-69.5, -69.85, -69.85, -69.5],
+      "note": "Stretch 2 of the same: Boardwalk of the trail beside the river under the bridge of Don Mills Road, which hides it from the LiDAR; its ends are unclassified points. Heights of both ends, an even slope between"
+    },
+    {
+      "outline": [[4386.6, -251.1], [4412.8, -258.8], [4411.2, -264.2], [4385.4, -256.5]],
+      "height": [-69.85, -69.2, -69.2, -69.85],
+      "note": "Stretch 3 of the same: Boardwalk of the trail beside the river under the bridge of Don Mills Road, which hides it from the LiDAR; its ends are unclassified points. Heights of both ends, an even slope between"
+    },
+    {
+      "outline": [[2527.5, -3870.4], [2541.5, -3873.0], [2540.8, -3877.0], [2526.8, -3874.4]],
+      "height": -81.35,
+      "note": "The Lower Don Trail in its short concrete underpass below the old railway, which hides it from the LiDAR: as high as the trail on both sides"
     }
-  ]
+  ],
+  "misread_decks": [
+    {"outline": [[-3666.0, -8127.5], [-3678.0, -8127.0], [-3675.0, -8133.0], [-3666.0, -8137.5], [-3656.0, -8138.5], [-3656.0, -8135.0]], "height": -74.0, "note": "The western end of the bridge of Lake Shore Boulevard West and the path beside it, over the ramp of the Gardiner Expressway: the deck was found ending 4 m before the firm ground, and the path sank by 3 m between them. Height between that of the deck and of the road behind it"},
+    {"outline": [[-3224.0, -8224.5], [-3213.5, -8224.5], [-3213.5, -8222.5], [-3218.0, -8219.5], [-3224.0, -8217.5]], "height": -72.75, "note": "The right-hand corner at the western end of the bridge of Lake Shore Boulevard West, east of Jameson Avenue: the deck was found ending 1 m before the bank beside the abutment, so that the lane had a gap. Height as measured beside it"},
+    {"outline": [[-542.5, -7276.0], [-547.5, -7281.0], [-552.5, -7287.5], [-546.0, -7288.5], [-540.0, -7282.0]], "height": -68.4, "note": "The inner side of the sharp bend at the south end of the Puente de Luz. The line that one rides cuts the corner by some metres, so the bridge is drawn that much wider there"},
+    {
+      "outline": [[725.7, -6815.0], [760.9, -6927.3], [722.7, -6939.3], [687.9, -6828.0], [682.9, -6814.5], [720.4, -6800.6]],
+      "height": -75.4,
+      "note": "Tracks of Union Station over York Street. The 2023 LiDAR saw little of them under the roof of the station and has that little as ground, so the street climbed over the tracks. Height as measured beside the street"
+    },
+    {
+      "outline": [[1030.5, -6830.8], [992.5, -6843.1], [958.0, -6736.6], [996.0, -6724.3]],
+      "height": -75.4,
+      "note": "Tracks of Union Station over Bay Street, as over York Street"
+    },
+    {
+      "outline": [[-74.5, -7452.2], [-78.0, -7438.7], [166.0, -7375.7], [169.5, -7389.3]],
+      "ground_between": [-80.0, -73.9],
+      "note": "Westbound Lake Shore Boulevard, which climbs onto its bridge over Spadina Avenue beside a ramp of the Gardiner Expressway. The 2023 LiDAR has the whole climb as a bridge; it is modelled as a bank, up to where the bridge crosses other streets"
+    },
+    {
+      "outline": [[-155.3, -7454.2], [-209.6, -7467.6], [-268.1, -7480.6], [-305.4, -7493.4], [-295.5, -7518.5], [-262.0, -7506.9], [-219.2, -7497.4], [-218.8, -7490.2], [-204.9, -7487.0], [-150.5, -7473.7]],
+      "ground_between": [-81.0, -74.5],
+      "note": "The same road west of Spadina Avenue, where it comes down from the bridge together with the way from Spadina. The map has no bridge here, so the street jumped down 7 m from the end of the one over Spadina. Modelled as a bank too; nothing passes below"
+    },
+    {
+      "outline": [[-9751.4, -5016.6], [-9755.0, -5012.8], [-9769.4, -5026.9], [-9765.7, -5030.6]],
+      "ground_between": [-64.0, -62.7],
+      "note": "East approach of the Lambton Woods footbridge, up to the river. The LiDAR has it as a bridge, and the build would lower the ground below it to the bank; a trail is put onto a bridge only over water. As ground, riders stay on it. Goes with the slope in built_since_2023, which leaves out the bank below"
+    },
+    {
+      "outline": [[-9555.2, -2596.4], [-9747.9, -2646.5], [-9749.3, -2641.5], [-9556.6, -2591.4]],
+      "ground_between": [-46.5, -43.0],
+      "note": "Eglinton West Path on the bridge of Eglinton Avenue over the Humber. Only partly followed by the build, so the path dipped by 1.5 m near its west end. Goes with the slope in built_since_2023. No modelled trail passes below this strip"
+    },
+    {
+      "outline": [[-629.8, -7205.5], [-625.1, -7203.7], [-623.6, -7207.6], [-628.3, -7209.4]],
+      "height": -74.4,
+      "note": "Puente de Luz, western arm over the tracks, piece 1 of 12: the 2023 LiDAR has this part of the deck as neither bridge nor ground. Height of its points there"
+    },
+    {
+      "outline": [[-620.4, -7201.9], [-618.9, -7205.8], [-623.7, -7207.6], [-625.2, -7203.7]],
+      "height": -74.1,
+      "note": "Puente de Luz, western arm over the tracks, piece 2 of 12: the 2023 LiDAR has this part of the deck as neither bridge nor ground. Height of its points there"
+    },
+    {
+      "outline": [[-615.7, -7200.1], [-614.2, -7204.0], [-619.0, -7205.8], [-620.5, -7201.9]],
+      "height": -73.8,
+      "note": "Puente de Luz, western arm over the tracks, piece 3 of 12: the 2023 LiDAR has this part of the deck as neither bridge nor ground. Height of its points there"
+    },
+    {
+      "outline": [[-611.1, -7198.3], [-609.6, -7202.2], [-614.3, -7204.0], [-615.8, -7200.1]],
+      "height": -73.5,
+      "note": "Puente de Luz, western arm over the tracks, piece 4 of 12: the 2023 LiDAR has this part of the deck as neither bridge nor ground. Height of its points there"
+    },
+    {
+      "outline": [[-606.4, -7196.5], [-604.9, -7200.4], [-609.7, -7202.2], [-611.2, -7198.3]],
+      "height": -73.1,
+      "note": "Puente de Luz, western arm over the tracks, piece 5 of 12: the 2023 LiDAR has this part of the deck as neither bridge nor ground. Height of its points there"
+    },
+    {
+      "outline": [[-601.7, -7194.7], [-600.2, -7198.6], [-605.0, -7200.4], [-606.5, -7196.5]],
+      "height": -72.8,
+      "note": "Puente de Luz, western arm over the tracks, piece 6 of 12: the 2023 LiDAR has this part of the deck as neither bridge nor ground. Height of its points there"
+    },
+    {
+      "outline": [[-597.1, -7192.9], [-595.6, -7196.8], [-600.3, -7198.6], [-601.8, -7194.7]],
+      "height": -72.5,
+      "note": "Puente de Luz, western arm over the tracks, piece 7 of 12: the 2023 LiDAR has this part of the deck as neither bridge nor ground. Height of its points there"
+    },
+    {
+      "outline": [[-592.4, -7191.1], [-590.9, -7195.0], [-595.7, -7196.8], [-597.2, -7192.9]],
+      "height": -72.2,
+      "note": "Puente de Luz, western arm over the tracks, piece 8 of 12: the 2023 LiDAR has this part of the deck as neither bridge nor ground. Height of its points there"
+    },
+    {
+      "outline": [[-587.8, -7189.3], [-586.2, -7193.2], [-591.0, -7195.0], [-592.5, -7191.1]],
+      "height": -72.0,
+      "note": "Puente de Luz, western arm over the tracks, piece 9 of 12: the 2023 LiDAR has this part of the deck as neither bridge nor ground. Height of its points there"
+    },
+    {
+      "outline": [[-587.8, -7189.3], [-583.0, -7187.5], [-581.6, -7191.5], [-586.3, -7193.2]],
+      "height": -71.7,
+      "note": "Puente de Luz, western arm over the tracks, piece 10 of 12: the 2023 LiDAR has this part of the deck as neither bridge nor ground. Height of its points there"
+    },
+    {
+      "outline": [[-583.1, -7187.6], [-577.8, -7186.0], [-577.2, -7190.1], [-581.7, -7191.5]],
+      "height": -71.4,
+      "note": "Puente de Luz, western arm over the tracks, piece 11 of 12: the 2023 LiDAR has this part of the deck as neither bridge nor ground. Height of its points there"
+    },
+    {
+      "outline": [[-577.9, -7186.0], [-573.3, -7185.9], [-571.9, -7186.5], [-573.4, -7190.4], [-575.4, -7189.9], [-577.3, -7190.1]],
+      "height": -71.1,
+      "note": "Puente de Luz, western arm over the tracks, piece 12 of 12: the 2023 LiDAR has this part of the deck as neither bridge nor ground. Height of its points there"
+    },
+    {
+      "outline": [[-2370.6, -7362.5], [-2203.6, -7313.4], [-2275.5, -7310.0], [-2414.6, -7351.0]],
+      "height": -69.3,
+      "note": "The railway over King Street West between Atlantic Avenue and Sudbury Street. The 2023 LiDAR has its ballast as ground (-68.7 to -69.7), so King Street climbed 5 m onto the tracks; in the 2025 aerial photo the street disappears below them at both slanted ends"
+    },
+    {
+      "outline": [[-1499.4, -8447.7], [-1496.0, -8449.7], [-1489.9, -8439.6], [-1493.3, -8437.6]],
+      "height": -76.0,
+      "note": "Wooden footbridge of the William G. Davis Trail in Trillium Park over the path in the cutting, 4 m deep. The 2023 LiDAR has the deck as neither ground nor bridge, so the trail dropped into the cutting; the deck is seen in the aerial photo of 2025, its height is that of the points on it"
+    },
+    {
+      "outline": [[2528.3, -3869.6], [2537.0, -3871.6], [2540.6, -3878.8], [2531.2, -3876.9]],
+      "height": -77.5,
+      "note": "Track of the disused railway on a concrete slab over the Lower Don Trail. The makers of the 2023 LiDAR took it for ground, so the trail climbed 3.7 m over it"
+    },
+    {
+      "outline": [[2377.0, -2283.0], [2379.6, -2283.9], [2393.0, -2243.6], [2390.4, -2242.7]],
+      "height": -76.1,
+      "note": "Wooden footbridge over the pond of Todmorden Mills. Unclassified in the 2023 LiDAR (height from those points), so the path ran down through the reeds, 4 m lower"
+    }
+  ],
+  "drawn_buildings": {
+    "drawn-concord-sky": {
+      "outline": [
+        [
+          705.35,
+          -5222.08
+        ],
+        [
+          712.93,
+          -5244.74
+        ],
+        [
+          713.5,
+          -5244.55
+        ],
+        [
+          716.58,
+          -5253.75
+        ],
+        [
+          706.43,
+          -5257.14
+        ],
+        [
+          712.93,
+          -5276.58
+        ],
+        [
+          722.51,
+          -5273.38
+        ],
+        [
+          732.09,
+          -5302.02
+        ],
+        [
+          757.51,
+          -5293.52
+        ],
+        [
+          746.85,
+          -5261.65
+        ],
+        [
+          748.46,
+          -5261.11
+        ],
+        [
+          740.27,
+          -5236.65
+        ],
+        [
+          741.22,
+          -5236.33
+        ],
+        [
+          733.32,
+          -5212.72
+        ]
+      ],
+      "tags": {
+        "building": "apartments",
+        "addr:street": "Yonge Street",
+        "addr:housenumber": "383"
+      },
+      "note": "Concord Sky, 363 to 391 Yonge Street: what is built anew behind and between the kept fronts, from the street up to the top of its lowest part. Its west side is the new front between the Yonge Street Mission and 367 Yonge Street; elsewhere it begins behind the kept fronts, 10 m from Yonge and 8 m from Gerrard as the City's report of 14 January 2019 on the alterations to 363 to 391 Yonge Street asks. The east side is the lot's edge on O'Keefe Lane in the City's 3D Massing (building 3165). Corners in world metres. The front stands on the back edge of the City's sidewalk outline, where the 2023 LiDAR and the City's 3D Massing have the wall too; OpenStreetMap draws it up to 1.2 m further in (osm-way-115433906, osm-way-115434014, walls too thin to be buildings)"
+    },
+    "drawn-gerrard-building": {
+      "outline": [
+        [
+          693.31,
+          -5217.14
+        ],
+        [
+          703.43,
+          -5247.92
+        ],
+        [
+          712.93,
+          -5244.74
+        ],
+        [
+          705.35,
+          -5222.08
+        ],
+        [
+          733.99,
+          -5212.49
+        ],
+        [
+          731.59,
+          -5205.33
+        ]
+      ],
+      "tags": {
+        "building": "retail",
+        "addr:street": "Yonge Street",
+        "addr:housenumber": "385"
+      },
+      "note": "Gerrard Building of 1924, 385 to 391 Yonge Street and 3 Gerrard Street East: its two street fronts are kept, with a terrace behind them up to the new building. Its south end is where the wall drops from 13.6 to 8 m in the 2023 LiDAR, its east end where it ends on Gerrard. Corners in world metres. The front stands on the back edge of the City's sidewalk outline, where the 2023 LiDAR and the City's 3D Massing have the wall too; OpenStreetMap draws it up to 1.2 m further in (osm-way-115433906, osm-way-115434014, walls too thin to be buildings)"
+    },
+    "drawn-yonge-street-mission": {
+      "outline": [
+        [
+          703.43,
+          -5247.92
+        ],
+        [
+          706.43,
+          -5257.14
+        ],
+        [
+          716.58,
+          -5253.75
+        ],
+        [
+          713.5,
+          -5244.55
+        ]
+      ],
+      "tags": {
+        "building": "retail",
+        "addr:street": "Yonge Street",
+        "addr:housenumber": "381"
+      },
+      "note": "Yonge Street Mission, 381 Yonge Street: the front of 1953 is kept. Its ends are where the wall is 8 to 9 m high in the 2023 LiDAR; as deep as the step the City's 3D Massing leaves above it. Corners in world metres. The front stands on the back edge of the City's sidewalk outline, where the 2023 LiDAR and the City's 3D Massing have the wall too; OpenStreetMap draws it up to 1.2 m further in (osm-way-115433906, osm-way-115434014, walls too thin to be buildings)"
+    },
+    "drawn-367-yonge": {
+      "outline": [
+        [
+          712.93,
+          -5276.58
+        ],
+        [
+          717.37,
+          -5290.39
+        ],
+        [
+          727.11,
+          -5287.13
+        ],
+        [
+          722.51,
+          -5273.38
+        ]
+      ],
+      "tags": {
+        "building": "retail",
+        "addr:street": "Yonge Street",
+        "addr:housenumber": "367"
+      },
+      "note": "367 Yonge Street, built by 1869: its front is kept, the southern 6 m of this outline, 10.8 m high in the 2023 LiDAR. The 8.5 m north of it are new and as low in the City's 3D Massing; no open photo shows that new front, so it is drawn like its neighbour. Corners in world metres. The front stands on the back edge of the City's sidewalk outline, where the 2023 LiDAR and the City's 3D Massing have the wall too; OpenStreetMap draws it up to 1.2 m further in (osm-way-115433906, osm-way-115434014, walls too thin to be buildings)"
+    },
+    "drawn-williams-block": {
+      "outline": [
+        [
+          717.37,
+          -5290.39
+        ],
+        [
+          722.28,
+          -5305.3
+        ],
+        [
+          732.09,
+          -5302.02
+        ],
+        [
+          727.11,
+          -5287.13
+        ]
+      ],
+      "tags": {
+        "building": "retail",
+        "addr:street": "Yonge Street",
+        "addr:housenumber": "363"
+      },
+      "note": "Richard S. Williams Block of 1890, 363 to 365 Yonge Street: its front is kept. Its ends are where the wall is 17.2 m high in the 2023 LiDAR. Corners in world metres. The front stands on the back edge of the City's sidewalk outline, where the 2023 LiDAR and the City's 3D Massing have the wall too; OpenStreetMap draws it up to 1.2 m further in (osm-way-115433906, osm-way-115434014, walls too thin to be buildings)"
+    }
+  }
 }
