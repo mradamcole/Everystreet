@@ -1889,8 +1889,25 @@ margins = [40, 0]
 # ---- more paths, so that every open path on the Islands can be ridden from the ferry docks; viewer/checks/islands.test.js checks that.
 # Left out: paths that are private or closed to bicycles, the Dune Trail with Trails 1, 2, 5 and 6 (sand), the maze of wood chips and the play gardens in Centreville, rings a few
 # metres across, ends shorter than 40 m, and what runs within 14 m of another path, where a ride could not tell the two apart.
-# Not built yet, because the City's lists of street trees for them are not in data/raw: three parts of the Olympic Island Trail, the end of Chippewa Avenue, the Franklin Children's
-# Garden Trail and the path beside it, Trail 3, the Gibraltar West Trail and the Gibraltar Centre Trail. Their entries are in commit cc6de169 of this file.
+
+# The way on the map, but led 1.6 m to the right of it past the last tent on the quay, whose pole stands in the way there. In projected metres.
+[[streets]]
+key = "olympic_island_1"
+name = "Olympic Island Trail"
+start = "Avenue Of The Islands"
+end = "Island path"
+path = [[630883.8, 4831117.4], [630898.0, 4831126.8], [630904.5, 4831131.4], [630910.6, 4831136.5], [630920.3, 4831145.6], [630923.4, 4831148.2], [630927.1, 4831151.1], [630928.9, 4831152.7], [630931.0, 4831154.9], [630932.6, 4831157.5], [630934.7, 4831161.7], [630935.5, 4831162.9], [630940.5, 4831168.5], [630972.3, 4831203.2], [630982.5, 4831214.2], [631016.8, 4831250.5], [631021.7, 4831255.4], [631026.3, 4831259.3], [631031.1, 4831262.7], [631036.3, 4831265.7], [631039.9, 4831267.5], [631043.6, 4831269.0], [631047.3, 4831270.3], [631050.2, 4831271.2], [631054.0, 4831272.1], [631057.0, 4831272.7], [631060.9, 4831273.2], [631064.9, 4831273.5], [631070.9, 4831273.7], [631079.9, 4831273.5], [631130.8, 4831271.4], [631137.8, 4831271.4], [631142.7, 4831271.7], [631147.6, 4831272.5], [631153.4, 4831274.0], [631158.1, 4831275.6], [631170.1, 4831280.4], [631173.9, 4831281.6], [631177.8, 4831282.6], [631182.7, 4831283.5], [631187.6, 4831284.0], [631192.6, 4831284.1], [631197.5, 4831283.8], [631201.4, 4831283.1], [631205.1, 4831282.0], [631207.8, 4831280.8], [631211.1, 4831278.7], [631214.2, 4831276.3], [631217.0, 4831273.5], [631220.3, 4831269.8], [631223.3, 4831265.8], [631227.8, 4831259.2], [631232.2, 4831252.5], [631235.7, 4831246.5], [631238.4, 4831241.2], [631240.8, 4831235.7], [631242.9, 4831230.1], [631245.1, 4831223.5], [631247.3, 4831215.8], [631248.5, 4831210.9], [631249.2, 4831207.0], [631249.8, 4831203.1], [631250.0, 4831199.1], [631249.9, 4831193.2], [631248.4, 4831179.3], [631248.0, 4831171.3], [631248.1, 4831161.3], [631248.9, 4831135.4], [631249.5, 4831128.4], [631251.0, 4831116.5], [631251.6, 4831110.6], [631254.9, 4831070.7]]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
 
 [[streets]]
 key = "island_park_2"
@@ -1944,6 +1961,25 @@ drive = []
 ride = [-0.75, 0.75]
 speed_limit = 20
 numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "olympic_island_2"
+name = "Olympic Island Trail"
+start = "Olympic Island Trail"
+end = "Olympic Island Trail"
+via = [[1180.8, -9303.4], [1208.5, -9318.7], [1231.2, -9335.8], [1246.8, -9345.8], [1276.9, -9352.0], [1299.0, -9354.5], [1325.8, -9358.2], [1396.9, -9368.4], [1429.9, -9367.3], [1472.7, -9361.1]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
 surface = "asphalt"
 gardens = false
 reach = 100
@@ -2083,6 +2119,25 @@ reach = 100
 margins = [40, 40]
 
 [[streets]]
+key = "chippewa_1"
+name = "Chippewa Avenue"
+start = "Cibola Avenue"
+end = "its end"
+via = [[2081.6, -9360.6], [2067.5, -9340.0], [1995.5, -9234.3], [1982.8, -9217.9]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
 key = "of_the_islands_5"
 name = "Avenue of the Islands"
 start = "Toronto Islands Trail"
@@ -2102,6 +2157,25 @@ reach = 100
 margins = [40, 40]
 
 [[streets]]
+key = "trail_3"
+name = "Trail 3"
+start = "its start"
+end = "Toronto Islands Trail"
+via = [[-156.3, -9575.4], [-135.1, -9563.2], [-114.8, -9560.5], [-100.9, -9546.2], [-93.0, -9526.0], [-73.5, -9506.7], [-46.7, -9481.0]]
+along = ["footway", "path"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
 key = "islands_path_25"
 name = "Island path"
 start = "Avenue Of The Islands"
@@ -2116,6 +2190,25 @@ ride = [-0.75, 0.75]
 speed_limit = 20
 numbers_grow = [1, 0]
 surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "franklin_childrens_garden_1"
+name = "Franklin Children's Garden Trail"
+start = "Island path"
+end = "The Mall"
+via = [[1169.9, -9987.4], [1186.8, -9970.5], [1229.5, -9941.0], [1252.8, -9928.1], [1269.8, -9918.7], [1286.0, -9916.0]]
+along = ["footway"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
 gardens = false
 reach = 100
 margins = [40, 40]
@@ -2306,6 +2399,25 @@ ride = [-0.75, 0.75]
 speed_limit = 20
 numbers_grow = [0, 1]
 surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "gibraltar_west_1"
+name = "Gibraltar West Trail"
+start = "its start"
+end = "Beach Road"
+via = [[381.3, -10416.6], [376.9, -10392.0], [371.1, -10357.4], [372.6, -10334.1], [374.6, -10321.7]]
+along = ["footway"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
 gardens = false
 reach = 100
 margins = [40, 40]
@@ -2539,6 +2651,25 @@ reach = 100
 margins = [40, 40]
 
 [[streets]]
+key = "gibraltar_centre_1"
+name = "Gibraltar Centre Trail"
+start = "Island path"
+end = "its end"
+via = [[712.6, -10320.8], [713.0, -10343.9], [715.7, -10363.7], [711.3, -10392.4]]
+along = ["footway"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
 key = "islands_path_35"
 name = "Island path"
 start = "its start"
@@ -2572,6 +2703,25 @@ ride = [-0.62, 0.62]
 speed_limit = 20
 numbers_grow = [1, 0]
 surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_37"
+name = "Island path"
+start = "its start"
+end = "Franklin Children's Garden Trail"
+via = [[1166.1, -9972.6], [1154.3, -9990.5], [1166.4, -10004.1], [1165.9, -9982.3]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
 gardens = false
 reach = 100
 margins = [40, 40]
@@ -3123,6 +3273,25 @@ drive = []
 ride = [-0.75, 0.75]
 speed_limit = 20
 numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "olympic_island_3"
+name = "Olympic Island Trail"
+start = "Olympic Island Trail"
+end = "Olympic Island Trail"
+via = [[1197.8, -9307.3], [1200.5, -9281.9]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
 surface = "asphalt"
 gardens = false
 reach = 100
