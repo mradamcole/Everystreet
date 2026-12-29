@@ -46591,9 +46591,8 @@
         {"shape": "panel", "points": [[37.33, 5.43, 10.4], [37.77, 5.51, 10.34], [37.77, 5.51, 9.45], [37.33, 5.43, 9.5]], "material": "paint", "colour": "#c8202f"},
         {"shape": "panel", "points": [[36.9, 5.38, 10.19], [37.11, 5.42, 9.91], [36.9, 5.38, 9.66], [36.69, 5.34, 9.91]], "material": "paint", "colour": "#c8202f"},
         {"shape": "box", "at": [-39.0, 4.0, 0.0], "size": [0.07, 0.07, 1.1], "material": "metal", "colour": "#22272a", "repeat": {"count": 33, "step": [2.39, 0.0, 0.0]}},
-        {"shape": "beam", "from": [-39.0, 4.0, 0.15], "to": [40.0, 4.0, 0.15], "size": [0.07, 0.07], "material": "metal", "colour": "#22272a"},
-        {"shape": "beam", "from": [-39.0, 4.0, 1.08], "to": [40.0, 4.0, 1.08], "size": [0.07, 0.07], "material": "metal", "colour": "#22272a"},
-        {"shape": "box", "at": [40.0, 4.0, 0.0], "size": [0.07, 0.07, 1.1], "material": "metal", "colour": "#22272a"},
+        {"shape": "beam", "from": [-39.0, 4.0, 0.15], "to": [37.48, 4.0, 0.15], "size": [0.07, 0.07], "material": "metal", "colour": "#22272a"},
+        {"shape": "beam", "from": [-39.0, 4.0, 1.08], "to": [37.48, 4.0, 1.08], "size": [0.07, 0.07], "material": "metal", "colour": "#22272a"},
         {
           "shape": "cylinder",
           "at": [-38.8, 4.0, 0.15],
@@ -49621,44 +49620,6 @@
         {"shape": "cylinder", "at": [-2.0, -0.67, 0.0], "radius": 0.5, "height": 0.12, "material": "metal", "colour": "#4b5052"},
         {"shape": "cylinder", "at": [6.0, 2.0, 0.0], "radius": [0.05, 0.5], "height": 2.0, "material": "glass", "colour": "#e6f0f3"},
         {"shape": "cylinder", "at": [6.0, 2.0, 0.0], "radius": 0.5, "height": 0.12, "material": "metal", "colour": "#4b5052"}
-      ]
-    },
-    {
-      "name": "Railings of the footbridge west of the Carousel Cafe",
-      "photos": [],
-      "at": [1397.0, -9598.0],
-      "base": -82.02,
-      "turn": 20.38,
-      "parts": [
-        {"shape": "box", "at": [-7.47, 1.75, 0.0], "size": [0.11, 0.11, 1.12], "material": "wood", "colour": "#85745f", "repeat": {"count": 7, "step": [2.13, 0.0, 0.0]}},
-        {"shape": "beam", "from": [-7.47, 1.75, 0.35], "to": [7.47, 1.75, 0.35], "size": [0.09, 0.09], "material": "wood", "colour": "#85745f"},
-        {"shape": "beam", "from": [-7.47, 1.75, 0.7], "to": [7.47, 1.75, 0.7], "size": [0.09, 0.09], "material": "wood", "colour": "#85745f"},
-        {"shape": "beam", "from": [-7.47, 1.75, 1.05], "to": [7.47, 1.75, 1.05], "size": [0.09, 0.09], "material": "wood", "colour": "#85745f"},
-        {"shape": "box", "at": [7.47, 1.75, 0.0], "size": [0.11, 0.11, 1.12], "material": "wood", "colour": "#85745f"},
-        {"shape": "box", "at": [-7.47, -0.2, 0.0], "size": [0.11, 0.11, 1.12], "material": "wood", "colour": "#85745f", "repeat": {"count": 7, "step": [2.13, 0.0, 0.0]}},
-        {"shape": "beam", "from": [-7.47, -0.2, 0.35], "to": [7.47, -0.2, 0.35], "size": [0.09, 0.09], "material": "wood", "colour": "#85745f"},
-        {"shape": "beam", "from": [-7.47, -0.2, 0.7], "to": [7.47, -0.2, 0.7], "size": [0.09, 0.09], "material": "wood", "colour": "#85745f"},
-        {"shape": "beam", "from": [-7.47, -0.2, 1.05], "to": [7.47, -0.2, 1.05], "size": [0.09, 0.09], "material": "wood", "colour": "#85745f"},
-        {"shape": "box", "at": [7.47, -0.2, 0.0], "size": [0.11, 0.11, 1.12], "material": "wood", "colour": "#85745f"}
-      ]
-    },
-    {
-      "name": "Railings of the bridge north of Centreville",
-      "photos": [],
-      "at": [1475.6, -9393.25],
-      "base": -81.15,
-      "turn": 91.62,
-      "parts": [
-        {"shape": "box", "at": [-21.26, 2.75, 0.0], "size": [0.11, 0.11, 1.12], "material": "wood", "colour": "#85745f", "repeat": {"count": 21, "step": [2.02, 0.0, 0.0]}},
-        {"shape": "beam", "from": [-21.26, 2.75, 0.35], "to": [21.26, 2.75, 0.35], "size": [0.09, 0.09], "material": "wood", "colour": "#85745f"},
-        {"shape": "beam", "from": [-21.26, 2.75, 0.7], "to": [21.26, 2.75, 0.7], "size": [0.09, 0.09], "material": "wood", "colour": "#85745f"},
-        {"shape": "beam", "from": [-21.26, 2.75, 1.05], "to": [21.26, 2.75, 1.05], "size": [0.09, 0.09], "material": "wood", "colour": "#85745f"},
-        {"shape": "box", "at": [21.26, 2.75, 0.0], "size": [0.11, 0.11, 1.12], "material": "wood", "colour": "#85745f"},
-        {"shape": "box", "at": [-21.26, -1.9, 0.0], "size": [0.11, 0.11, 1.12], "material": "wood", "colour": "#85745f", "repeat": {"count": 21, "step": [2.02, 0.0, 0.0]}},
-        {"shape": "beam", "from": [-21.26, -1.9, 0.35], "to": [21.26, -1.9, 0.35], "size": [0.09, 0.09], "material": "wood", "colour": "#85745f"},
-        {"shape": "beam", "from": [-21.26, -1.9, 0.7], "to": [21.26, -1.9, 0.7], "size": [0.09, 0.09], "material": "wood", "colour": "#85745f"},
-        {"shape": "beam", "from": [-21.26, -1.9, 1.05], "to": [21.26, -1.9, 1.05], "size": [0.09, 0.09], "material": "wood", "colour": "#85745f"},
-        {"shape": "box", "at": [21.26, -1.9, 0.0], "size": [0.11, 0.11, 1.12], "material": "wood", "colour": "#85745f"}
       ]
     },
     {

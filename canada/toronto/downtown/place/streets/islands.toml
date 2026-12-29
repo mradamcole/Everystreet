@@ -1886,6 +1886,1271 @@ reach = 100
 margins = [40, 0]
 
 
+# ---- more paths, so that every open path on the Islands can be ridden from the ferry docks; viewer/checks/islands.test.js checks that.
+# Left out: paths that are private or closed to bicycles, the Dune Trail with Trails 1, 2, 5 and 6 (sand), the maze of wood chips and the play gardens in Centreville, rings a few
+# metres across, ends shorter than 40 m, and what runs within 14 m of another path, where a ride could not tell the two apart.
+# Not built yet, because the City's lists of street trees for them are not in data/raw: three parts of the Olympic Island Trail, the end of Chippewa Avenue, the Franklin Children's
+# Garden Trail and the path beside it, Trail 3, the Gibraltar West Trail and the Gibraltar Centre Trail. Their entries are in commit cc6de169 of this file.
+
+[[streets]]
+key = "island_park_2"
+name = "Island Park Trail"
+start = "Olympic Island Trail"
+end = "Island Park Trail"
+via = [[1149.7, -9339.3], [1164.0, -9366.9], [1183.7, -9384.3], [1208.0, -9398.6], [1226.5, -9408.4], [1245.9, -9412.5], [1276.0, -9414.1], [1308.1, -9414.7], [1331.0, -9417.9], [1355.0, -9423.4], [1385.7, -9434.1], [1409.4, -9438.1], [1430.2, -9438.5], [1450.7, -9425.7], [1470.5, -9421.8], [1480.5, -9440.9], [1462.0, -9461.5], [1447.4, -9479.9], [1442.3, -9500.5], [1437.5, -9524.0], [1434.3, -9535.1]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "island_park_3"
+name = "Island Park Trail"
+start = "Avenue Of The Islands"
+end = "Island Park Trail"
+via = [[1330.2, -9547.7], [1365.1, -9533.7], [1385.6, -9529.7], [1409.6, -9533.4], [1434.3, -9535.1], [1462.5, -9534.0], [1489.4, -9530.1], [1517.1, -9528.1], [1538.2, -9529.0], [1564.2, -9530.0], [1585.0, -9529.6], [1612.7, -9525.0], [1634.8, -9561.8], [1643.4, -9591.7], [1609.4, -9603.9], [1604.9, -9583.8], [1602.6, -9573.9]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_21"
+name = "Island path"
+start = "its start"
+end = "Lakeshore Avenue"
+via = [[3368.7, -8272.7], [3340.5, -8240.1], [3261.9, -8148.8], [3125.4, -7990.2]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "island_park_4"
+name = "Island Park Trail"
+start = "Avenue Of The Islands"
+end = "Island Park Trail"
+via = [[1377.2, -9615.3], [1390.4, -9600.6], [1411.2, -9594.0], [1428.2, -9586.7], [1454.5, -9590.1], [1481.9, -9593.3], [1508.2, -9593.5], [1528.0, -9598.5], [1552.0, -9594.4], [1572.3, -9587.7], [1595.0, -9580.4], [1609.9, -9568.4], [1634.8, -9561.8]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "of_the_islands_4"
+name = "Avenue Of The Islands"
+start = "Avenue Of The Islands"
+end = "Island Park Trail"
+via = [[938.0, -9243.0], [944.1, -9218.8], [959.3, -9194.6], [977.3, -9183.8], [1003.1, -9176.1], [1027.1, -9182.5], [1015.3, -9211.5], [1015.3, -9235.3], [1018.1, -9263.0], [1040.2, -9285.3], [1050.3, -9290.3]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_22"
+name = "Island path"
+start = "Wyandot Avenue"
+end = "its end"
+via = [[2549.9, -8838.3], [2527.7, -8855.3], [2509.7, -8870.4], [2493.6, -8883.0], [2479.0, -8903.6], [2458.9, -8925.9], [2414.6, -8956.3], [2399.4, -8969.1], [2385.4, -8984.2]]
+along = ["footway"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "cibola_8"
+name = "Cibola Avenue"
+start = "Island path"
+end = "Island path"
+via = [[1491.4, -9821.9], [1511.0, -9808.6], [1529.9, -9795.8], [1546.1, -9784.6], [1558.1, -9802.0], [1541.9, -9813.2], [1523.0, -9826.2], [1504.2, -9839.2], [1488.1, -9850.4], [1475.8, -9832.7], [1491.4, -9821.9]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "island_park_5"
+name = "Island Park Trail"
+start = "Island Park Trail"
+end = "Island Park Trail"
+via = [[1597.4, -9578.9], [1592.3, -9550.0], [1585.0, -9529.6], [1577.6, -9496.8], [1568.6, -9475.9], [1549.7, -9456.9], [1510.9, -9441.9], [1480.5, -9440.9]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_23"
+name = "Island path"
+start = "Toronto Islands Trail"
+end = "Island path"
+via = [[1531.0, -9879.0], [1514.3, -9854.2], [1504.2, -9839.2], [1491.4, -9821.9], [1474.5, -9798.4], [1449.1, -9761.3], [1434.0, -9738.1], [1428.3, -9728.6]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_24"
+name = "Island path"
+start = "Island Park Trail"
+end = "Island path"
+via = [[1517.1, -9528.1], [1518.1, -9509.0], [1480.1, -9507.5], [1462.1, -9505.2], [1442.3, -9500.5], [1424.7, -9493.6], [1401.7, -9474.9], [1378.6, -9455.3]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "of_the_islands_5"
+name = "Avenue of the Islands"
+start = "Toronto Islands Trail"
+end = "its end"
+via = [[1566.5, -9862.0], [1581.6, -9886.4], [1597.5, -9934.1], [1651.0, -10011.1]]
+along = ["footway"]
+curbs = [2.5, -2.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.40, count = 2 }
+drive = []
+ride = [-1.25, 1.25]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_25"
+name = "Island path"
+start = "Avenue Of The Islands"
+end = "Cibola Avenue"
+via = [[1424.5, -9683.4], [1398.0, -9701.0], [1420.5, -9733.6], [1446.5, -9715.1], [1465.5, -9702.5], [1461.3, -9682.3]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_26"
+name = "Island path"
+start = "its start"
+end = "its end"
+via = [[3024.8, -8260.2], [3026.7, -8286.7], [3026.3, -8316.8], [3045.2, -8366.7], [3055.4, -8384.2]]
+along = ["footway"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_27"
+name = "Island path"
+start = "Avenue Of The Islands"
+end = "its end"
+via = [[1015.3, -9211.5], [998.8, -9193.7], [994.3, -9161.8], [997.4, -9141.8], [1026.2, -9146.4], [1044.1, -9143.4]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_28"
+name = "Island path"
+start = "Snake Island Trail"
+end = "its end"
+via = [[2232.2, -9089.3], [2209.1, -9084.9], [2189.3, -9076.5], [2168.0, -9070.2], [2158.1, -9054.0], [2160.9, -9028.2]]
+along = ["footway"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "chippewa_2"
+name = "Chippewa Avenue"
+start = "Lakeshore Avenue"
+end = "Cibola Avenue"
+via = [[2151.4, -9461.9], [2131.1, -9432.3], [2117.6, -9412.3], [2104.6, -9393.7], [2083.6, -9363.7]]
+along = ["footway"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "lakeshore_14"
+name = "Lakeshore Avenue"
+start = "Island path"
+end = "Lakeshore Avenue"
+via = [[3125.4, -7990.2], [3106.8, -8008.8], [3092.6, -8034.5], [3065.5, -8090.9]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "island_park_6"
+name = "Island Park Trail"
+start = "Olympic Island Trail"
+end = "Island Park Trail"
+via = [[1154.3, -9333.0], [1119.2, -9315.2], [1086.0, -9298.7], [1051.7, -9281.2]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_29"
+name = "Island path"
+start = "Island Park Trail"
+end = "Island Park Trail"
+via = [[1365.1, -9533.7], [1375.5, -9518.4], [1363.8, -9484.2], [1377.7, -9456.8], [1385.7, -9434.1]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "island_park_7"
+name = "Island Park Trail"
+start = "Island Park Trail"
+end = "Avenue Of The Islands"
+via = [[1052.3, -9280.0], [1050.3, -9290.3], [1070.9, -9315.0], [1086.0, -9341.5], [1094.7, -9363.6]]
+along = ["footway", "pedestrian"]
+curbs = [2.5, -2.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.40, count = 2 }
+drive = []
+ride = [-1.25, 1.25]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_30"
+name = "Island path"
+start = "Island path"
+end = "Island path"
+via = [[3249.8, -8167.5], [3265.5, -8177.2], [3302.4, -8212.3], [3318.9, -8227.2], [3324.7, -8235.5]]
+along = ["footway"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "cibola_9"
+name = "Cibola Avenue"
+start = "Cibola Avenue"
+end = "Island path"
+via = [[1521.3, -9783.5], [1507.8, -9763.9], [1487.9, -9735.0], [1477.0, -9719.1], [1465.5, -9702.5]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "trail_4"
+name = "Trail 4"
+start = "its start"
+end = "Beach Road"
+via = [[-116.4, -9664.1], [-95.2, -9671.3], [-76.2, -9666.4], [-64.8, -9646.7], [-39.6, -9634.5]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "wood"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "lakeshore_15"
+name = "Lakeshore Avenue"
+start = "its start"
+end = "Toronto Islands Trail"
+via = [[187.5, -8710.5], [175.7, -8708.2], [157.3, -8703.0], [136.4, -8697.6], [119.0, -8690.5], [108.4, -8692.7]]
+along = ["service"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_31"
+name = "Island path"
+start = "Toronto Islands Trail"
+end = "Lakeshore Avenue"
+via = [[2777.8, -8652.8], [2802.2, -8667.1], [2820.4, -8681.5], [2829.1, -8700.6], [2840.4, -8712.3]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_32"
+name = "Island path"
+start = "Toronto Islands Trail"
+end = "Lakeshore Avenue"
+via = [[2584.6, -8907.3], [2615.5, -8940.1], [2629.2, -8958.3], [2639.4, -8969.2]]
+along = ["footway"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_33"
+name = "Island path"
+start = "Island path"
+end = "Island path"
+via = [[3338.6, -8307.1], [3334.3, -8274.1], [3324.3, -8244.9], [3340.5, -8240.1]]
+along = ["footway", "path"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "wards_island_2"
+name = "Ward's Island Trail"
+start = "Cibola Avenue"
+end = "Channel Avenue"
+via = [[2800.6, -8244.2], [2822.9, -8222.5], [2838.1, -8212.7], [2858.1, -8210.1], [2869.3, -8210.1]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "cibola_10"
+name = "Cibola Avenue"
+start = "Toronto Islands Trail"
+end = "Island path"
+via = [[1569.3, -9853.0], [1552.2, -9828.1], [1541.9, -9813.2], [1529.9, -9795.8], [1523.5, -9786.5]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_34"
+name = "Island path"
+start = "its start"
+end = "Island path"
+via = [[3028.3, -8390.2], [3020.0, -8370.0], [3010.5, -8340.0], [3010.5, -8313.4]]
+along = ["footway"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "of_the_islands_6"
+name = "Avenue of the Islands"
+start = "Avenue of the Islands"
+end = "Toronto Islands Trail"
+via = [[1597.5, -9934.1], [1559.7, -9904.1], [1542.7, -9878.9]]
+along = ["footway"]
+curbs = [2.5, -2.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.40, count = 2 }
+drive = []
+ride = [-1.25, 1.25]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "island_park_8"
+name = "Island Park Trail"
+start = "Avenue Of The Islands"
+end = "Island Park Trail"
+via = [[1129.2, -9392.1], [1129.2, -9358.5], [1119.2, -9315.2]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "algonquin_bridge_2"
+name = "Algonquin Bridge Road"
+start = "Lakeshore Avenue"
+end = "Toronto Islands Trail"
+via = [[2823.5, -8734.8], [2791.6, -8712.3], [2760.6, -8690.3]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "withrow_3"
+name = "Withrow Street"
+start = "Toronto Islands Trail"
+end = "Cibola Avenue"
+via = [[2840.6, -8264.3], [2795.8, -8254.7], [2767.8, -8250.4]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_35"
+name = "Island path"
+start = "its start"
+end = "its end"
+via = [[1011.4, -10071.2], [1037.8, -10082.4], [1044.6, -10064.9]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_36"
+name = "Island path"
+start = "Island path"
+end = "Island path"
+via = [[3026.7, -8286.7], [3058.3, -8299.8], [3088.7, -8311.8]]
+along = ["footway"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_38"
+name = "Island path"
+start = "Island path"
+end = "Island path"
+via = [[3173.0, -8302.4], [3185.4, -8333.4], [3194.7, -8361.5]]
+along = ["footway"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "lakeshore_16"
+name = "Lakeshore Avenue"
+start = "Toronto Islands Trail"
+end = "its end"
+via = [[146.7, -8736.2], [170.0, -8704.0], [180.8, -8690.4]]
+along = ["service"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "lighthouse_1"
+name = "Lighthouse Trail"
+start = "Island path"
+end = "Toronto Islands Trail"
+via = [[525.3, -10259.9], [549.8, -10282.6], [564.9, -10307.7]]
+along = ["path"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "gibraltar_east_1"
+name = "Gibraltar East Trail"
+start = "Toronto Islands Trail"
+end = "its end"
+via = [[788.1, -10310.2], [784.8, -10334.7], [789.4, -10354.0], [797.2, -10369.4]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_39"
+name = "Island path"
+start = "its start"
+end = "Wyandot Avenue"
+via = [[2366.7, -8777.3], [2383.5, -8746.9], [2395.9, -8723.9]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_40"
+name = "Island path"
+start = "its start"
+end = "Island path"
+via = [[1200.2, -9979.4], [1185.3, -9959.1], [1166.4, -9958.4], [1152.6, -9955.2]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "lakeshore_17"
+name = "Lakeshore Avenue"
+start = "Toronto Islands Trail"
+end = "Toronto Islands Trail"
+via = [[114.8, -9028.1], [105.8, -9087.4]]
+along = ["service"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_41"
+name = "Island path"
+start = "Island path"
+end = "Toronto Islands Trail"
+via = [[716.9, -10317.9], [736.2, -10326.8], [757.1, -10322.8], [768.1, -10313.0]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_42"
+name = "Island path"
+start = "Toronto Islands Trail"
+end = "Toronto Islands Trail"
+via = [[690.0, -10309.7], [695.4, -10328.5], [712.6, -10320.8], [724.5, -10314.0]]
+along = ["service"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_43"
+name = "Island path"
+start = "Avenue Of The Islands"
+end = "Island Park Trail"
+via = [[1057.2, -9344.7], [1070.9, -9315.0], [1081.7, -9303.2]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "cibola_11"
+name = "Cibola Avenue"
+start = "Cibola Avenue"
+end = "Cibola Avenue"
+via = [[1477.0, -9719.1], [1509.4, -9698.3], [1524.1, -9693.7]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_44"
+name = "Island path"
+start = "Island path"
+end = "Lagoon Road"
+via = [[1147.6, -9949.3], [1152.0, -9931.3], [1149.7, -9906.0]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+# The way on the map, but led past the corner of the building there and the tree beside it on their south side, as in the aerial photo; the map draws it through the building. In projected metres.
+[[streets]]
+key = "islands_path_45"
+name = "Island path"
+start = "Toronto Islands Trail"
+end = "Lakeshore Avenue"
+path = [[629782.9, 4830835.1], [629788.4, 4830835.9], [629794.4, 4830836.7], [629799.4, 4830837.2], [629803.9, 4830837.3], [629807.4, 4830836.9], [629810.9, 4830835.3], [629814.4, 4830834.2], [629818.4, 4830833.9], [629821.9, 4830834.5], [629825.9, 4830836.1], [629829.8, 4830837.6]]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_46"
+name = "Island path"
+start = "Island path"
+end = "Cibola Avenue"
+via = [[1449.1, -9761.3], [1469.1, -9747.9], [1487.9, -9735.0]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_47"
+name = "Island path"
+start = "Island path"
+end = "Terry Kimball Lane"
+via = [[1012.8, -10088.7], [1005.2, -10105.7], [991.6, -10124.1]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_48"
+name = "Island path"
+start = "Island path"
+end = "Cibola Avenue"
+via = [[1469.2, -9790.0], [1488.9, -9776.7], [1507.8, -9763.9]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_49"
+name = "Island path"
+start = "Island path"
+end = "Cibola Avenue"
+via = [[1485.2, -9812.8], [1504.7, -9799.5], [1523.5, -9786.5]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_50"
+name = "Island path"
+start = "Meades Walk"
+end = "Meades Walk"
+via = [[661.1, -9044.6], [682.0, -9004.3]]
+along = ["path"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_51"
+name = "Island path"
+start = "Island path"
+end = "Cibola Avenue"
+via = [[1434.0, -9738.1], [1453.5, -9725.3], [1472.2, -9712.3]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_52"
+name = "Island path"
+start = "its start"
+end = "Island path"
+via = [[3153.2, -8378.9], [3197.2, -8365.4]]
+along = ["footway"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_53"
+name = "Island path"
+start = "Island path"
+end = "Cibola Avenue"
+via = [[1510.0, -9847.8], [1528.8, -9834.5], [1547.7, -9821.6]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_54"
+name = "Island path"
+start = "Island path"
+end = "Island Park Trail"
+via = [[1371.3, -9503.5], [1396.3, -9517.2], [1396.9, -9531.4]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_55"
+name = "Island path"
+start = "Avenue Of The Islands"
+end = "Avenue Of The Islands"
+via = [[1040.2, -9285.3], [1020.9, -9323.5]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_56"
+name = "Island path"
+start = "Toronto Islands Trail"
+end = "its end"
+via = [[582.2, -10307.5], [582.1, -10348.7]]
+along = ["service"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_57"
+name = "Island path"
+start = "Island path"
+end = "Island path"
+via = [[1430.0, -9497.8], [1398.6, -9520.6]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+# Round the fountain on the square at Cibola Avenue: a half circle 14.5 m from its middle, as the flagpoles around it stand 12.5 m from there. In projected metres.
+[[streets]]
+key = "of_the_islands_7"
+name = "Avenue of the Islands"
+start = "Avenue Of The Islands"
+end = "Avenue of the Islands"
+path = [[631200.9, 4830807.6], [631199.4, 4830802.4], [631197.6, 4830800.0], [631196.2, 4830797.3], [631195.5, 4830794.4], [631195.4, 4830791.3], [631195.9, 4830788.3], [631197.1, 4830785.5], [631198.8, 4830783.0], [631200.9, 4830780.9], [631203.5, 4830779.3], [631206.4, 4830778.3], [631209.4, 4830777.8], [631212.4, 4830778.1], [631215.3, 4830778.9], [631220.7, 4830778.0]]
+is_centred = false
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "lakeshore_18"
+name = "Lakeshore Avenue"
+start = "Lakeshore Avenue"
+end = "Toronto Islands Trail"
+via = [[97.9, -8830.9], [124.3, -8858.6]]
+along = ["service"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "islands_path_58"
+name = "Island path"
+start = "Lakeshore Avenue"
+end = "Ward's Island Trail"
+via = [[2930.0, -8521.6], [2896.8, -8512.4]]
+along = ["footway"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+[[streets]]
+key = "cibola_12"
+name = "Cibola Avenue"
+start = "The Mall"
+end = "The Mall"
+via = [[1290.8, -9795.5], [1263.9, -9814.6]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.40, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [40, 40]
+
+
+# Joined on purpose, although the map tags this road private and closed to bicycles: it is the only way to 1 km of paths in Centre Island Park. The aerial photo of 2025 shows it
+# paved from end to end and no gate. Without this entry those paths stand apart, and viewer/checks/islands.test.js has to name them.
+[[streets]]
+key = "centre_island_park_2"
+name = "Centre Island Park"
+start = "Centre Island Park"
+end = "Island Service Road"
+via = [[581.4, -9913.2], [608.5, -9932.8]]
+along = ["service"]
+curbs = [2.5, -2.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.4, count = 2 }
+drive = []
+ride = [-1.25, 1.25]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+reach = 100
+margins = [0, 0]
+
+
 # ---- the rides
 
 [[rides]]
