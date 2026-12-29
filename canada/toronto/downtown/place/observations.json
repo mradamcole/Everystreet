@@ -1545,9 +1545,9 @@
       "note": "The next piece of the same slope: Lower path along the foot of the stone wall that holds the hill on the west end of the island: level asphalt in street photos of 2026, a heap in the 2023 LiDAR"
     },
     {
-      "outline": [[4503.1, 51.0], [4496.1, 46.1], [4491.1, 51.0], [4499.0, 56.8]],
+      "outline": [[4505.2, 52.4], [4496.1, 46.1], [4491.1, 51.0], [4501.1, 58.2]],
       "height": [-57.4, -57.5, -57.5, -57.4],
-      "note": "Trail ramp down from the footbridge over the railway, under Don Mills Road, to the picnic ground: it stands on posts with railings, up to 3 m above the slope. The 2023 LiDAR has it as unclassified points (heights from those), and only the slope beneath as ground, so the trail fell off it. Drawn as a bank; under the bridge an even slope between the ends"
+      "note": "Trail ramp down from the footbridge over the railway, under Don Mills Road, to the picnic ground: it stands on posts with railings, up to 3 m above the slope. The 2023 LiDAR has it as unclassified points (heights from those), and only the slope beneath as ground, so the trail fell off it. Drawn as a bank; under the bridge an even slope between the ends. It reaches 2.5 m under the deck of the footbridge, or the ground would sag beside its edge"
     },
     {
       "outline": [[4496.1, 46.1], [4491.9, 40.3], [4486.3, 44.8], [4491.1, 51.0]],

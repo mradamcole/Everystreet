@@ -3952,6 +3952,23 @@
       ]
     },
     {
+      "name": "Portal of the streetcar tunnel at Humber Loop, below the ramp of the Gardiner Expressway",
+      "note": "Place, direction and height follow the bank in the LiDAR and the tunnel on the map; the wall and its opening are typical, no photo was looked at",
+      "at": [-6997.1, -8644.5],
+      "base": -78.1,
+      "turn": 52,
+      "parts": [
+        {"shape": "panel", "material": "concrete", "colour": "#a39c8f", "points": [[-11, 0, -0.4], [-7, 0, -0.4], [-7, 0, 6.55], [-11, 0, 6.65]]},
+        {"shape": "panel", "material": "concrete", "colour": "#a39c8f", "points": [[7, 0, -0.4], [11, 0, -0.4], [11, 0, 5.9], [7, 0, 6.05]]},
+        {"shape": "panel", "material": "concrete", "colour": "#a39c8f", "points": [[-7, 0, 4.7], [7, 0, 4.7], [7, 0, 6.05], [-7, 0, 6.55]]},
+        {"shape": "panel", "material": "paint", "colour": "#17181a", "points": [[-7, 0, -0.4], [7, 0, -0.4], [7, 0, 4.7], [-7, 0, 4.7]]},
+        {"shape": "panel", "material": "concrete", "colour": "#a39c8f", "points": [[-11, 0, 6.65], [11, 0, 5.9], [11, 6, 5.9], [-11, 6, 6.65]]},
+        {"shape": "panel", "material": "concrete", "colour": "#a39c8f", "points": [[-11, 0, -0.4], [-11, 6, -0.4], [-11, 6, 6.65], [-11, 0, 6.65]]},
+        {"shape": "panel", "material": "concrete", "colour": "#a39c8f", "points": [[11, 0, -0.4], [11, 6, -0.4], [11, 6, 5.9], [11, 0, 5.9]]},
+        {"shape": "beam", "material": "concrete", "colour": "#b3aa9b", "from": [-11, 0, 7.05], "to": [11, 0, 6.30], "size": [0.4, 0.8]}
+      ]
+    },
+    {
       "name": "Streetcar tunnel portal west of Bay Street",
       "photos": ["Streetcar entrance to Queens Quay station (52246079092).jpg", "panoramax:4d7d9095-fdd3-4de2-883d-a5eedc8ba90b"],
       "at": [1065.0, -7237.0],
@@ -42238,6 +42255,7 @@
       "base": -83.25,
       "turn": 59.24,
       "deck": true,
+      "own_railings": true,
       "parts": [
         {
           "shape": "tube",
@@ -96926,6 +96944,7 @@
       "at": [4506.0, 38.5],
       "turn": 92.94,
       "base": -61.5,
+      "own_railings": true,
       "parts": [
         {"shape": "beam", "from": [-19.53, -1.68, 5.5], "to": [19.53, -1.68, 5.5], "size": [0.14, 0.14], "material": "metal", "colour": "#6f4130"},
         {"shape": "beam", "from": [-19.53, -1.68, 3.85], "to": [19.53, -1.68, 3.85], "size": [0.16, 0.3], "material": "metal", "colour": "#6f4130"},
