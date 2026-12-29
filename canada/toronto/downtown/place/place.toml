@@ -3,7 +3,7 @@
 # midtown, the core of downtown and the Port Lands; "street_files" below names those of the other parts.
 # Read by pipeline/site_config.py and pipeline/streets.py. places/README.md explains how to add a street.
 
-name = "Midtown Toronto"      # shown as the title of the page
+name = "Toronto"      # shown as the title of the page
 contributor = "mradamcole"    # who made it: a GitHub name or nickname, which gives its streets their colour on the overview map. A street may have its own
 
 # Streets without lot descriptions of their own borrow gardens from this one (the key of a street below).
@@ -171,6 +171,12 @@ bare_ground = [
     [3035, -1018, 3080, -912],  # The same, eastern part, 2025 photo
     [4035, 745, 4215, 808],  # Ontario Line works in E.T. Seton Park south of the archery field, 2025 photo: two foundation pits, trailers and gravel
     [4165, 808, 4225, 880],  # The same works east of the archery field, 2025 photo
+]
+# Groves of one kind: every tree within so many metres of the line `along` that is lower than `lower_than` and that nobody recorded. The taller ones are what they grew between.
+groves = [
+    # Sakura on the hillside over Grenadier Pond in High Park, a gift of the people of Tokyo in 1959 with 50 more planted in 2017 and 2018 (toronto.ca/cherryblossoms).
+    # The line is "Cherry Hill Trail" as OpenStreetMap has it; the LiDAR shows 69 low trees beside it, under tall ones of the woods.
+    { species = "Cherry, Japanese", within = 60, lower_than = 12, along = [[-6146, -6816], [-6166, -6827], [-6179, -6849], [-6180, -6906], [-6189, -6941], [-6183, -6993], [-6154, -7049], [-6154, -7137], [-6139, -7166], [-6105, -7197], [-6049, -7227]] },
 ]
 waterfront = [[-900, -10800, 6600, -5300]]     # trees that nobody recorded are cottonwoods, poplars and willows in the wild places here, not those of midtown gardens
 

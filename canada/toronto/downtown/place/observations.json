@@ -17,7 +17,7 @@
     "osm-way-785229034"
   ],
   "dug_up_in_2023": [
-    {"box": [1072, -6721, 1152, -6674], "below": -84, "note": "Garage pit of the tower at Yonge Street and The Esplanade, down to -92 beside the road in the 2023 LiDAR; covered by the finished building since"},
+    {"box": [1072, -6721, 1152, -6674], "below": -82.4, "note": "Garage pit of the tower at Yonge Street and The Esplanade, down to -92 beside the road in the 2023 LiDAR; covered by the finished building since"},
     {
       "box": [
         -690,
@@ -891,7 +891,21 @@
     {"box": [-932, -6951, -901, -6928], "note": "South-eastern corner of King and Bathurst: a braced pit with a crane in the City's 2025 aerial photo, northern part"},
     {"box": [-926, -6992, -888, -6951], "note": "South-eastern corner of King and Bathurst: building site in the City's 2025 aerial photo, southern part"}
   ],
+  "not_blocked": [
+    {
+      "name": "Union Station Rail Corridor", "at": [996, -6738], "up_to": 3.5,
+      "note": "A track on the bridge over Bay Street, which the map does not mark as one. Beside the bridge the ground drops by 3.2 m, so the check takes the track for one that passes below, and the bridge for earth on it. Nothing is in its way"
+    }
+  ],
   "removed_roads": [
+    {
+      "outline": [[-6529.5, -8043.0], [-6514.0, -8049.0], [-6495.0, -8053.0], [-6478.0, -8050.0], [-6482.5, -8064.5], [-6496.0, -8066.0], [-6525.0, -8060.0], [-6538.5, -8055.0]],
+      "note": "Ramp from the Gardiner Expressway in its tunnel below the railway, east of the Humber. The City's outlines draw it like a road in the open, so it ran over the tracks, 6 m above both mouths. The map has it as a tunnel"
+    },
+    {
+      "outline": [[-7002.5, -8643.0], [-6996.0, -8635.5], [-6993.5, -8636.0], [-6993.5, -8650.0], [-7002.5, -8650.0]],
+      "note": "The last metres of the streetcar tracks of Humber Loop before their tunnel below the Gardiner Expressway. The City's outlines draw them up to the wall, 5 m below the ramp on top of it, and the edge of the ramp sank by 1 m towards them"
+    },
     {
       "outline": [
         [
@@ -1531,27 +1545,27 @@
       "note": "The next piece of the same slope: Lower path along the foot of the stone wall that holds the hill on the west end of the island: level asphalt in street photos of 2026, a heap in the 2023 LiDAR"
     },
     {
-      "outline": [[4502.2, 52.2], [4494.9, 47.0], [4491.1, 51.0], [4499.0, 56.8]],
+      "outline": [[4503.1, 51.0], [4496.1, 46.1], [4491.1, 51.0], [4499.0, 56.8]],
       "height": [-57.4, -57.5, -57.5, -57.4],
       "note": "Trail ramp down from the footbridge over the railway, under Don Mills Road, to the picnic ground: it stands on posts with railings, up to 3 m above the slope. The 2023 LiDAR has it as unclassified points (heights from those), and only the slope beneath as ground, so the trail fell off it. Drawn as a bank; under the bridge an even slope between the ends"
     },
     {
-      "outline": [[4494.9, 47.0], [4490.7, 41.2], [4486.3, 44.8], [4491.1, 51.0]],
+      "outline": [[4496.1, 46.1], [4491.9, 40.3], [4486.3, 44.8], [4491.1, 51.0]],
       "height": [-57.5, -58.2, -58.2, -57.5],
       "note": "Stretch 2 of the same: Trail ramp down from the footbridge over the railway, under Don Mills Road, to the picnic ground"
     },
     {
-      "outline": [[4490.7, 41.2], [4484.9, 35.0], [4481.1, 39.0], [4486.3, 44.8]],
+      "outline": [[4491.9, 40.3], [4486.0, 34.0], [4481.1, 39.0], [4486.3, 44.8]],
       "height": [-58.2, -59.2, -59.2, -58.2],
       "note": "Stretch 3 of the same: Trail ramp down from the footbridge over the railway, under Don Mills Road, to the picnic ground"
     },
     {
-      "outline": [[4484.9, 35.0], [4475.8, 26.9], [4472.2, 31.1], [4481.1, 39.0]],
+      "outline": [[4486.0, 34.0], [4476.8, 25.8], [4472.2, 31.1], [4481.1, 39.0]],
       "height": [-59.2, -60.6, -60.6, -59.2],
       "note": "Stretch 4 of the same: Trail ramp down from the footbridge over the railway, under Don Mills Road, to the picnic ground"
     },
     {
-      "outline": [[4475.8, 26.9], [4454.8, 8.9], [4451.2, 13.1], [4472.2, 31.1]],
+      "outline": [[4476.8, 25.8], [4454.8, 8.9], [4451.2, 13.1], [4472.2, 31.1]],
       "height": [-60.6, -62.0, -62.0, -60.6],
       "note": "Stretch 5 of the same: Trail ramp down from the footbridge over the railway, under Don Mills Road, to the picnic ground"
     },
@@ -1734,6 +1748,11 @@
       "outline": [[-577.9, -7186.0], [-573.3, -7185.9], [-571.9, -7186.5], [-573.4, -7190.4], [-575.4, -7189.9], [-577.3, -7190.1]],
       "height": -71.1,
       "note": "Puente de Luz, western arm over the tracks, piece 12 of 12: the 2023 LiDAR has this part of the deck as neither bridge nor ground. Height of its points there"
+    },
+    {
+      "outline": [[-3071.5, -7067.5], [-3064.5, -7069.0], [-3057.0, -7067.5], [-3047.5, -7063.5], [-3028.0, -7141.0], [-3027.0, -7146.0], [-3049.5, -7146.5]],
+      "height": -64.4,
+      "note": "The railway over Dufferin Street, north of Queen Street West. The 2023 LiDAR has the tracks as ground there (-63.9 to -65.0), so Dufferin Street climbed 6 m onto them from both sides"
     },
     {
       "outline": [[-2370.6, -7362.5], [-2203.6, -7313.4], [-2275.5, -7310.0], [-2414.6, -7351.0]],
