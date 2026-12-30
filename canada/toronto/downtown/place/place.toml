@@ -208,6 +208,14 @@ lines = [
 [water]
 level = -83.25
 
+# Ponds on which swans live (pipeline/swans.py writes them into world/toronto-midtown/swans.json). at: any place on the water, in metres east and north of the
+# origin above. swans: how many; one that is on its own or a pair suits a small pond. That there are so many, and here, is made up: swans were on these lagoons a hundred years ago.
+[swans]
+ponds = [
+    { name = "Duck Pond, Centreville", at = [1402, -9584], swans = 8 },
+    { name = "Pond at the Franklin Children's Garden", at = [1147, -9973], swans = 2 },
+]
+
 
 # ---------------------------------------------------------------- the streets
 
