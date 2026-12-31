@@ -856,7 +856,7 @@ numbers_grow = [-1, 0]
 surface = "asphalt"
 gardens = false
 speed_limit = 20
-reach = 100
+reach = [100, 40]  # only 40 m to the north, where the runways of the airport are (airfield.toml)
 margins = [75, 75]
 
 [[streets]]
@@ -1386,25 +1386,6 @@ drive = []
 ride = [-0.75, 0.75]
 speed_limit = 20
 numbers_grow = [1, 0]
-surface = "asphalt"
-gardens = false
-reach = 100
-margins = [40, 40]
-
-[[streets]]
-key = "islands_path_1"
-name = "Island path"
-start = "its start"
-end = "its end"
-via = [[-347.4, -8694.3], [-430.8, -8706.9]]
-along = ["track"]
-curbs = [1.5, -1.5]
-sidewalks = [[], []]
-lanes = { middle = 0.0, width = 1.4, count = 2 }
-drive = []
-ride = [-0.75, 0.75]
-speed_limit = 20
-numbers_grow = [-1, 0]
 surface = "asphalt"
 gardens = false
 reach = 100

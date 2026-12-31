@@ -21,6 +21,7 @@ street_files = [
     "streets/islands.toml",      # the Toronto Islands
     "streets/don_valley.toml",   # the trails from the Port Lands to Edwards Gardens
     "streets/humber.toml",       # the trail from the lake to Lawrence Avenue
+    "streets/parks.toml",        # paths of Mount Pleasant Cemetery, High Park and Ontario Place that no other file has
 ]
 
 # Shown in the viewer. Every source used for this place has to be credited here.

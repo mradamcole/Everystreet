@@ -1,0 +1,72 @@
+# The airfield of Billy Bishop Toronto City Airport on the Toronto Islands, for pipeline/airfield.py: the map has its buildings alone, no runway and no taxiway.
+# Traced by hand from the LiDAR of 2023, in which grass is bright, asphalt grey and paint white, and compared with the aerial photo of 2025 where that has the field.
+# All places are [x, y] in metres in the world frame, whose origin is that of place.toml.
+
+name = "Billy Bishop Toronto City Airport"
+# Height of the whole field. The LiDAR has it between -81.6 and -82.4, too little of a slope for anybody to see.
+level = -82.0
+
+# Within this line, which follows the shore and the fence, there is mown grass where nothing is paved, and no made-up tree grows.
+outline = [
+    [-1090, -8712], [-1000, -8617], [-900, -8526], [-790, -8430], [-700, -8380], [-640, -8335], [-430, -8175], [-408, -8195], [-300, -8066], [-250, -8112],
+    [-155, -8238], [-75, -8316], [0, -8304], [120, -8250], [155, -8265], [247, -8230], [300, -8383], [175, -8427], [130, -8478], [133, -8545], [60, -8590],
+    [-18, -8628], [-32, -8950], [-48, -9318], [-162, -9310], [-215, -9230], [-310, -9112], [-452, -8958], [-598, -9066], [-650, -9036], [-770, -8920],
+    [-868, -8816], [-960, -8826], [-1008, -8838], [-1040, -8862],
+]
+
+# The aprons: what is paved beside the runways and taxiways below.
+aprons = [
+    [[-638, -8400], [-600, -8450], [-575, -8495], [-470, -8472], [-400, -8446], [-150, -8352], [-150, -8310], [-205, -8222], [-235, -8222], [-255, -8290], [-400, -8345], [-430, -8300], [-470, -8290], [-505, -8310], [-590, -8395]],  # at the terminal and the hangars
+    [[-765, -8488], [-730, -8469], [-700, -8469], [-668, -8488], [-675, -8506], [-737, -8523]],   # for small airplanes
+    [[-262, -9042], [-190, -9100], [-170, -9110], [-225, -9164], [-300, -9092]],                  # in the south
+]
+
+# ends: the two thresholds, the western one first. names: the numbers painted there, for whoever lands over that end. width: between the painted edges; paved: with the shoulders.
+# beyond: how far the pavement goes on past each threshold.
+[[runways]]
+names = ["08", "26"]
+ends = [[-965.5, -8753.5], [176, -8342]]
+width = 45
+paved = 47
+beyond = [90, 90]
+
+[[runways]]
+names = ["06", "24"]
+ends = [[-495.5, -8922.5], [68, -8431]]
+width = 30
+paved = 42
+beyond = [8, 95]
+
+# The yellow lines that airplanes follow on the ground, each in the middle of `paved` metres of asphalt.
+[[taxiways]]   # from the western end of the main runway along its north side to the eastern end
+paved = 30
+line = [
+    [-945, -8746], [-966, -8692], [-966, -8668], [-952, -8640], [-850, -8512], [-785, -8455], [-735, -8440], [-705, -8445], [-640, -8475], [-590, -8496], [-540, -8499],
+    [-470, -8475], [-400, -8448], [-312, -8415], [-200, -8376], [-150, -8359], [-122, -8356], [-98, -8366], [-75, -8362], [95, -8303], [126, -8293], [147.4, -8352.3],
+]
+[[taxiways]]   # across both runways to the southern apron
+paved = 28
+line = [[-793, -8480], [-735, -8562], [-680, -8636], [-650, -8665], [-600, -8722], [-550, -8790], [-500, -8848], [-430, -8915], [-340, -9020], [-270, -9090], [-225, -9140]]
+[[taxiways]]   # from the main runway back towards the terminal
+paved = 28
+line = [[-672, -8647.7], [-717, -8590], [-716, -8563], [-695, -8551], [-625, -8523], [-560, -8502]]
+[[taxiways]]   # the short way off the main runway
+paved = 28
+line = [[-400, -8448], [-428, -8466], [-424, -8490], [-412, -8530], [-388, -8545]]
+[[taxiways]]   # from the terminal to the second runway
+paved = 28
+line = [[-190, -8255], [-158, -8300], [-147, -8325], [-118, -8357], [-85, -8400], [-40, -8445], [-20, -8472], [0, -8490]]
+[[taxiways]]   # to the hangar in the south
+paved = 26
+line = [[-338, -8822], [-280, -8888], [-178, -9008], [-165, -9050], [-175, -9095]]
+
+# How the airplanes of the game go, viewer/src/airTraffic.js: they land on runway 26 from over the harbour and take off from it over the lake, which is what the
+# usual west wind asks for. A schedule is not looked up: one lands or takes off every two minutes, around the clock, although the real airport is closed at night.
+[traffic]
+runway = "26"
+# metres beyond the threshold at which the wheels touch
+touches_after = 250
+# From the middle of the runway to a stand at the terminal, which was empty in the LiDAR. The last place is that of the main wheels, 16 m behind the nose, which stops 6 m from the passenger bridge.
+to_stand = [[-672, -8647.7], [-717, -8590], [-716, -8563], [-695, -8551], [-625, -8523], [-560, -8502], [-540, -8499], [-470, -8475], [-400, -8448], [-312, -8415], [-334.2, -8367.2]]
+# Pushed back the way it came, the airplane goes on from the corner before the stand to where its take-off begins.
+to_runway = [[-312, -8415], [-200, -8376], [-150, -8359], [-122, -8356], [-98, -8366], [-75, -8362], [95, -8303], [126, -8293], [147.4, -8352.3]]
