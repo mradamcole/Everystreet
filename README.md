@@ -22,6 +22,8 @@ Names are in small letters, with underscores between words.
 - The `README.md` of each **city** lists all its maps in a table: file name, what the map covers, author, author date, latitude, longitude and notes.
 - The folder of each **map** holds `world/`, the model itself as JSON files in metres, and `place/`, the settings and descriptions it was made from.
 
+[jerseys](jerseys) holds what is on the jerseys of the cyclists who ride through these streets. It has its own terms, see its README.
+
 ## Sources
 
 The models are made from open data: OpenStreetMap everywhere, and what cities, provinces and countries publish openly.
@@ -33,6 +35,8 @@ It is written from `attribution` in the `place/place.toml` of each map.
 The maps are available under the [Open Database License (ODbL) 1.0](LICENSE.md). You may use, change and share them, also commercially, if you credit
 "Everystreet (github.com/mradamcole/Everystreet)" and the sources of the map, and share databases that you make from them under the same licence.
 What the maps contain from other sources stays under the licences named in [ATTRIBUTION.md](ATTRIBUTION.md). Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
+The team logos in [jerseys](jerseys) are not part of the maps and not under this licence: they are trademarks of the teams.
 
 ## One world model, open to everybody
 
