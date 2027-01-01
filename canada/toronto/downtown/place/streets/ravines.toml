@@ -1,0 +1,1296 @@
+# The ravines: Cedarvale and Nordheimer, the Beltline from the Allen Road to the Brick Works, and the Vale of Avoca.
+# Named in "street_files" of place.toml, whose streets come first. places/README.md explains every field.
+# Widths, sidewalks and lanes were measured on the outlines of the City (pipeline/measure_streets.py) or, for trails and drives, taken from the map. Main streets come first, as those that come first own the ground; trails come last.
+
+# From curb to curb, in metres; of a street in several widths, the one in the middle.
+[road_widths_m]
+"Roselawn Avenue" = 8.5
+"Everden Road" = 8.6
+"Tweedsmuir Avenue" = 9.8
+"Marlee Avenue" = 11.0
+
+
+[[streets]]
+key = "st_clair_west_link_1"
+name = "St. Clair Avenue West"
+start = "TTC Bus exit"
+end = "Spadina Road"
+path = [[627727.1, 4837960.6], [627741.4, 4837963.3], [627861.5, 4837998.7], [628059.7, 4838064.8]]
+curbs = [4.0, -4.0]
+sidewalks = [[], [-6.03, -4.16]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [-1, 0]
+one_way = true
+gardens = false
+speed_limit = 20
+margins = [0, 0]
+
+[[streets]]
+key = "st_clair_west_link_2"
+name = "St. Clair Avenue West"
+start = "Spadina Road"
+end = "TTC Bus exit"
+path = [[628055.1, 4838079.2], [627913.7, 4838032.2], [627883.3, 4838023.6], [627871.8, 4838022.3], [627810.0, 4838003.7], [627792.5, 4837996.6], [627722.9, 4837974.0]]
+curbs = [3.53, -3.53]
+sidewalks = [[], [-6.32, -3.99]]
+lanes = { middle = 0.0, width = 3.43, count = 2 }
+drive = [-1.72, -1.72]
+ride = [-1.83, -1.83]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Spadina Road"]
+one_way = true
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "roselawn_link_2"
+name = "Roselawn Avenue"
+start = "Elm Ridge Drive"
+end = "Marlee Avenue"
+path = [[625801.5, 4840038.4], [625794.3, 4840035.8], [625769.5, 4840031.8], [625675.4, 4840001.6], [625613.0, 4839983.8]]
+curbs = [4.24, -4.24]
+sidewalks = [[4.4, 5.92], [-5.75, -4.4]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.54, 2.54]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Marlee Avenue"]
+gardens = false
+margins = [0, 75]
+
+[[streets]]
+key = "heath_west_link_1"
+name = "Heath Street West"
+start = "Cedarvale Park Trail"
+end = "Spadina Road"
+path = [[627670.9, 4838220.9], [627893.4, 4838281.1], [627981.4, 4838310.1]]
+curbs = [4.85, -4.85]
+sidewalks = [[6.62, 8.12], [-6.32, -5.02]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.15, 3.15]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Lower Village Gate", "Tweedsmuir Avenue", "Spadina Road"]
+gardens = false
+margins = [75, 0]
+
+[[streets]]
+key = "everden_link_1"
+name = "Everden Road"
+start = "Eglinton Avenue West"
+end = "Ava Road"
+path = [[626025.8, 4839602.8], [626041.8, 4839558.3], [626131.6, 4839269.9]]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.76], [-5.87, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Eglinton Avenue West"]
+gardens = false
+margins = [75, 75]
+
+[[streets]]
+key = "roselawn_link_1"
+name = "Roselawn Avenue"
+start = "Elm Ridge Drive"
+end = "Elm Ridge Drive"
+path = [[625935.8, 4840085.2], [625801.5, 4840038.4]]
+curbs = [5.25, -5.25]
+sidewalks = [[5.41, 6.76], [-6.82, -5.41]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.55, 3.55]
+numbers_grow = [-1, 0]
+speed_limit = 40
+gardens = false
+margins = [75, 0]
+
+[[streets]]
+key = "tweedsmuir_link_1"
+name = "Tweedsmuir Avenue"
+start = "St. Clair Avenue West"
+end = "Heath Street West"
+path = [[627871.8, 4838022.3], [627874.7, 4838028.6], [627867.1, 4838055.9], [627841.9, 4838130.7], [627806.3, 4838248.3], [627798.7, 4838254.9]]
+curbs = [4.92, -4.92]
+sidewalks = [[5.08, 6.45], [-6.39, -5.08]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.22, 3.22]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Heath Street West", "Lower Village Gate"]
+gardens = false
+margins = [75, 75]
+
+[[streets]]
+key = "marlee_link_1"
+name = "Marlee Avenue"
+start = "Roselawn Avenue"
+end = "West Belt Line Trail"
+path = [[625611.9, 4839983.6], [625623.4, 4839936.1], [625631.1, 4839914.0]]
+curbs = [5.49, -5.49]
+sidewalks = [[6.11, 7.62], [-7.12, -5.65]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.79, 3.79]
+numbers_grow = [0, -1]
+speed_limit = 40
+signals_at = ["Roselawn Avenue"]
+gardens = false
+margins = [75, 75]
+
+[[streets]]
+key = "ravines_path_19"
+name = "Ravine path"
+start = "Summerhill Path"
+end = "Summerhill Path"
+via = [[208.7, -2243.6], [-40.8, -2173.0], [145.0, -2113.0], [208.7, -2243.6]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "ravines_path_9"
+name = "Ravine path"
+start = "St. Clair Avenue West"
+end = "Russell Hill Road"
+via = [[-1526.8, -2389.8], [-1672.1, -2469.9], [-1455.1, -2613.4]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "kay_gardiner_beltline_ravines_6"
+name = "Kay Gardiner Beltline Trail"
+start = "Yonge Street"
+end = "Oriole Parkway"
+via = [[-531.5, -1167.9], [-1074.2, -1014.2]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "cedarvale_park_4"
+name = "Cedarvale Park Trail"
+start = "Heath Street West"
+end = "Glenayr Road"
+via = [[-2105.5, -2269.2], [-2231.6, -1928.9]]
+along = ["cycleway", "footway", "path"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "kay_gardiner_beltline_ravines_1"
+name = "Kay Gardiner Beltline Trail"
+start = "Bathurst Street"
+end = "Allen Pathway"
+via = [[-2978.3, -204.5], [-3825.1, -459.0]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "kay_gardiner_beltline_ravines_4"
+name = "Kay Gardiner Beltline Trail"
+start = "Avenue Road"
+end = "Chaplin Crescent"
+via = [[-1330.3, -905.8], [-1830.7, -680.0]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "cedarvale_park_2"
+name = "Cedarvale Park Trail"
+start = "Phil White Steps"
+end = "Bathurst Street"
+via = [[-3238.7, -1633.0], [-2542.7, -1795.4]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "ravine_beltline_ravines_2"
+name = "Ravine Beltline Trail"
+start = "Heath Bridge"
+end = "Valley View"
+via = [[953.7, -1367.3], [1355.6, -1580.1]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "chorley_park_switchbacks"
+name = "Chorley Park Switchbacks"
+start = "Chorley-Beltlne Scenic Natural Trail"
+end = "Douglas Drive"
+via = [[1581.2, -2185.9], [1675.7, -2072.7]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "west_belt_line"
+name = "West Belt Line Trail"
+start = "Dufferin Street"
+end = "Marlee Avenue"
+via = [[-4986.6, -852.8], [-4145.3, -576.1]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "kay_gardiner_beltline_link_4"
+name = "Kay Gardiner Beltline Trail"
+start = "Eglinton Avenue West"
+end = "Eglinton Avenue West"
+path = [[627449.6, 4840044.4], [627435.7, 4840052.8]]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "york_beltline_link_2"
+name = "York Beltline Trail"
+start = "West Belt Line Trail"
+end = "West Belt Line Trail"
+path = [[624118.6, 4839531.0], [624054.5, 4839520.4], [624011.4, 4839511.7], [624005.6, 4839510.1], [623998.0, 4839507.6], [623956.6, 4839492.8], [623946.4, 4839488.8], [623937.3, 4839484.6], [623896.8, 4839465.0], [623889.7, 4839461.3], [623883.8, 4839457.7], [623846.7, 4839432.3], [623837.8, 4839425.9], [623830.8, 4839420.2], [623817.3, 4839408.3], [623811.4, 4839402.9], [623806.4, 4839398.0], [623790.0, 4839380.5], [623782.7, 4839372.3], [623761.0, 4839346.1], [623752.7, 4839334.9], [623733.2, 4839305.9], [623724.0, 4839290.4], [623720.1, 4839283.4], [623716.5, 4839276.3], [623709.8, 4839261.8], [623705.9, 4839252.6], [623694.6, 4839223.7], [623690.9, 4839213.4], [623680.3, 4839172.8], [623677.7, 4839161.1], [623675.9, 4839146.2], [623672.2, 4839109.4], [623671.4, 4839098.5], [623671.3, 4839092.5], [623671.8, 4839086.6], [623672.7, 4839081.7], [623674.4, 4839074.9]]
+curbs = [1.6, -1.6]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.5, count = 2 }
+drive = []
+ride = [-0.8, 0.8]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "cedarvale_park_link_3"
+name = "Cedarvale Park Trail"
+start = "Spadina Road"
+end = "Strathearn Boulevard"
+path = [[627847.7, 4838699.5], [627842.5, 4838710.3], [627840.5, 4838713.7], [627838.4, 4838717.0], [627833.9, 4838722.3], [627818.2, 4838738.9], [627813.9, 4838744.3], [627810.5, 4838750.3], [627805.5, 4838762.1]]
+curbs = [1.2, -1.2]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.1, count = 2 }
+drive = []
+ride = [-0.6, 0.6]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "cedarvale_park_wood_path_link_2"
+name = "Cedarvale Park wood path"
+start = "Strathearn Road"
+end = "Cedarvale Park Trail"
+path = [[626450.9, 4839086.8], [626439.9, 4839086.3], [626431.9, 4839086.3], [626418.0, 4839087.0], [626410.1, 4839087.8], [626405.3, 4839088.8], [626400.6, 4839090.5], [626394.3, 4839093.4], [626388.1, 4839096.7], [626380.7, 4839101.5], [626366.6, 4839112.8], [626361.0, 4839116.8], [626354.2, 4839120.9], [626332.4, 4839133.2], [626324.9, 4839138.1], [626317.9, 4839143.8], [626277.8, 4839178.2], [626225.7, 4839217.1], [626220.8, 4839220.4], [626216.4, 4839222.8], [626203.7, 4839228.4]]
+curbs = [0.9, -0.9]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 0.8, count = 2 }
+drive = []
+ride = [-0.45, 0.45]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "nordheimer_ravine_path_link_1"
+name = "Nordheimer Ravine path"
+start = "St. Clair Avenue West"
+end = "St. Clair Avenue West"
+path = [[627810.6, 4837935.6], [627805.4, 4837931.3], [627803.0, 4837929.7], [627799.5, 4837928.0], [627791.2, 4837924.8], [627787.4, 4837923.9], [627784.6, 4837923.6], [627779.8, 4837923.8], [627770.2, 4837925.4], [627765.3, 4837925.8], [627760.4, 4837925.7], [627747.6, 4837924.6], [627737.6, 4837924.8], [627724.8, 4837925.9], [627715.1, 4837927.8]]
+curbs = [0.9, -0.9]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 0.8, count = 2 }
+drive = []
+ride = [-0.45, 0.45]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "vale_of_avoca_path_link_1"
+name = "Vale of Avoca path"
+start = "Double Indemnity"
+end = "Double Indemnity"
+path = [[629741.0, 4838679.4], [629733.8, 4838689.0], [629731.7, 4838692.3], [629730.0, 4838695.8], [629727.1, 4838703.2], [629715.6, 4838736.2], [629713.3, 4838741.7], [629711.2, 4838746.2], [629703.5, 4838760.2], [629691.8, 4838777.5], [629689.0, 4838782.7], [629687.1, 4838788.2], [629685.6, 4838796.9]]
+curbs = [0.9, -0.9]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 0.8, count = 2 }
+drive = []
+ride = [-0.45, 0.45]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "ravines_path_7"
+name = "Ravine path"
+start = "Russell Hill Steps"
+end = "St. Clair Avenue West"
+via = [[-1541.9, -2681.3], [-2029.7, -2532.6]]
+along = ["footway", "path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "ravine_beltline_ravines_1"
+name = "Ravine Beltline Trail"
+start = "Moore Avenue"
+end = "Heath Bridge"
+via = [[715.3, -1243.0], [998.6, -1358.3]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "david_balfour_park_2"
+name = "David Balfour Park Trail"
+start = "Nature Trail"
+end = "Mount Pleasant Road"
+via = [[355.4, -2222.2], [606.8, -2814.1]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "kay_gardiner_beltline_ravines_2"
+name = "Kay Gardiner Beltline Trail"
+start = "Eglinton Avenue West"
+end = "Bathurst Street"
+via = [[-2340.7, -437.3], [-2978.3, -204.5]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "cedarvale_park_3"
+name = "Cedarvale Park Trail"
+start = "Bathurst Street"
+end = "Glenayr Road"
+via = [[-2542.7, -1795.4], [-2219.3, -1957.1]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "ravines_path_5"
+name = "Ravine path"
+start = "Cedarvale Park Trail"
+end = "Heath Street West"
+via = [[-2129.5, -2204.8], [-2160.0, -2284.4]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "ravine_beltline_ravines_3"
+name = "Ravine Beltline Trail"
+start = "Valley View"
+end = "Governors Road"
+via = [[1355.6, -1580.1], [1734.4, -1835.1]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "ravines_path_16"
+name = "Ravine path"
+start = "St. Clair Avenue East"
+end = "David Balfour Park Trail"
+via = [[54.6, -1905.4], [141.6, -1974.5]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "kay_gardiner_beltline_ravines_5"
+name = "Kay Gardiner Beltline Trail"
+start = "Oriole Parkway"
+end = "Avenue Road"
+via = [[-1097.3, -1001.9], [-1307.9, -924.1]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "glen_cedar_bridge"
+name = "Glen Cedar Bridge"
+start = "Glen Cedar Road"
+end = "Cedarvale Park Trail"
+via = [[-2895.8, -1810.0], [-2947.9, -1676.3]]
+along = ["footway"]
+curbs = [3.3, -3.3]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "wood"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "cedarvale_park_1"
+name = "Cedarvale Park Trail"
+start = "Everden Road"
+end = "Phil White Steps"
+via = [[-3644.8, -1220.2], [-3301.8, -1689.5]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "kay_gardiner_beltline_link_1"
+name = "Kay Gardiner Beltline Trail"
+start = "Yonge Street"
+end = "Yonge Street"
+path = [[629264.2, 4839324.9], [629244.9, 4839322.2]]
+curbs = [2.5, -2.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.4, count = 2 }
+drive = []
+ride = [-1.25, 1.25]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "wood"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "allen_pathway_link_1"
+name = "Allen Pathway"
+start = "Kay Gardiner Beltline Trail"
+end = "Elm Ridge Drive"
+path = [[625951.3, 4840031.1], [625935.8, 4840085.2]]
+curbs = [1.0, -1.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 0.9, count = 2 }
+drive = []
+ride = [-0.5, 0.5]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "york_beltline_link_1"
+name = "York Beltline Trail"
+start = "West Belt Line Trail"
+end = "West Belt Line Trail"
+path = [[624789.8, 4839637.3], [624697.0, 4839622.0], [624592.2, 4839606.8], [624569.6, 4839602.7], [624551.2, 4839598.0], [624545.3, 4839596.8], [624518.5, 4839593.8], [624508.6, 4839592.4], [624284.5, 4839556.5], [624172.3, 4839536.7], [624167.5, 4839536.3], [624163.7, 4839536.4], [624160.0, 4839537.3], [624150.2, 4839540.9], [624146.6, 4839541.4], [624143.8, 4839541.2], [624141.1, 4839540.5], [624138.4, 4839539.5], [624127.0, 4839533.7], [624118.6, 4839531.0]]
+curbs = [1.6, -1.6]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.5, count = 2 }
+drive = []
+ride = [-0.8, 0.8]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "cedarvale_park_link_2"
+name = "Cedarvale Park Trail"
+start = "Bilton Lane"
+end = "Spadina Road"
+path = [[627807.1, 4838675.6], [627818.9, 4838682.9], [627829.3, 4838690.1], [627834.6, 4838692.7], [627843.7, 4838696.3], [627848.1, 4838697.5], [627851.7, 4838697.7], [627856.4, 4838697.0], [627863.2, 4838695.3]]
+curbs = [1.2, -1.2]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.1, count = 2 }
+drive = []
+ride = [-0.6, 0.6]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "chorley_park_path_link_1"
+name = "Chorley Park path"
+start = "Chorley Park Trail"
+end = "Chorley Park Switchbacks"
+path = [[631411.3, 4838334.5], [631409.9, 4838331.2], [631408.8, 4838327.6], [631407.0, 4838315.0], [631406.2, 4838311.2], [631404.8, 4838307.6], [631402.3, 4838303.6], [631399.7, 4838300.7], [631396.0, 4838297.3], [631389.9, 4838292.2], [631385.9, 4838289.3], [631383.4, 4838287.8], [631379.9, 4838286.0], [631370.5, 4838282.8]]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "summerhill_path"
+name = "Summerhill Path"
+start = "Summerhill Avenue"
+end = "Rosehill Avenue"
+via = [[142.5, -2462.5], [114.1, -2085.9]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "heath_bridge"
+name = "Heath Bridge"
+start = "Heath Street East"
+end = "Hudson Drive"
+via = [[1040.7, -1345.4], [796.2, -1421.8]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "kay_gardiner_beltline_ravines_3"
+name = "Kay Gardiner Beltline Trail"
+start = "Chaplin Crescent"
+end = "Eglinton Avenue West"
+via = [[-1830.7, -680.0], [-2326.8, -445.7]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "ravines_path_14"
+name = "Ravine path"
+start = "Double Indemnity"
+end = "St. Clair Avenue East"
+via = [[-35.4, -1810.7], [30.2, -1862.0]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "ravines_path_6"
+name = "Ravine path"
+start = "Cedarvale Park Trail"
+end = "Bilton Lane"
+via = [[-2182.1, -2019.7], [-1969.3, -1814.5]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "ravines_path_11"
+name = "Ravine path"
+start = "Spadina Road"
+end = "Ardwold Gate"
+via = [[-1573.0, -2596.1], [-1395.8, -2802.2]]
+along = ["footway", "path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "ravines_path_1"
+name = "Ravine path"
+start = "Hopewell Avenue"
+end = "Hopewell Avenue"
+via = [[-4864.3, -876.0], [-4541.3, -764.3]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "kay_gardiner_beltline_link_2"
+name = "Kay Gardiner Beltline Trail"
+start = "Avenue Road"
+end = "Avenue Road"
+path = [[628468.5, 4839566.0], [628461.8, 4839564.5], [628458.2, 4839564.2], [628454.9, 4839564.8], [628452.1, 4839566.4], [628450.3, 4839568.3], [628448.6, 4839570.6], [628447.2, 4839573.0], [628446.2, 4839575.5], [628445.8, 4839577.3], [628445.5, 4839579.9], [628446.1, 4839584.3]]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "cedarvale_park_link_1"
+name = "Cedarvale Park Trail"
+start = "Heath Street West"
+end = "Heath Street West"
+path = [[627650.4, 4838243.1], [627649.7, 4838237.4], [627649.9, 4838232.6], [627651.2, 4838226.9], [627654.3, 4838216.3]]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "cedarvale_park_wood_path_link_1"
+name = "Cedarvale Park wood path"
+start = "Markdale Avenue"
+end = "Cedarvale Park Trail"
+path = [[626478.5, 4839009.5], [626473.1, 4839054.2], [626472.1, 4839060.1], [626471.1, 4839063.9], [626468.8, 4839069.3], [626466.8, 4839072.7], [626465.1, 4839075.1], [626461.1, 4839079.3], [626455.6, 4839083.5], [626446.1, 4839089.1], [626423.0, 4839101.0], [626417.8, 4839104.0], [626411.1, 4839108.4], [626347.1, 4839151.4], [626286.5, 4839195.6], [626278.3, 4839201.4], [626267.1, 4839208.0], [626236.5, 4839224.9], [626230.3, 4839228.1], [626224.9, 4839230.1], [626220.1, 4839230.9], [626214.2, 4839230.6], [626208.4, 4839229.6], [626200.7, 4839227.5], [626193.3, 4839224.7], [626187.0, 4839221.6], [626175.7, 4839215.2]]
+curbs = [0.9, -0.9]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 0.8, count = 2 }
+drive = []
+ride = [-0.45, 0.45]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "nordheimer_ravine_path_link_2"
+name = "Nordheimer Ravine path"
+start = "St. Clair Avenue West"
+end = "Walmer Road"
+path = [[627778.6, 4837923.4], [627791.0, 4837917.0], [627795.6, 4837915.1], [627801.2, 4837913.2], [627810.9, 4837910.6], [627822.6, 4837908.7], [627827.4, 4837907.6], [627832.2, 4837906.1], [627844.2, 4837901.6], [627855.6, 4837899.3], [627860.3, 4837897.9], [627866.6, 4837895.0], [627875.8, 4837889.2], [627880.1, 4837886.8], [627884.7, 4837885.0], [627890.4, 4837883.3], [627897.2, 4837881.8], [627903.1, 4837880.7], [627909.0, 4837880.2], [627915.0, 4837880.1], [627919.9, 4837880.5], [627924.8, 4837881.2], [627929.6, 4837882.5], [627935.3, 4837884.3]]
+curbs = [0.9, -0.9]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 0.8, count = 2 }
+drive = []
+ride = [-0.45, 0.45]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "ravines_path_10"
+name = "Ravine path"
+start = "Russell Hill Road"
+end = "St. Clair Avenue West"
+via = [[-1452.3, -2623.7], [-1522.7, -2367.0]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "cedarvale_park_5"
+name = "Cedarvale Park Trail"
+start = "Lower Village Gate"
+end = "Heath Street West"
+via = [[-2109.2, -2202.8], [-2146.1, -2271.5]]
+along = ["cycleway", "footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "david_balfour_park_1"
+name = "David Balfour Park Trail"
+start = "Avoca Avenue"
+end = "Nature Trail"
+via = [[89.0, -1992.4], [369.0, -2211.1]]
+along = ["cycleway", "path"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "ravines_path_4"
+name = "Ravine path"
+start = "Arlington Avenue"
+end = "Markdale Avenue"
+via = [[-3480.4, -1665.3], [-3259.2, -1437.3]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "kay_gardiner_beltline_link_3"
+name = "Kay Gardiner Beltline Trail"
+start = "Oriole Parkway"
+end = "Oriole Parkway"
+path = [[628702.2, 4839475.9], [628679.1, 4839488.2]]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "cedarvale_park_link_4"
+name = "Cedarvale Park Trail"
+start = "Vesta Drive"
+end = "Relmar Gardens"
+path = [[627729.0, 4838619.9], [627735.4, 4838611.1], [627739.9, 4838605.8], [627744.7, 4838600.9], [627752.0, 4838594.2], [627755.7, 4838591.3], [627758.5, 4838589.8], [627761.2, 4838589.4], [627763.7, 4838589.9]]
+curbs = [1.2, -1.2]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.1, count = 2 }
+drive = []
+ride = [-0.6, 0.6]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "nordheimer_ravine_path_link_3"
+name = "Nordheimer Ravine path"
+start = "Walmer Road"
+end = "Connable Drive"
+path = [[627908.8, 4837895.5], [627953.3, 4837889.6], [627960.0, 4837888.1], [627966.6, 4837885.9], [627994.7, 4837873.1], [628000.1, 4837870.5], [628003.4, 4837868.5], [628006.6, 4837866.1], [628010.3, 4837862.8], [628024.8, 4837847.7]]
+curbs = [0.9, -0.9]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 0.8, count = 2 }
+drive = []
+ride = [-0.45, 0.45]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "nature_ravines"
+name = "Nature Trail"
+start = "Mount Pleasant Road"
+end = "David Balfour Park Trail"
+via = [[433.0, -2081.5], [363.0, -2237.1]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "ravines_path_15"
+name = "Ravine path"
+start = "Rosehill Avenue"
+end = "Summerhill Path"
+via = [[-73.8, -2153.3], [115.4, -2335.3]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "cedarvale_park_link_5"
+name = "Cedarvale Park Trail"
+start = "Lower Village Gate"
+end = "Lower Village Gate"
+path = [[627589.7, 4838497.1], [627598.5, 4838498.9], [627605.2, 4838500.9], [627629.4, 4838510.5]]
+curbs = [1.0, -1.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 0.9, count = 2 }
+drive = []
+ride = [-0.5, 0.5]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "evelyn_green_link_1"
+name = "Evelyn Green Way"
+start = "Durham Avenue"
+end = "Cedarvale Park Trail"
+path = [[626290.6, 4838958.5], [626256.6, 4839069.3], [626247.2, 4839096.7], [626243.3, 4839106.9], [626239.6, 4839113.9], [626235.5, 4839119.5], [626230.8, 4839124.6], [626213.6, 4839141.2], [626208.0, 4839146.9], [626201.7, 4839154.6], [626193.8, 4839166.1], [626186.4, 4839179.1], [626184.2, 4839183.6], [626182.7, 4839187.2], [626180.4, 4839194.8], [626175.7, 4839215.2]]
+curbs = [0.9, -0.9]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 0.8, count = 2 }
+drive = []
+ride = [-0.45, 0.45]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "cedarvale_park_link_6"
+name = "Cedarvale Park Trail"
+start = "Phil White Steps"
+end = "Humewood Drive"
+path = [[626493.1, 4838799.7], [626486.7, 4838766.3], [626485.5, 4838758.4], [626485.1, 4838753.4], [626485.1, 4838748.5], [626485.4, 4838743.5], [626486.1, 4838738.6], [626487.2, 4838734.9], [626489.0, 4838730.3], [626492.7, 4838723.2], [626496.6, 4838716.3], [626501.1, 4838709.7], [626509.5, 4838698.4], [626513.8, 4838692.9], [626517.1, 4838689.2], [626520.7, 4838685.9], [626524.7, 4838682.9], [626530.5, 4838678.9], [626535.6, 4838675.8], [626540.0, 4838673.5], [626544.6, 4838671.5], [626549.2, 4838669.8], [626554.0, 4838668.4], [626561.8, 4838666.8], [626570.8, 4838665.6], [626630.7, 4838661.1]]
+curbs = [0.9, -0.9]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 0.8, count = 2 }
+drive = []
+ride = [-0.45, 0.45]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "sir_winston_churchill_park_path_link_1"
+name = "Sir Winston Churchill Park path"
+start = "Russell Hill Road"
+end = "Spadina Road"
+path = [[628331.2, 4837815.1], [628322.3, 4837813.8], [628312.4, 4837813.2], [628302.4, 4837813.3], [628294.5, 4837814.3], [628283.9, 4837817.0], [628273.6, 4837820.6], [628261.5, 4837825.6], [628249.0, 4837831.6], [628245.6, 4837833.6], [628243.2, 4837835.3], [628241.1, 4837837.3], [628238.4, 4837840.1], [628234.2, 4837845.6], [628213.1, 4837874.8], [628208.0, 4837880.8], [628204.3, 4837884.0], [628200.3, 4837886.8], [628193.3, 4837890.7], [628187.0, 4837893.7], [628180.5, 4837896.0], [628167.0, 4837899.7], [628159.2, 4837901.6], [628152.4, 4837902.8], [628145.4, 4837903.5], [628139.4, 4837903.8], [628116.5, 4837903.2]]
+curbs = [2.0, -2.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.9, count = 2 }
+drive = []
+ride = [-1.0, 1.0]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "vale_of_avoca_path_link_2"
+name = "Vale of Avoca path"
+start = "St. Clair Avenue East"
+end = "St. Clair Avenue East"
+path = [[629806.6, 4838628.1], [629812.4, 4838621.2], [629815.7, 4838616.3], [629818.3, 4838610.9], [629824.5, 4838596.1], [629827.3, 4838590.7], [629831.0, 4838584.7]]
+curbs = [0.9, -0.9]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 0.8, count = 2 }
+drive = []
+ride = [-0.45, 0.45]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "ravines_path_17"
+name = "Ravine path"
+start = "Summerhill Path"
+end = "Summerhill Path"
+via = [[131.1, -2092.0], [181.0, -2252.5]]
+along = ["footway", "path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "ravines_path_8"
+name = "Ravine path"
+start = "St. Clair Avenue West"
+end = "Spadina Road"
+via = [[-1609.0, -2394.8], [-1563.8, -2566.0]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "ravines_path_3"
+name = "Ravine path"
+start = "Durham Avenue"
+end = "Phil White Steps"
+via = [[-3485.8, -1531.6], [-3394.5, -1600.3]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "ravines_path_12"
+name = "Ravine path"
+start = "Russell Hill Road"
+end = "Russell Hill Road"
+via = [[-1355.6, -2656.2], [-1446.9, -2654.4]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "ravines_path_20"
+name = "Ravine path"
+start = "Summerhill Path"
+end = "Summerhill Path"
+via = [[186.7, -2159.7], [251.3, -2194.3]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "ravines_path_13"
+name = "Ravine path"
+start = "Rosehill Avenue"
+end = "Rosehill Avenue"
+via = [[-71.4, -2160.3], [24.5, -2151.3]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "nature_link_1"
+name = "Nature Trail"
+start = "Summerhill Path"
+end = "Grapes of Wrath"
+path = [[630047.8, 4838246.7], [630052.3, 4838248.7], [630054.8, 4838250.0], [630057.0, 4838251.7], [630058.9, 4838253.7], [630060.4, 4838256.0], [630062.0, 4838259.5], [630066.3, 4838272.6], [630068.3, 4838276.8], [630069.9, 4838279.0], [630071.8, 4838281.0], [630078.2, 4838285.6]]
+curbs = [0.9, -0.9]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 0.8, count = 2 }
+drive = []
+ride = [-0.45, 0.45]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "ravines_path_18"
+name = "Ravine path"
+start = "Summerhill Path"
+end = "Summerhill Path"
+via = [[208.7, -2243.6], [150.6, -2307.4]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+
+# ---- the rides

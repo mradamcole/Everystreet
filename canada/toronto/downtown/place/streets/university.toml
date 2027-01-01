@@ -1,0 +1,1935 @@
+# From College Street to Davenport Road, between Spadina and Yonge Street: the University of Toronto, the Annex and Yorkville.
+# Named in "street_files" of place.toml, whose streets come first. places/README.md explains every field.
+# Widths, sidewalks and lanes were measured on the outlines of the City (pipeline/measure_streets.py) or, for trails and drives, taken from the map. Main streets come first, as those that come first own the ground; trails come last.
+
+# From curb to curb, in metres; of a street in several widths, the one in the middle.
+[road_widths_m]
+"Bloor Street West" = 16.5
+"Spadina Road" = 15.3
+"College Street" = 16.5
+"Davenport Road" = 4.5
+"Dupont Street" = 15.3
+"Spadina Crescent" = 8.0
+"Grosvenor Street" = 10.3
+"St. George Street" = 9.6
+"Scollard Street" = 6.7
+"St Nicholas Street" = 7.1
+"St Thomas Street" = 6.5
+"Hazelton Avenue" = 6.5
+"Devonshire Place" = 9.2
+"St. Mary Street" = 7.5
+"Grenville Street" = 12.3
+"Glen Morris Street" = 7.4
+"Wellesley Street West" = 12.2
+"Bishop Street" = 7.3
+"Elgin Avenue" = 7.4
+"Admiral Road" = 6.5
+"Madison Avenue" = 7.4
+"Yorkville Avenue" = 8.7
+"MacPherson Avenue" = 8.8
+"Ursula Franklin Street" = 7.4
+"Dr Emily Stowe Way" = 11.0
+"Berryman Street" = 6.4
+"Breadalbane Street" = 8.2
+"St. Joseph Street" = 8.6
+"Bedford Road" = 10.1
+"Charles Street West" = 6.2
+"Surrey Place" = 8.4
+"Washington Avenue" = 7.4
+"Webster Avenue" = 5.8
+"Irwin Avenue" = 7.4
+"Bernard Avenue" = 7.4
+"Cumberland Street" = 6.4
+"Lowther Avenue" = 6.8
+"Hoskin Avenue" = 14.1
+"New Street" = 8.6
+"Harbord Street" = 12.7
+"Willcocks Street" = 7.3
+"Sussex Avenue" = 7.4
+"Balmuto Street" = 11.1
+"Prince Arthur Avenue" = 7.5
+"Sultan Street" = 7.5
+"Inkerman Street" = 4.5
+"Tranby Avenue" = 5.6
+"Boswell Avenue" = 5.6
+"Bellair Street" = 6.7
+
+
+[[streets]]
+key = "bloor_west_1"
+name = "Bloor Street West"
+start = "Spadina Avenue"
+end = "Avenue Road"
+start_at = [-1109.2, -4406.5]
+end_at = [-317.5, -4162.6]
+curbs = [8.23, -8.23]
+sidewalks = [[8.39, 13.29], [-13.39, -8.39]]
+lanes = { middle = 0.0, width = 5.9, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.53, 6.53]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Spadina Avenue", "Spadina Road", "Huron Street", "St. George Street", "Bedford Road"]
+margins = [75, 0]
+
+[[streets]]
+key = "spadina_university_6"
+name = "Spadina Avenue"
+start = "Harbord Street"
+end = "Willcocks Street"
+start_at = [-950.6, -4801.0]
+end_at = [-889.8, -4997.0]
+curbs = [3.63, -3.63]
+sidewalks = [[], [-6.32, -3.79]]
+lanes = { middle = 0.0, width = 3.53, count = 2 }
+drive = [-1.76, -1.76]
+ride = [-1.93, -1.93]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Harbord Street", "Willcocks Street"]
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "spadina_university_2"
+name = "Spadina Road"
+start = "Bernard Avenue"
+end = "MacPherson Avenue"
+start_at = [-1277.5, -3792.5]
+end_at = [-1403.4, -3387.0]
+curbs = [7.65, -7.65]
+sidewalks = [[7.81, 9.77], [-9.7, -7.81]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.95, 5.95]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Bernard Avenue", "Dupont Street", "MacPherson Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "college_2"
+name = "College Street"
+start = "Spadina Avenue"
+end = "University Avenue"
+via = [[-774.5, -5363.9], [-13.1, -5143.0]]
+along = ["secondary"]
+curbs = [8.26, -8.26]
+sidewalks = [[8.42, 12.24], [-11.44, -8.42]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.56, 6.56]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Spadina Avenue", "Spadina Avenue", "Huron Street", "Beverley Street", "St. George Street", "McCaul Street"]
+margins = [0, 75]
+
+[[streets]]
+key = "davenport"
+name = "Davenport Road"
+start = "Blackmore Street"
+end = "Bay Street"
+via = [[-71.2, -3641.2], [-32.9, -3677.4], [-1.0, -3678.2]]
+along = ["secondary"]
+curbs = [2.25, -2.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.55, -0.55]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Bay Street"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "bay_3"
+name = "Bay Street"
+start = "Inkerman Street"
+end = "College Street"
+start_at = [169.0, -4360.5]
+end_at = [372.9, -5024.6]
+curbs = [8.29, -8.29]
+sidewalks = [[8.45, 13.77], [-12.65, -8.45]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.59, 6.59]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["St. Joseph Street", "Wellesley Street West", "Grosvenor Street", "Grenville Street", "College Street"]
+margins = [0, 0]
+
+[[streets]]
+key = "spadina_university_5"
+name = "Spadina Avenue"
+start = "Spadina Crescent"
+end = "Bloor Street West"
+start_at = [-815.7, -5102.8]
+end_at = [-1063.2, -4451.1]
+curbs = [3.66, -3.66]
+sidewalks = [[], [-6.86, -3.82]]
+lanes = { middle = 0.0, width = 3.56, count = 2 }
+drive = [-1.78, -1.78]
+ride = [-1.96, -1.96]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Willcocks Street", "Harbord Street", "Sussex Avenue"]
+one_way = true
+margins = [75, 0]
+
+[[streets]]
+key = "college_3"
+name = "College Street"
+start = "Queen's Park"
+end = "Yonge Street"
+start_at = [18.1, -5133.0]
+end_at = [588.3, -4958.4]
+curbs = [8.26, -8.26]
+sidewalks = [[8.42, 12.34], [-12.76, -8.42]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.56, 6.56]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Dr Emily Stowe Way", "Elizabeth Street", "Bay Street"]
+margins = [75, 75]
+
+[[streets]]
+key = "bay_2"
+name = "Bay Street"
+start = "Davenport Road"
+end = "Inkerman Street"
+start_at = [-43.9, -3724.5]
+end_at = [169.0, -4360.5]
+curbs = [8.29, -8.29]
+sidewalks = [[8.45, 13.39], [-13.08, -8.45]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.59, 6.59]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Yorkville Avenue", "Cumberland Street", "Bloor Street West", "Charles Street West"]
+margins = [0, 0]
+
+[[streets]]
+key = "dupont"
+name = "Dupont Street"
+start = "Spadina Road"
+end = "Davenport Road"
+start_at = [-1369.5, -3496.9]
+end_at = [-1005.7, -3384.4]
+curbs = [7.67, -7.67]
+sidewalks = [[7.83, 9.92], [-9.88, -7.83]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.97, 5.97]
+numbers_grow = [-1, 0]
+is_main = true
+signals_at = ["Spadina Road", "Huron Street", "Davenport Road"]
+margins = [75, 0]
+
+[[streets]]
+key = "college_1"
+name = "College Street"
+start = "Huron Street"
+end = "Spadina Avenue"
+via = [[-673.0, -5343.6], [-736.2, -5354.4], [-755.2, -5366.2]]
+along = ["secondary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Spadina Avenue"]
+is_centred = false
+one_way = true
+margins = [75, 0]
+
+[[streets]]
+key = "bloor_west_2"
+name = "Bloor Street West"
+start = "Queen's Park"
+end = "Yonge Street"
+start_at = [-306.0, -4159.1]
+end_at = [273.0, -3980.0]
+curbs = [7.04, -7.04]
+sidewalks = [[7.2, 13.27], [-12.8, -7.2]]
+lanes = { middle = 0.0, width = 5.0, count = 4 }
+drive = [-1.71, 1.71]
+ride = [-5.34, 5.34]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Bay Street"]
+margins = [0, 75]
+
+[[streets]]
+key = "spadina_university_3"
+name = "Spadina Road"
+start = "Bloor Street West"
+end = "Bernard Avenue"
+start_at = [-1088.8, -4400.2]
+end_at = [-1277.5, -3792.5]
+curbs = [7.65, -7.65]
+sidewalks = [[7.81, 9.92], [-9.74, -7.81]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.95, 5.95]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Bloor Street West", "Spadina Avenue", "Lowther Avenue", "Bernard Avenue"]
+margins = [75, 0]
+
+[[streets]]
+key = "spadina_university_1"
+name = "Spadina Road"
+start = "MacPherson Avenue"
+end = "Davenport Road"
+start_at = [-1403.4, -3387.0]
+end_at = [-1457.0, -3212.9]
+curbs = [4.0, -4.0]
+sidewalks = [[5.91, 8.62], [-9.11, -6.39]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.3, 2.3]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["MacPherson Avenue", "Davenport Road"]
+margins = [0, 75]
+
+[[streets]]
+key = "spadina_university_7"
+name = "Spadina Crescent"
+start = "Spadina Avenue"
+end = "Spadina Avenue"
+start_at = [-783.2, -5227.2]
+end_at = [-815.7, -5102.8]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Ursula Franklin Street"]
+is_centred = false
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "bay_1"
+name = "Bay Street"
+start = "Davenport Road"
+end = "Davenport Road"
+start_at = [-44.5, -3660.7]
+end_at = [-43.9, -3724.5]
+curbs = [3.13, -3.13]
+sidewalks = [[12.7, 17.7], [-7.68, -3.29]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.43, -1.43]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Davenport Road"]
+one_way = true
+margins = [75, 0]
+
+[[streets]]
+key = "spadina_university_4"
+name = "Spadina Avenue"
+start = "Bloor Street West"
+end = "Harbord Street"
+start_at = [-1063.2, -4451.1]
+end_at = [-950.6, -4801.0]
+curbs = [4.85, -4.85]
+sidewalks = [[], [-9.02, -5.01]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.15, -3.15]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Sussex Avenue", "Harbord Street"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "spadina_university_8"
+name = "Spadina Avenue"
+start = "College Street"
+end = "Spadina Crescent"
+start_at = [-755.2, -5366.2]
+end_at = [-783.2, -5227.2]
+curbs = [4.29, -4.29]
+sidewalks = [[], [-8.64, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.59, -2.59]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["College Street"]
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "spadina_university_9"
+name = "Spadina Avenue"
+start = "Spadina Crescent"
+end = "College Street"
+start_at = [-822.9, -5241.3]
+end_at = [-774.5, -5363.9]
+curbs = [4.66, -4.66]
+sidewalks = [[], [-11.13, -4.82]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.96, -2.96]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["College Street"]
+one_way = true
+margins = [75, 0]
+
+[[streets]]
+key = "grosvenor"
+name = "Grosvenor Street"
+start = "Queen's Park Crescent East"
+end = "Yonge Street"
+start_at = [51.8, -4923.5]
+end_at = [530.7, -4779.8]
+curbs = [5.17, -5.17]
+sidewalks = [[6.06, 9.71], [-7.71, -5.33]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.47, 3.47]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Bay Street"]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "st_george_1"
+name = "St. George Street"
+start = "Dupont Street"
+end = "Lowther Avenue"
+start_at = [-1091.0, -3410.4]
+end_at = [-848.3, -4048.4]
+curbs = [5.39, -5.39]
+sidewalks = [[5.55, 7.27], [-7.12, -5.55]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.69, 3.69]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "huron_4"
+name = "Huron Street"
+start = "Bloor Street West"
+end = "Ursula Franklin Street"
+start_at = [-903.5, -4342.8]
+end_at = [-660.2, -5125.4]
+curbs = [3.68, -3.68]
+sidewalks = [[4.24, 8.47], [-9.23, -6.83]]
+lanes = { middle = 0.0, width = 3.58, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.98, 1.98]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Bloor Street West", "Harbord Street"]
+margins = [0, 0]
+
+[[streets]]
+key = "scollard_3"
+name = "Scollard Street"
+start = "Yonge Street"
+end = "Bay Street"
+start_at = [187.1, -3709.5]
+end_at = [-26.5, -3773.9]
+curbs = [3.5, -3.5]
+sidewalks = [[3.66, 5.6], [-7.0, -3.66]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.55, -0.55]
+numbers_grow = [-1, 0]
+speed_limit = 30
+is_centred = true
+one_way = true
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "st_nicholas_1"
+name = "St Nicholas Street"
+start = "Charles Street West"
+end = "Phipps Street"
+start_at = [258.8, -4166.5]
+end_at = [370.2, -4508.0]
+curbs = [3.54, -3.54]
+sidewalks = [[3.7, 6.22], [-6.06, -4.9]]
+lanes = { middle = 0.0, width = 3.44, count = 2 }
+drive = [-1.72, 1.72]
+ride = [-1.84, 1.84]
+numbers_grow = [0, 1]
+speed_limit = 30
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "st_thomas"
+name = "St Thomas Street"
+start = "Charles Street West"
+end = "Bloor Street West"
+start_at = [-8.5, -4243.4]
+end_at = [-60.1, -4079.8]
+curbs = [3.25, -3.25]
+sidewalks = [[3.41, 4.85], [-8.86, -3.41]]
+lanes = { middle = 0.0, width = 3.15, count = 2 }
+drive = [-1.57, 1.57]
+ride = [-1.55, 1.55]
+numbers_grow = [0, 1]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "hazelton_1"
+name = "Hazelton Avenue"
+start = "Scollard Street"
+end = "Davenport Road"
+start_at = [-256.0, -3843.9]
+end_at = [-379.1, -3452.3]
+curbs = [3.24, -3.24]
+sidewalks = [[5.7, 7.39], [-4.74, -3.4]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.54, -1.54]
+numbers_grow = [0, 1]
+speed_limit = 30
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "devonshire"
+name = "Devonshire Place"
+start = "Bloor Street West"
+end = "Hoskin Avenue"
+start_at = [-647.2, -4263.0]
+end_at = [-528.2, -4639.5]
+curbs = [4.61, -4.61]
+sidewalks = [[4.77, 6.49], [-6.71, -4.77]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.91, -2.91]
+numbers_grow = [0, 1]
+speed_limit = 30
+one_way = true
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "st_mary_1"
+name = "St. Mary Street"
+start = "Charles Street West"
+end = "St Nicholas Street"
+start_at = [-39.7, -4349.8]
+end_at = [284.4, -4248.9]
+curbs = [3.76, -3.76]
+sidewalks = [[3.92, 5.42], [-9.03, -7.29]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.06, 2.06]
+numbers_grow = [-1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "grenville"
+name = "Grenville Street"
+start = "Surrey Place"
+end = "Yonge Street"
+start_at = [185.3, -4992.8]
+end_at = [561.2, -4875.4]
+curbs = [6.13, -6.13]
+sidewalks = [[6.29, 9.02], [-9.41, -6.29]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-4.43, 4.43]
+numbers_grow = [-1, 0]
+speed_limit = 30
+signals_at = ["Bay Street"]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "st_george_2"
+name = "St. George Street"
+start = "Lowther Avenue"
+end = "Harbord Street"
+start_at = [-848.3, -4048.4]
+end_at = [-649.5, -4681.2]
+curbs = [4.82, -4.82]
+sidewalks = [[7.04, 9.48], [-8.74, -6.71]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.12, 3.12]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Bloor Street West", "Harbord Street", "Hoskin Avenue"]
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "glen_morris_1"
+name = "Glen Morris Street"
+start = "Spadina Avenue"
+end = "Mel Watkins Lane"
+start_at = [-961.0, -4708.3]
+end_at = [-903.5, -4690.7]
+curbs = [3.67, -3.67]
+sidewalks = [[3.83, 5.01], [-5.01, -3.83]]
+lanes = { middle = 0.0, width = 3.57, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.97, 1.97]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "wellesley_west_2"
+name = "Wellesley Street West"
+start = "Queen's Park Crescent East"
+end = "Bay Street"
+start_at = [-12.3, -4718.7]
+end_at = [259.8, -4630.2]
+curbs = [7.13, -7.13]
+sidewalks = [[7.29, 9.2], [-11.2, -7.29]]
+lanes = { middle = 0.0, width = 3.46, count = 4 }
+drive = [-1.73, 1.73]
+ride = [-5.43, 5.43]
+numbers_grow = [-1, 0]
+speed_limit = 50
+signals_at = ["Bay Street"]
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "bishop"
+name = "Bishop Street"
+start = "New Street"
+end = "Davenport Road"
+start_at = [-280.3, -3591.6]
+end_at = [-147.3, -3549.9]
+curbs = [3.67, -3.67]
+sidewalks = [[3.83, 5.05], [-5.05, -3.83]]
+lanes = { middle = 0.0, width = 3.57, count = 2 }
+drive = [-1.78, 1.78]
+ride = [-1.97, 1.97]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "elgin"
+name = "Elgin Avenue"
+start = "Bedford Road"
+end = "Avenue Road"
+start_at = [-671.1, -3886.3]
+end_at = [-430.9, -3809.7]
+curbs = [3.72, -3.72]
+sidewalks = [[7.15, 8.66], [-8.65, -7.14]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.02, 2.02]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "admiral_1"
+name = "Admiral Road"
+start = "Bernard Avenue"
+end = "St. George Street"
+start_at = [-873.6, -3668.1]
+end_at = [-1062.4, -3502.9]
+curbs = [3.69, -3.69]
+sidewalks = [[7.71, 9.21], [-9.32, -7.81]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.99, -1.99]
+numbers_grow = [-1, 0]
+speed_limit = 30
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "madison_3"
+name = "Madison Avenue"
+start = "Bernard Avenue"
+end = "Bloor Street West"
+start_at = [-1184.7, -3763.0]
+end_at = [-997.5, -4371.9]
+curbs = [3.69, -3.69]
+sidewalks = [[7.65, 9.43], [-9.44, -7.64]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.99, -1.99]
+numbers_grow = [0, 1]
+speed_limit = 30
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "yorkville_2"
+name = "Yorkville Avenue"
+start = "Yonge Street"
+end = "Bellair Street"
+start_at = [214.3, -3793.3]
+end_at = [-85.4, -3885.6]
+curbs = [4.37, -4.37]
+sidewalks = [[4.53, 8.41], [-7.35, -4.53]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.67, 2.67]
+numbers_grow = [-1, 0]
+signals_at = ["Bay Street"]
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "macpherson_1"
+name = "MacPherson Avenue"
+start = "Spadina Road"
+end = "Huron Street"
+start_at = [-1403.4, -3387.0]
+end_at = [-1215.5, -3326.6]
+curbs = [4.38, -4.38]
+sidewalks = [[4.54, 6.08], [-9.1, -7.12]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.68, 2.68]
+numbers_grow = [1, 0]
+speed_limit = 30
+signals_at = ["Spadina Road"]
+margins = [75, 0]
+
+[[streets]]
+key = "ursula_franklin"
+name = "Ursula Franklin Street"
+start = "Spadina Crescent"
+end = "St. George Street"
+start_at = [-757.0, -5155.1]
+end_at = [-522.1, -5081.8]
+curbs = [3.72, -3.72]
+sidewalks = [[6.35, 8.13], [-8.63, -6.7]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.02, 2.02]
+numbers_grow = [-1, 0]
+speed_limit = 30
+signals_at = ["Spadina Crescent"]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "dr_emily_stowe"
+name = "Dr Emily Stowe Way"
+start = "Grenville Street"
+end = "College Street"
+start_at = [223.4, -4981.3]
+end_at = [248.6, -5058.9]
+curbs = [5.52, -5.52]
+sidewalks = [[5.68, 10.9], [-7.74, -5.68]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.82, 3.82]
+numbers_grow = [0, -1]
+signals_at = ["College Street", "Elizabeth Street"]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "st_george_3"
+name = "St. George Street"
+start = "Harbord Street"
+end = "Beverley Street"
+start_at = [-649.5, -4681.2]
+end_at = [-440.2, -5275.0]
+curbs = [4.8, -4.8]
+sidewalks = [[5.57, 9.83], [-11.97, -6.07]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.1, 3.1]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Harbord Street", "Hoskin Avenue", "Willcocks Common", "Beverley Street", "College Street"]
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "huron_3"
+name = "Huron Street"
+start = "Bernard Avenue"
+end = "Bloor Street West"
+start_at = [-1090.4, -3734.6]
+end_at = [-903.5, -4342.8]
+curbs = [4.89, -4.89]
+sidewalks = [[7.17, 9.3], [-9.35, -7.55]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.19, 3.19]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Bloor Street West"]
+margins = [0, 0]
+
+[[streets]]
+key = "berryman"
+name = "Berryman Street"
+start = "Davenport Road"
+end = "Hazelton Avenue"
+start_at = [-102.2, -3594.0]
+end_at = [-314.5, -3659.9]
+curbs = [3.21, -3.21]
+sidewalks = [[3.37, 4.48], [-4.75, -3.37]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.51, -1.51]
+numbers_grow = [-1, 0]
+speed_limit = 30
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "breadalbane"
+name = "Breadalbane Street"
+start = "Bay Street"
+end = "Yonge Street"
+start_at = [295.8, -4741.4]
+end_at = [498.6, -4680.1]
+curbs = [4.11, -4.11]
+sidewalks = [[4.27, 9.37], [-5.81, -4.27]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.41, 2.41]
+numbers_grow = [-1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "st_joseph_1"
+name = "St. Joseph Street"
+start = "Queen's Park Crescent East"
+end = "Bay Street"
+start_at = [-56.7, -4581.0]
+end_at = [213.8, -4489.1]
+curbs = [4.3, -4.3]
+sidewalks = [[7.59, 9.37], [-9.06, -7.25]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [-1, 0]
+speed_limit = 30
+signals_at = ["Bay Street"]
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "st_mary_2"
+name = "St. Mary Street"
+start = "St Nicholas Street"
+end = "Yonge Street"
+start_at = [284.4, -4248.9]
+end_at = [353.4, -4228.1]
+curbs = [3.72, -3.72]
+sidewalks = [[3.88, 5.62], [-6.46, -3.88]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.02, -2.02]
+numbers_grow = [-1, 0]
+speed_limit = 40
+one_way = true
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "yorkville_1"
+name = "Yorkville Avenue"
+start = "Bellair Street"
+end = "Avenue Road"
+start_at = [-85.4, -3885.6]
+end_at = [-365.0, -3973.4]
+curbs = [3.66, -3.66]
+sidewalks = [[3.84, 7.33], [-6.37, -3.82]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.96, -1.96]
+numbers_grow = [-1, 0]
+one_way = true
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "madison_1"
+name = "Madison Avenue"
+start = "MacPherson Avenue"
+end = "Davenport Road"
+start_at = [-1309.7, -3355.1]
+end_at = [-1364.8, -3176.5]
+curbs = [3.71, -3.71]
+sidewalks = [[], [-5.39, -3.87]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.01, 2.01]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "bedford_1"
+name = "Bedford Road"
+start = "Davenport Road"
+end = "Prince Arthur Avenue"
+start_at = [-782.6, -3538.8]
+end_at = [-615.5, -4105.0]
+curbs = [5.07, -5.07]
+sidewalks = [[7.83, 9.29], [-8.98, -7.53]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.37, 3.37]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Davenport Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "charles_west_1"
+name = "Charles Street West"
+start = "St Thomas Street"
+end = "Queen's Park"
+start_at = [40.6, -4228.5]
+end_at = [-254.1, -4319.4]
+curbs = [3.1, -3.1]
+sidewalks = [[3.26, 4.74], [-4.77, -3.26]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.4, -1.4]
+numbers_grow = [-1, 0]
+one_way = true
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "surrey"
+name = "Surrey Place"
+start = "Grosvenor Street"
+end = "Grenville Street"
+start_at = [146.8, -4897.5]
+end_at = [185.3, -4992.8]
+curbs = [4.19, -4.19]
+sidewalks = [[4.35, 5.81], [-5.85, -4.35]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.49, 2.49]
+numbers_grow = [0, 1]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "washington"
+name = "Washington Avenue"
+start = "Spadina Avenue"
+end = "Huron Street"
+start_at = [-1017.2, -4526.4]
+end_at = [-863.1, -4478.8]
+curbs = [3.7, -3.7]
+sidewalks = [[3.86, 5.1], [-5.12, -3.86]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.0, 2.0]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "webster"
+name = "Webster Avenue"
+start = "Hazelton Avenue"
+end = "Avenue Road"
+start_at = [-341.0, -3574.6]
+end_at = [-478.0, -3615.7]
+curbs = [2.9, -2.9]
+sidewalks = [[4.91, 6.57], [-4.28, -3.06]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.2, -1.2]
+numbers_grow = [-1, 0]
+speed_limit = 30
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "irwin"
+name = "Irwin Avenue"
+start = "Yonge Street"
+end = "Bay Street"
+start_at = [399.0, -4371.4]
+end_at = [178.3, -4387.7]
+curbs = [3.68, -3.68]
+sidewalks = [[3.84, 5.1], [-7.11, -5.69]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.98, -1.98]
+numbers_grow = [-1, 0]
+speed_limit = 30
+one_way = true
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "bernard_1"
+name = "Bernard Avenue"
+start = "Spadina Road"
+end = "Bedford Road"
+start_at = [-1277.5, -3792.5]
+end_at = [-747.4, -3650.8]
+curbs = [3.69, -3.69]
+sidewalks = [[3.85, 5.35], [-5.28, -3.85]]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.99, 1.99]
+numbers_grow = [-1, 0]
+speed_limit = 30
+signals_at = ["Spadina Road"]
+margins = [75, 0]
+
+[[streets]]
+key = "huron_5"
+name = "Huron Street"
+start = "Ursula Franklin Street"
+end = "College Street"
+start_at = [-677.4, -5131.2]
+end_at = [-616.3, -5326.8]
+curbs = [3.71, -3.71]
+sidewalks = [[3.87, 5.45], [-5.33, -3.87]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.01, 2.01]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["College Street"]
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "cumberland_2"
+name = "Cumberland Street"
+start = "Old York Lane"
+end = "Bay Street"
+start_at = [-191.0, -4016.4]
+end_at = [30.8, -3947.8]
+curbs = [3.21, -3.21]
+sidewalks = [[3.37, 6.29], [-6.74, -3.37]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.51, -1.51]
+numbers_grow = [-1, 0]
+signals_at = ["Bay Street"]
+one_way = true
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "lowther_2"
+name = "Lowther Avenue"
+start = "Avenue Road"
+end = "Huron Street"
+start_at = [-443.9, -3920.8]
+end_at = [-982.0, -4089.3]
+curbs = [3.41, -3.41]
+sidewalks = [[3.57, 5.05], [-8.29, -6.8]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.71, -1.71]
+numbers_grow = [-1, 0]
+speed_limit = 30
+one_way = true
+margins = [75, 0]
+
+[[streets]]
+key = "hoskin"
+name = "Hoskin Avenue"
+start = "Queen's Park Crescent West"
+end = "Harbord Street"
+start_at = [-292.5, -4568.2]
+end_at = [-649.5, -4681.2]
+curbs = [7.05, -7.05]
+sidewalks = [[7.21, 9.25], [-10.73, -8.58]]
+lanes = { middle = 0.0, width = 3.42, count = 4 }
+drive = [-1.71, 1.71]
+ride = [-5.35, 5.35]
+numbers_grow = [-1, 0]
+signals_at = ["Harbord Street", "St. George Street"]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "huron_1"
+name = "Huron Street"
+start = "Davenport Road"
+end = "MacPherson Avenue"
+start_at = [-1265.4, -3149.4]
+end_at = [-1215.5, -3326.6]
+curbs = [4.5, -4.5]
+sidewalks = [[], [-6.2, -4.66]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.55, -0.55]
+numbers_grow = [0, -1]
+speed_limit = 30
+is_centred = true
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "st_joseph_2"
+name = "St. Joseph Street"
+start = "Bay Street"
+end = "Yonge Street"
+start_at = [213.8, -4489.1]
+end_at = [421.8, -4442.4]
+curbs = [5.54, -5.54]
+sidewalks = [[8.03, 10.38], [-9.06, -5.7]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-3.84, -3.84]
+numbers_grow = [-1, 0]
+speed_limit = 30
+signals_at = ["Bay Street"]
+is_centred = true
+one_way = true
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "huron_2"
+name = "Huron Street"
+start = "Dupont Street"
+end = "Bernard Avenue"
+start_at = [-1192.9, -3398.6]
+end_at = [-1090.4, -3734.6]
+curbs = [4.9, -4.9]
+sidewalks = [[7.75, 9.25], [-9.1, -7.65]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.2, 3.2]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Dupont Street"]
+margins = [75, 0]
+
+[[streets]]
+key = "wellesley_west_1"
+name = "Wellesley Street West"
+start = "Queen's Park Crescent West"
+end = "Queen's Park Crescent East"
+start_at = [-216.5, -4781.2]
+end_at = [-23.5, -4723.1]
+curbs = [3.88, -3.88]
+sidewalks = [[9.28, 12.46], [-5.4, -4.04]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.18, 2.18]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "new"
+name = "New Street"
+start = "Bishop Street"
+end = "Belmont Street"
+start_at = [-290.2, -3541.7]
+end_at = [-226.3, -3491.3]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 6.09], [-6.34, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+speed_limit = 30
+signals_at = ["Belmont Street", "Davenport Road"]
+margins = [75, 75]
+
+[[streets]]
+key = "bancroft"
+name = "Bancroft Avenue"
+start = "Spadina Crescent"
+end = "Huron Street"
+start_at = [-800.1, -5073.0]
+end_at = [-713.3, -5046.4]
+curbs = [3.5, -3.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = []
+ride = [-1.75, 1.75]
+numbers_grow = [1, 0]
+surface = "brick"
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "admiral_2"
+name = "Admiral Road"
+start = "Lowther Avenue"
+end = "Bernard Avenue"
+start_at = [-743.3, -4015.4]
+end_at = [-854.1, -3662.9]
+curbs = [3.23, -3.23]
+sidewalks = [[3.39, 4.84], [-4.84, -3.39]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.53, -1.53]
+numbers_grow = [0, 1]
+speed_limit = 30
+one_way = true
+margins = [75, 0]
+
+[[streets]]
+key = "cumberland_1"
+name = "Cumberland Street"
+start = "Avenue Road"
+end = "Old York Lane"
+start_at = [-336.1, -4060.3]
+end_at = [-191.0, -4016.4]
+curbs = [3.2, -3.2]
+sidewalks = [[3.36, 9.31], [-5.33, -3.36]]
+lanes = { middle = 0.0, width = 3.1, count = 2 }
+drive = [-1.55, 1.55]
+ride = [-1.5, 1.5]
+numbers_grow = [-1, 0]
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "lowther_1"
+name = "Lowther Avenue"
+start = "Huron Street"
+end = "Spadina Road"
+start_at = [-982.0, -4089.3]
+end_at = [-1170.1, -4145.8]
+curbs = [3.66, -3.66]
+sidewalks = [[3.82, 5.33], [-5.28, -3.82]]
+lanes = { middle = 0.0, width = 3.56, count = 2 }
+drive = [-1.78, 1.78]
+ride = [-1.96, 1.96]
+numbers_grow = [-1, 0]
+speed_limit = 30
+signals_at = ["Spadina Road"]
+margins = [0, 75]
+
+[[streets]]
+key = "harbord"
+name = "Harbord Street"
+start = "Spadina Avenue"
+end = "Hoskin Avenue"
+start_at = [-950.6, -4801.0]
+end_at = [-649.5, -4681.2]
+curbs = [6.33, -6.33]
+sidewalks = [[6.49, 12.21], [-10.8, -6.52]]
+lanes = { middle = 0.0, width = 3.07, count = 4 }
+drive = [-1.53, 1.53]
+ride = [-4.63, 4.63]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Spadina Avenue", "Spadina Avenue", "Huron Street", "Hoskin Avenue", "St. George Street"]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "charles_west_2"
+name = "Charles Street West"
+start = "Balmuto Street"
+end = "St Thomas Street"
+start_at = [232.9, -4174.3]
+end_at = [40.6, -4228.5]
+curbs = [5.51, -5.51]
+sidewalks = [[5.67, 10.26], [-8.33, -5.67]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.81, 3.81]
+numbers_grow = [-1, 0]
+signals_at = ["Bay Street"]
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "cumberland_3"
+name = "Cumberland Street"
+start = "Cumberland Terrace Ground Floor"
+end = "Yonge Street"
+start_at = [72.8, -3934.7]
+end_at = [241.4, -3882.6]
+curbs = [2.82, -2.82]
+sidewalks = [[2.98, 6.44], [-5.76, -2.98]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.12, -1.12]
+numbers_grow = [-1, 0]
+one_way = true
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "willcocks"
+name = "Willcocks Street"
+start = "Spadina Avenue"
+end = "Huron Street"
+start_at = [-889.8, -4997.0]
+end_at = [-716.5, -4944.1]
+curbs = [3.67, -3.67]
+sidewalks = [[8.48, 10.27], [-10.43, -8.92]]
+lanes = { middle = 0.0, width = 3.57, count = 2 }
+drive = [-1.78, 1.78]
+ride = [-1.97, 1.97]
+numbers_grow = [-1, 0]
+speed_limit = 30
+signals_at = ["Spadina Avenue", "Spadina Avenue"]
+margins = [75, 75]
+
+[[streets]]
+key = "sussex"
+name = "Sussex Avenue"
+start = "Spadina Avenue"
+end = "St. George Street"
+start_at = [-1003.9, -4626.8]
+end_at = [-695.3, -4531.6]
+curbs = [3.7, -3.7]
+sidewalks = [[3.86, 5.32], [-5.39, -3.86]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.0, 2.0]
+numbers_grow = [-1, 0]
+speed_limit = 30
+signals_at = ["Spadina Avenue", "Spadina Avenue"]
+margins = [75, 75]
+
+[[streets]]
+key = "wellesley_west_3"
+name = "Wellesley Street West"
+start = "Bay Street"
+end = "Yonge Street"
+start_at = [259.8, -4630.2]
+end_at = [461.3, -4565.7]
+curbs = [6.1, -6.1]
+sidewalks = [[6.26, 8.46], [-8.39, -6.26]]
+lanes = { middle = 0.0, width = 2.95, count = 4 }
+drive = [-1.47, 1.47]
+ride = [-4.4, 4.4]
+numbers_grow = [-1, 0]
+speed_limit = 50
+signals_at = ["Bay Street"]
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "balmuto"
+name = "Balmuto Street"
+start = "Charles Street West"
+end = "Bloor Street West"
+start_at = [232.9, -4174.3]
+end_at = [178.7, -4006.8]
+curbs = [5.56, -5.56]
+sidewalks = [[5.72, 7.72], [-8.1, -5.72]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.86, 3.86]
+numbers_grow = [0, 1]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "bernard_2"
+name = "Bernard Avenue"
+start = "Bedford Road"
+end = "Avenue Road"
+start_at = [-747.4, -3650.8]
+end_at = [-503.4, -3576.4]
+curbs = [3.25, -3.25]
+sidewalks = [[3.41, 5.18], [-4.83, -3.41]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.55, -1.55]
+numbers_grow = [-1, 0]
+speed_limit = 30
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "madison_2"
+name = "Madison Avenue"
+start = "Bernard Avenue"
+end = "Dupont Street"
+start_at = [-1184.7, -3763.0]
+end_at = [-1276.9, -3468.6]
+curbs = [3.7, -3.7]
+sidewalks = [[7.84, 9.33], [-9.07, -7.6]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.0, -2.0]
+numbers_grow = [0, 1]
+speed_limit = 30
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "prince_arthur_3"
+name = "Prince Arthur Avenue"
+start = "Bedford Road"
+end = "Avenue Road"
+start_at = [-615.5, -4105.0]
+end_at = [-359.3, -4027.0]
+curbs = [3.73, -3.73]
+sidewalks = [[7.74, 9.57], [-10.0, -8.11]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.03, -2.03]
+numbers_grow = [-1, 0]
+speed_limit = 30
+one_way = true
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "scollard_2"
+name = "Scollard Street"
+start = "Bay Street"
+end = "Yorkville Avenue"
+start_at = [-26.5, -3773.9]
+end_at = [-125.6, -3804.3]
+curbs = [3.22, -3.22]
+sidewalks = [[3.38, 7.47], [-5.8, -3.38]]
+lanes = { middle = 0.0, width = 3.12, count = 2 }
+drive = [-1.56, 1.56]
+ride = [-1.52, 1.52]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "sultan"
+name = "Sultan Street"
+start = "Bloor Street West"
+end = "Bay Street"
+start_at = [-107.4, -4165.7]
+end_at = [27.3, -4138.7]
+curbs = [3.76, -3.76]
+sidewalks = [[3.92, 7.36], [-4.94, -3.92]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.06, 2.06]
+numbers_grow = [-1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "inkerman"
+name = "Inkerman Street"
+start = "Bay Street"
+end = "St Nicholas Street"
+start_at = [169.0, -4360.5]
+end_at = [306.4, -4318.7]
+curbs = [2.23, -2.23]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.53, -0.53]
+numbers_grow = [-1, 0]
+speed_limit = 30
+one_way = true
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "tranby"
+name = "Tranby Avenue"
+start = "Bedford Road"
+end = "Avenue Road"
+start_at = [-723.0, -3725.0]
+end_at = [-480.2, -3649.1]
+curbs = [2.79, -2.79]
+sidewalks = [[2.95, 4.13], [-4.01, -2.95]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.09, -1.09]
+numbers_grow = [1, 0]
+speed_limit = 30
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "glen_morris_2"
+name = "Glen Morris Street"
+start = "Mel Watkins Lane"
+end = "Huron Street"
+start_at = [-903.5, -4690.7]
+end_at = [-805.9, -4660.9]
+curbs = [3.69, -3.69]
+sidewalks = [[3.85, 5.0], [-5.03, -3.85]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.99, -1.99]
+numbers_grow = [1, 0]
+speed_limit = 30
+one_way = true
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "macpherson_2"
+name = "MacPherson Avenue"
+start = "Huron Street"
+end = "Davenport Road"
+start_at = [-1215.5, -3326.6]
+end_at = [-1099.8, -3289.8]
+curbs = [4.3, -4.3]
+sidewalks = [[], [-8.3, -6.8]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.55, -0.55]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_centred = true
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "prince_arthur_2"
+name = "Prince Arthur Avenue"
+start = "St. George Street"
+end = "Bedford Road"
+start_at = [-810.4, -4166.2]
+end_at = [-615.5, -4105.0]
+curbs = [4.93, -4.93]
+sidewalks = [[7.94, 9.46], [-8.45, -5.09]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.23, 3.23]
+numbers_grow = [-1, 0]
+speed_limit = 30
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "scollard_1"
+name = "Scollard Street"
+start = "Yorkville Avenue"
+end = "Hazelton Avenue"
+start_at = [-125.6, -3804.3]
+end_at = [-256.0, -3843.9]
+curbs = [3.18, -3.18]
+sidewalks = [[3.34, 6.93], [-6.89, -3.34]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.48, -1.48]
+numbers_grow = [-1, 0]
+one_way = true
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "charles_west_3"
+name = "Charles Street West"
+start = "Yonge Street"
+end = "Balmuto Street"
+start_at = [326.7, -4147.5]
+end_at = [232.9, -4174.3]
+curbs = [4.5, -4.5]
+sidewalks = [[4.66, 6.2], [-6.4, -4.66]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.55, -0.55]
+numbers_grow = [-1, 0]
+is_centred = true
+one_way = true
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "prince_arthur_1"
+name = "Prince Arthur Avenue"
+start = "Huron Street"
+end = "St. George Street"
+start_at = [-945.0, -4208.2]
+end_at = [-810.4, -4166.2]
+curbs = [3.71, -3.71]
+sidewalks = [[7.49, 8.86], [-5.34, -3.87]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.01, -2.01]
+numbers_grow = [1, 0]
+speed_limit = 30
+one_way = true
+margins = [75, 0]
+
+[[streets]]
+key = "boswell"
+name = "Boswell Avenue"
+start = "Bedford Road"
+end = "Avenue Road"
+start_at = [-698.4, -3801.6]
+end_at = [-476.2, -3731.6]
+curbs = [2.78, -2.78]
+sidewalks = [[2.94, 4.13], [-4.1, -2.94]]
+lanes = { middle = 0.0, width = 2.68, count = 2 }
+drive = [-1.34, 1.34]
+ride = [-1.39, 1.39]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "phipps"
+name = "Phipps Street"
+start = "St Nicholas Street"
+end = "Bay Street"
+start_at = [373.2, -4517.1]
+end_at = [236.8, -4559.5]
+curbs = [3.75, -3.75]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.88, 1.88]
+ride = [-1.88, 1.88]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "bellair_2"
+name = "Bellair Street"
+start = "Bloor Street West"
+end = "Cumberland Street"
+start_at = [-26.9, -4068.8]
+end_at = [-56.6, -3975.0]
+curbs = [3.69, -3.69]
+sidewalks = [[3.85, 6.45], [-6.68, -3.85]]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.99, 1.99]
+numbers_grow = [0, 1]
+speed_limit = 30
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "bellair_1"
+name = "Bellair Street"
+start = "Cumberland Street"
+end = "Yorkville Avenue"
+start_at = [-56.6, -3975.0]
+end_at = [-85.4, -3885.6]
+curbs = [3.06, -3.06]
+sidewalks = [[3.22, 7.27], [-6.13, -3.22]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.36, -1.36]
+numbers_grow = [0, 1]
+speed_limit = 30
+one_way = true
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "st_nicholas_2"
+name = "St Nicholas Street"
+start = "Wellesley Street West"
+end = "Phipps Street"
+start_at = [395.8, -4586.2]
+end_at = [373.2, -4517.1]
+curbs = [2.26, -2.26]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.16, count = 2 }
+drive = [-0.91, 0.91]
+ride = [-1.13, 1.13]
+numbers_grow = [0, 1]
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "bedford_2"
+name = "Bedford Road"
+start = "Prince Arthur Avenue"
+end = "Bloor Street West"
+start_at = [-615.5, -4105.0]
+end_at = [-573.5, -4239.9]
+curbs = [6.41, -6.41]
+sidewalks = [[6.57, 11.74], [-8.58, -6.57]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-4.71, 4.71]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Bloor Street West"]
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "hazelton_2"
+name = "Hazelton Avenue"
+start = "Yorkville Avenue"
+end = "Scollard Street"
+start_at = [-227.9, -3931.0]
+end_at = [-256.0, -3843.9]
+curbs = [3.23, -3.23]
+sidewalks = [[3.39, 6.78], [-5.19, -3.39]]
+lanes = { middle = 0.0, width = 3.13, count = 2 }
+drive = [-1.56, 1.56]
+ride = [-1.53, 1.53]
+numbers_grow = [0, 1]
+speed_limit = 30
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "kings_college"
+name = "King's College Road"
+start = "Galbraith Road"
+end = "College Street"
+start_at = [-346.3, -5045.2]
+end_at = [-286.4, -5229.5]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "mayfair_mews"
+name = "Mayfair Mews"
+start = "Bloor Street West"
+end = "Bellair Street"
+start_at = [228.8, -3993.9]
+end_at = [-46.7, -4006.4]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "allegro"
+name = "Allegro Place"
+start = "Breadalbane Street"
+end = "Breadalbane Street"
+start_at = [352.5, -4723.5]
+end_at = [377.0, -4716.0]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "hart_house_circle_3"
+name = "Hart House Circle"
+start = "King's College Circle"
+end = "Wellesley Street West"
+start_at = [-337.3, -4862.1]
+end_at = [-246.7, -4789.1]
+curbs = [2.5, -2.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.4, count = 2 }
+drive = []
+ride = [-1.5, 1.5]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 0]
+
+[[streets]]
+key = "galbraith"
+name = "Galbraith Road"
+start = "King's College Road"
+end = "Galbraith Quad"
+start_at = [-389.8, -5074.7]
+end_at = [-453.9, -5097.6]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "kings_college_circle"
+name = "King's College Circle"
+start = "Hart House Circle"
+end = "Hart House Circle"
+via = [[-364.4, -4856.9], [-461.7, -4928.8], [-382.0, -5013.5], [-364.4, -4856.9]]
+along = ["pedestrian"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"  # grey granite setts in reality; "brick" is red
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "university_path_3"
+name = "Path"
+start = "Queen's Park Crescent West"
+end = "Wellesley Street West"
+via = [[-256.2, -4654.4], [-24.2, -4721.1]]
+along = ["cycleway"]
+curbs = [1.25, -1.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.15, count = 2 }
+drive = []
+ride = [-0.62, 0.62]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "hart_house_circle_2"
+name = "Hart House Circle"
+start = "Wellesley Street West"
+end = "Scace Walk"
+via = [[-246.7, -4789.1], [-381.0, -4756.7]]
+along = ["pedestrian"]
+curbs = [3.5, -3.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"  # grey granite setts in reality; "brick" is red
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "university_path_2"
+name = "Path"
+start = "Hart House Circle"
+end = "Hart House Circle"
+via = [[-343.1, -4848.0], [-287.8, -4728.4]]
+along = ["footway"]
+curbs = [2.5, -2.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "hart_house_circle_1"
+name = "Hart House Circle"
+start = "Tower Road"
+end = "King's College Circle"
+via = [[-388.0, -4740.0], [-341.8, -4863.4]]
+along = ["pedestrian"]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"  # grey granite setts in reality; "brick" is red
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "tower"
+name = "Tower Road"
+start = "Hoskin Avenue"
+end = "Scace Walk"
+via = [[-430.0, -4608.8], [-390.9, -4731.1]]
+along = ["pedestrian"]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"  # grey granite setts in reality; "brick" is red
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "university_path_1"
+name = "Path"
+start = "Hart House Circle"
+end = "Hart House Circle"
+via = [[-366.6, -4791.1], [-308.5, -4731.8]]
+along = ["pedestrian"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"  # grey granite setts in reality; "brick" is red
+gardens = false
+margins = [40, 0]
+
+
+# ---- the rides

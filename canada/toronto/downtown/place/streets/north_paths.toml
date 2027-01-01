@@ -1,0 +1,463 @@
+# The paths through the parks and ravines between Eglinton and Lawrence Avenue: Eglinton Park, Chatsworth, Lawrence Park and Blythwood Ravine, Sherwood Park, and along the East Don.
+# Named in "street_files" of place.toml, whose streets come first. places/README.md explains every field.
+# Widths, sidewalks and lanes were measured on the outlines of the City (pipeline/measure_streets.py) or, for trails and drives, taken from the map. Main streets come first, as those that come first own the ground; trails come last.
+
+
+[[streets]]
+key = "north_path_17"
+name = "Park path"
+start = "Sunnybrook Dog Park Service Road"
+end = "Sixplay"
+via = [[1490.8, 1930.7], [1388.8, 2032.6]]
+along = ["service"]
+curbs = [3.8, -2.9]
+sidewalks = [[], [-4.3, -3.1]]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "blythwood_ravine_1"
+name = "Blythwood Ravine Trail"
+start = "Blythwood Alta"
+end = "Alexander Muir Road"
+via = [[-421.3, 1495.3], [-889.8, 1611.1]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "sherwood_park_4"
+name = "Sherwood Park Trail"
+start = "Keewatin Avenue"
+end = "Blyth Hill Road"
+via = [[187.5, 1102.0], [594.5, 1267.6]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "north_path_12"
+name = "Park path"
+start = "Sherwood Park Trail"
+end = "Sherwood Park Trail"
+via = [[23.4, 1294.3], [-51.9, 1346.7]]
+along = ["footway"]
+curbs = [0.9, -0.9]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.4, 0.4]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "chatsworth_ravine_2"
+name = "Chatsworth Ravine Trail"
+start = "Cheritan Avenue"
+end = "Duplex Avenue"
+path = [[628219.0, 4842120.9], [628236.5, 4842087.4], [628237.6, 4842082.6], [628236.2, 4842079.2], [628231.8, 4842075.8], [628229.8, 4842070.7], [628231.7, 4842065.5], [628234.2, 4842062.9], [628242.8, 4842061.4], [628264.6, 4842067.6], [628317.8, 4842067.2], [628336.8, 4842062.4], [628369.9, 4842061.7], [628403.5, 4842065.7], [628426.0, 4842065.7], [628445.7, 4842070.8], [628477.4, 4842087.9], [628483.4, 4842094.4], [628487.2, 4842102.8], [628488.1, 4842108.0], [628485.3, 4842112.9], [628501.4, 4842119.1], [628501.4, 4842140.1], [628513.4, 4842150.1], [628515.4, 4842162.1], [628521.7, 4842163.9]]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "north_path_1"
+name = "Park path"
+start = "Orchard View Boulevard"
+end = "Roselawn Avenue"
+via = [[-1278.0, 101.1], [-1436.0, 323.4]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "rehabilitation"
+name = "Rehabilitation"
+start = "Rehab"
+end = "Burke Brook Ravine Trail"
+path = [[630871.9, 4841967.8], [630871.1, 4841973.4], [630875.1, 4841983.4], [630875.6, 4841988.8], [630872.3, 4842003.1], [630867.6, 4842008.6], [630862.2, 4842011.7], [630854.8, 4842004.8], [630845.1, 4842001.8], [630836.2, 4842001.4], [630818.8, 4841987.6], [630807.9, 4841984.1], [630800.8, 4841983.9], [630790.0, 4841978.4], [630776.9, 4841967.6], [630770.6, 4841965.3], [630764.8, 4841965.2], [630736.1, 4841942.1], [630701.6, 4841936.1], [630682.9, 4841926.6], [630671.6, 4841918.8], [630663.6, 4841918.2]]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "sherwood_park_2"
+name = "Sherwood Park Trail"
+start = "Keewatin Avenue"
+end = "Blythwood Road"
+path = [[629978.1, 4841567.5], [629963.9, 4841592.1], [629958.1, 4841597.8], [629936.8, 4841635.7], [629910.7, 4841695.5], [629877.3, 4841746.7], [629865.6, 4841757.9], [629845.0, 4841769.2], [629799.8, 4841784.4], [629765.5, 4841792.6], [629754.2, 4841798.2], [629746.2, 4841804.8], [629713.6, 4841854.3]]
+curbs = [1.7, -1.7]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.85, 0.85]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "north_path_10"
+name = "Park path"
+start = "Blythwood Ravine Trail"
+end = "Strathgowan Avenue"
+via = [[-581.7, 1443.1], [-731.9, 1429.0]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "north_path_3"
+name = "Park path"
+start = "Park path"
+end = "Edith Drive"
+path = [[628520.0, 4840458.7], [628510.1, 4840484.9], [628506.1, 4840502.9], [628505.7, 4840529.4], [628507.2, 4840534.0], [628496.1, 4840585.2], [628506.1, 4840607.9], [628500.9, 4840643.9], [628491.6, 4840670.3], [628482.2, 4840687.2]]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "duplex_parkette"
+name = "Duplex Parkette Trail"
+start = "Yonge Street"
+end = "Duplex Avenue"
+via = [[-1021.5, 1682.7], [-1225.1, 1678.1]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "north_path_13"
+name = "Park path"
+start = "Sherwood Park Trail"
+end = "Sherwood Park Trail"
+path = [[629936.8, 4841635.7], [629908.1, 4841633.8], [629886.9, 4841694.0], [629870.8, 4841722.8], [629847.9, 4841742.2], [629810.8, 4841755.7], [629768.2, 4841763.2], [629736.9, 4841776.5], [629726.4, 4841783.9], [629696.3, 4841828.9], [629691.5, 4841841.7], [629695.9, 4841849.0], [629713.6, 4841854.3], [629704.2, 4841851.5]]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "north_path_9"
+name = "Park path"
+start = "Alexander Muir Road"
+end = "Alexander Muir Road"
+path = [[628838.7, 4842165.7], [628831.6, 4842149.0], [628813.1, 4842156.9], [628818.7, 4842170.0], [628822.9, 4842168.4], [628824.1, 4842169.7], [628826.1, 4842170.5], [628829.4, 4842170.0], [628838.7, 4842165.7]]
+curbs = [0.75, -0.75]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 0.65, count = 2 }
+drive = []
+ride = [-0.35, 0.35]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "brick"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "chatsworth_ravine_1"
+name = "Chatsworth Ravine Trail"
+start = "Chatsworth Drive"
+end = "Cheritan Avenue"
+path = [[628345.6, 4842065.7], [628344.9, 4842077.2], [628290.6, 4842096.5], [628267.9, 4842106.3], [628221.7, 4842120.3], [628199.4, 4842125.4]]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "north_path_5"
+name = "Park path"
+start = "Orchard View Boulevard"
+end = "Roselawn Avenue"
+via = [[-1188.7, 91.2], [-1274.2, 379.1]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "blythwood_ravine_2"
+name = "Blythwood Ravine Trail"
+start = "Blythwood Road"
+end = "Strathgowan Avenue"
+path = [[629710.9, 4841899.6], [629699.5, 4841907.7], [629652.2, 4841923.3], [629625.6, 4841922.7], [629595.0, 4841917.6], [629551.2, 4841902.7], [629524.4, 4841898.9], [629493.4, 4841910.7], [629454.8, 4841937.6], [629405.0, 4841978.2], [629394.9, 4841982.2], [629379.9, 4841981.7], [629355.1, 4841985.4], [629369.0, 4841990.3]]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "sherwood_park_3"
+name = "Sherwood Park Trail"
+start = "Blyth Hill Road"
+end = "Keewatin Avenue"
+via = [[368.7, 1226.0], [229.9, 1106.2]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "north_path_8"
+name = "Park path"
+start = "Alexander Muir Road"
+end = "St Edmund's Drive"
+path = [[628784.9, 4842123.9], [628784.1, 4842131.1], [628782.3, 4842140.1], [628780.7, 4842150.1], [628779.0, 4842160.1], [628777.5, 4842170.1], [628776.1, 4842180.1], [628774.4, 4842190.1], [628772.5, 4842200.1], [628770.9, 4842210.1], [628769.9, 4842217.1], [628769.5, 4842222.1]]
+curbs = [0.75, -0.75]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 0.65, count = 2 }
+drive = []
+ride = [-0.35, 0.35]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "brick"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "north_path_2"
+name = "Park path"
+start = "Eglinton Avenue West"
+end = "Eglinton Avenue West"
+via = [[-1346.1, -118.5], [-1254.2, -30.7]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "north_path_14"
+name = "Park path"
+start = "Sherwood Park Trail"
+end = "Sherwood Park Trail"
+via = [[424.6, 1180.8], [272.6, 1206.6], [239.0, 1172.2]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "north_path_7"
+name = "Park path"
+start = "Eglinton Avenue West"
+end = "Orchard View Boulevard"
+via = [[-1160.2, -60.8], [-1188.2, 82.7]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "north_path_11"
+name = "Park path"
+start = "Sherwood Park Trail"
+end = "Sheldrake Boulevard"
+via = [[-45.1, 1253.3], [-53.3, 1172.6]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "north_path_15"
+name = "Park path"
+start = "Sherwood Park Trail"
+end = "Sherwood Park Trail"
+via = [[526.5, 1286.3], [354.1, 1227.3]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "north_path_6"
+name = "Park path"
+start = "Orchard View Boulevard"
+end = "Orchard View Boulevard"
+via = [[-1269.2, 43.9], [-1184.7, 58.8]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "sherwood_park_1"
+name = "Sherwood Park Trail"
+start = "Blythwood Road"
+end = "Blythwood Road"
+via = [[-77.0, 1359.9], [-65.7, 1404.3]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "north_path_4"
+name = "Park path"
+start = "Edith Drive"
+end = "Edith Drive"
+via = [[-1217.2, 220.3], [-1283.1, 175.5]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]

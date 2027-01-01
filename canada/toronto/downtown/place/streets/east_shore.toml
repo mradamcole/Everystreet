@@ -2378,7 +2378,7 @@ margins = [0, 40]
 
 [[rides]]
 name = "Martin Goodman Trail: Leslie Street to the Beaches"
-streets = ["lake_shore_east_east_shore_3", "martin_goodman_east_shore_1", "martin_goodman_east_shore_2", "martin_goodman_east_shore_3", "martin_goodman_east_shore_4", "martin_goodman_east_shore_5", "-silver_birch"]
+streets = ["martin_goodman_east_shore_1", "martin_goodman_east_shore_2", "martin_goodman_east_shore_3", "martin_goodman_east_shore_4", "martin_goodman_east_shore_5", "-silver_birch"]
 
 [[rides]]
 name = "Queen Street East: Yonge Street to Fallingbrook Road"

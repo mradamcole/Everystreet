@@ -1,0 +1,1327 @@
+# From Davenport Road to St. Clair Avenue, between Spadina Road and Yonge Street: Casa Loma, South Hill and Summerhill.
+# Named in "street_files" of place.toml, whose streets come first. places/README.md explains every field.
+# Widths, sidewalks and lanes were measured on the outlines of the City (pipeline/measure_streets.py) or, for trails and drives, taken from the map. Main streets come first, as those that come first own the ground; trails come last.
+
+# From curb to curb, in metres; of a street in several widths, the one in the middle.
+[road_widths_m]
+"St. Clair Avenue West" = 9.7
+"Roxborough Street West" = 10.1
+"Belmont Street" = 8.0
+"McMaster Avenue" = 6.4
+"Farnham Avenue" = 7.4
+"Alcorn Avenue" = 6.5
+"Russell Hill Road" = 7.5
+"Lynwood Avenue" = 7.3
+"Austin Terrace" = 7.3
+"Pears Avenue" = 7.4
+"Balmoral Avenue" = 7.3
+"McMurrich Street" = 8.2
+"Warren Road" = 7.5
+"Boulton Drive" = 8.6
+"Walker Avenue" = 6.8
+"Walmer Road" = 8.3
+"Birch Avenue" = 8.3
+"Molson Street" = 6.3
+"Woodlawn Avenue West" = 7.3
+"Poplar Plains Road" = 6.3
+"Glen Edyth Drive" = 8.6
+"Basil Johnston Terrace" = 7.4
+"Foxbar Road" = 7.2
+"Chicora Avenue" = 7.4
+"Cottingham Street" = 7.0
+"McAlpine Street" = 7.4
+"Clarendon Avenue" = 7.4
+"Gibson Avenue" = 6.6
+"Ardwold Gate" = 8.8
+"Poplar Plains Crescent" = 8.7
+"Marlborough Avenue" = 5.6
+"Hillsboro Avenue" = 6.1
+"Frichot Avenue" = 4.7
+"Glen Edyth Place" = 8.9
+"Rathnelly Avenue" = 6.4
+"Marlborough Place" = 4.5
+"Oaklands Avenue" = 7.4
+"Gange Avenue" = 8.6
+"Roden Place" = 6.8
+"Edmund Avenue" = 8.6
+"Sidney Street" = 7.5
+"Cottingham Road" = 8.8
+"Benvenuto Place" = 10.9
+
+
+[[streets]]
+key = "davenport_casa_loma_2"
+name = "Davenport Road"
+start = "MacPherson Avenue"
+end = "Avenue Road"
+start_at = [-1037.6, -3307.2]
+end_at = [-527.7, -3499.3]
+curbs = [9.52, -9.52]
+sidewalks = [[9.68, 12.23], [-12.23, -9.68]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-7.82, 7.82]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Dupont Street", "Bedford Road"]
+margins = [75, 0]
+
+[[streets]]
+key = "davenport_casa_loma_5"
+name = "Davenport Road"
+start = "Bay Street"
+end = "Yonge Street"
+start_at = [-1.0, -3678.2]
+end_at = [180.2, -3688.0]
+curbs = [7.64, -7.64]
+sidewalks = [[7.8, 10.25], [-10.76, -7.8]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.94, 5.94]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "st_clair_west_casa_loma"
+name = "St. Clair Avenue West"
+start = "Russell Hill Rd"
+end = "Warren Road"
+start_at = [-1502.8, -2355.7]
+end_at = [-1327.7, -2302.1]
+curbs = [4.87, -4.87]
+sidewalks = [[17.14, 19.12], [-8.23, -5.03]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.17, -3.17]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Russell Hill Road"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "davenport_casa_loma_3"
+name = "Davenport Road"
+start = "Avenue Road"
+end = "Blackmore Street"
+start_at = [-516.2, -3495.9]
+end_at = [-71.2, -3641.2]
+curbs = [9.47, -9.47]
+sidewalks = [[9.63, 12.92], [-12.87, -9.63]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-7.77, 7.77]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Belmont Street", "New Street"]
+margins = [0, 0]
+
+[[streets]]
+key = "davenport_casa_loma_4"
+name = "Davenport Road"
+start = "Bay Street"
+end = "Blackmore Street"
+via = [[-1.0, -3678.2], [-71.2, -3641.2]]
+along = ["secondary"]
+curbs = [4.09, -4.09]
+sidewalks = [[13.67, 18.67], [-8.35, -4.25]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.39, -2.39]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Bay Street"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "bedford_casa_loma"
+name = "Bedford Road"
+start = "Dupont Street"
+end = "Davenport Road"
+start_at = [-844.6, -3319.1]
+end_at = [-782.6, -3538.8]
+curbs = [4.9, -4.9]
+sidewalks = [[5.06, 6.58], [-6.99, -5.27]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.2, 3.2]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Davenport Road"]
+margins = [75, 0]
+
+[[streets]]
+key = "roxborough_west"
+name = "Roxborough Street West"
+start = "Avenue Road"
+end = "Yonge Street"
+start_at = [-585.6, -3276.8]
+end_at = [-8.4, -3100.4]
+curbs = [5.07, -5.07]
+sidewalks = [[5.23, 6.94], [-6.71, -5.23]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.37, 3.37]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "belmont"
+name = "Belmont Street"
+start = "Davenport Road"
+end = "Yonge Street"
+start_at = [-226.3, -3491.3]
+end_at = [84.6, -3390.1]
+curbs = [4.0, -4.0]
+sidewalks = [[4.16, 5.63], [-5.59, -4.16]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.3, 2.3]
+numbers_grow = [-1, 0]
+signals_at = ["Davenport Road", "New Street"]
+margins = [75, 75]
+
+[[streets]]
+key = "mcmaster"
+name = "McMaster Avenue"
+start = "Rathnelly Avenue"
+end = "Avenue Road"
+start_at = [-876.7, -3087.4]
+end_at = [-680.1, -3023.7]
+curbs = [3.2, -3.2]
+sidewalks = [[3.36, 5.16], [-4.56, -3.36]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.5, -1.5]
+numbers_grow = [1, 0]
+speed_limit = 30
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "farnham"
+name = "Farnham Avenue"
+start = "Avenue Road"
+end = "Yonge Street"
+start_at = [-823.7, -2527.3]
+end_at = [-246.9, -2348.6]
+curbs = [3.71, -3.71]
+sidewalks = [[3.87, 5.4], [-5.26, -3.87]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.01, 2.01]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "alcorn"
+name = "Alcorn Avenue"
+start = "Oaklands Avenue"
+end = "Yonge Street"
+start_at = [-585.2, -2806.7]
+end_at = [-145.6, -2667.2]
+curbs = [3.25, -3.25]
+sidewalks = [[3.41, 4.81], [-4.64, -3.41]]
+lanes = { middle = 0.0, width = 3.15, count = 2 }
+drive = [-1.58, 1.58]
+ride = [-1.55, 1.55]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "davenport_casa_loma_1"
+name = "Davenport Road"
+start = "Spadina Road"
+end = "MacPherson Avenue"
+start_at = [-1457.0, -3212.9]
+end_at = [-1099.8, -3289.8]
+curbs = [4.97, -4.97]
+sidewalks = [[8.42, 9.85], [-6.63, -5.13]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.27, 3.27]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Spadina Road"]
+margins = [75, 75]
+
+[[streets]]
+key = "davenport_casa_loma_6"
+name = "Davenport Road"
+start = "Walmer Road"
+end = "Spadina Road"
+start_at = [-1641.5, -3277.7]
+end_at = [-1456.7, -3213.7]
+curbs = [4.97, -4.97]  # as east of Spadina Road
+sidewalks = [[5.13, 6.6], [-6.63, -5.13]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.27, 3.27]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [0, 0]
+
+[[streets]]
+key = "spadina_casa_loma_1"
+name = "Spadina Road"
+start = "Ardwold Gate"
+end = "St. Clair Avenue West"
+start_at = [-1570.0, -2864.6]
+end_at = [-1713.8, -2424.5]
+curbs = [4.61, -4.61]
+sidewalks = [[4.77, 6.86], [-6.44, -4.77]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.91, 2.91]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["St. Clair Avenue West"]
+margins = [0, 0]
+
+[[streets]]
+key = "russell_hill_casa_loma"
+name = "Russell Hill Road"
+start = "St. Clair Avenue West"
+end = "Boulton Drive"
+start_at = [-1451.5, -2340.6]
+end_at = [-1049.5, -2826.0]
+curbs = [3.75, -3.75]
+sidewalks = [[7.89, 9.31], [-9.38, -7.88]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.05, -2.05]
+numbers_grow = [0, -1]
+speed_limit = 40
+signals_at = ["St. Clair Avenue West"]
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "lynwood_2"
+name = "Lynwood Avenue"
+start = "Poplar Plains Road"
+end = "Avenue Road"
+start_at = [-1101.1, -2340.5]
+end_at = [-916.5, -2282.2]
+curbs = [3.68, -3.68]
+sidewalks = [[3.84, 5.55], [-5.23, -3.84]]
+lanes = { middle = 0.0, width = 3.58, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.98, 1.98]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "austin_terrace_link_1"
+name = "Austin Terrace"
+start = "Austin Crescent"
+end = "Walmer Road"
+path = [[627749.2, 4837364.7], [627867.0, 4837400.1], [627872.4, 4837400.4], [627990.6, 4837382.7], [628071.4, 4837367.9], [628103.6, 4837370.4]]  # to the middle of Walmer Road
+curbs = [3.66, -3.66]
+sidewalks = [[3.82, 5.34], [-5.75, -3.82]]
+lanes = { middle = 0.0, width = 3.56, count = 2 }
+drive = [-1.78, 1.78]
+ride = [-1.96, 1.96]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "pears_2"
+name = "Pears Avenue"
+start = "Avenue Road"
+end = "North View Terrace"
+start_at = [-544.5, -3403.8]
+end_at = [-283.8, -3333.5]
+curbs = [3.68, -3.68]
+sidewalks = [[3.84, 5.04], [-4.99, -3.84]]
+lanes = { middle = 0.0, width = 3.58, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.98, 1.98]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "macpherson_casa_loma_3"
+name = "MacPherson Avenue"
+start = "Marlborough Place"
+end = "Yonge Street"
+start_at = [-615.6, -3178.0]
+end_at = [-40.2, -2999.4]
+curbs = [3.68, -3.68]
+sidewalks = [[3.84, 5.3], [-5.34, -3.84]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.98, -1.98]
+numbers_grow = [-1, 0]
+speed_limit = 30
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "balmoral_3"
+name = "Balmoral Avenue"
+start = "Avenue Road"
+end = "Yonge Street"
+start_at = [-853.9, -2431.9]
+end_at = [-277.0, -2254.5]
+curbs = [3.66, -3.66]
+sidewalks = [[3.82, 5.45], [-4.98, -3.82]]
+lanes = { middle = 0.0, width = 3.56, count = 2 }
+drive = [-1.78, 1.78]
+ride = [-1.96, 1.96]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "mcmurrich"
+name = "McMurrich Street"
+start = "Belmont Street"
+end = "Davenport Road"
+start_at = [-33.5, -3427.6]
+end_at = [54.3, -3683.6]
+curbs = [4.12, -4.12]
+sidewalks = [[4.28, 5.82], [-6.64, -4.28]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.42, 2.42]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "warren_casa_loma"
+name = "Warren Road"
+start = "Clarendon Avenue"
+end = "St. Clair Avenue West"
+start_at = [-1230.4, -2611.7]
+end_at = [-1327.7, -2302.1]
+curbs = [3.74, -3.74]
+sidewalks = [[3.9, 5.23], [-5.44, -3.9]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.04, 2.04]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "boulton"
+name = "Boulton Drive"
+start = "Russell Hill Road"
+end = "Poplar Plains Road"
+start_at = [-1049.5, -2826.0]
+end_at = [-1035.5, -3237.1]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 6.38], [-6.56, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.62, -2.62]
+numbers_grow = [0, -1]
+speed_limit = 30
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "walker_2"
+name = "Walker Avenue"
+start = "Yonge Street"
+end = "Alcorn Avenue"
+start_at = [-169.6, -2589.5]
+end_at = [-560.3, -2707.3]
+curbs = [3.38, -3.38]
+sidewalks = [[3.54, 4.46], [-5.06, -3.54]]
+lanes = { middle = 0.0, width = 3.28, count = 2 }
+drive = [-1.64, 1.64]
+ride = [-1.68, 1.68]
+numbers_grow = [-1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "walmer_link_1"
+name = "Walmer Road"
+start = "Russell Hill Drive"
+end = "Austin Terrace"
+path = [[628021.9, 4837772.7], [628144.7, 4837388.8], [628116.7, 4837378.8], [628109.7, 4837375.4], [628103.7, 4837370.2]]
+curbs = [4.16, -4.16]
+sidewalks = [[], [-6.19, -4.32]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.46, 2.46]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "dupont_casa_loma"
+name = "Dupont Street"
+start = "Davenport Road"
+end = "Avenue Road"
+start_at = [-1005.7, -3384.4]
+end_at = [-614.4, -3223.3]
+curbs = [5.85, -5.85]
+sidewalks = [[6.01, 7.53], [-7.57, -6.01]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-4.15, 4.15]
+numbers_grow = [-1, 0]
+signals_at = ["Davenport Road"]
+margins = [0, 75]
+
+[[streets]]
+key = "birch"
+name = "Birch Avenue"
+start = "Yonge Street"
+end = "Oaklands Avenue"
+start_at = [-119.1, -2743.5]
+end_at = [-508.5, -2860.4]
+curbs = [4.15, -4.15]
+sidewalks = [[4.31, 5.88], [-5.83, -4.31]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.45, 2.45]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "molson"
+name = "Molson Street"
+start = "MacPherson Avenue"
+end = "Roxborough Street West"
+start_at = [-360.9, -3098.1]
+end_at = [-328.2, -3198.2]
+curbs = [3.15, -3.15]
+sidewalks = [[3.31, 4.47], [-4.43, -3.31]]
+lanes = { middle = 0.0, width = 3.05, count = 2 }
+drive = [-1.52, 1.52]
+ride = [-1.45, 1.45]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "woodlawn_west_2"
+name = "Woodlawn Avenue West"
+start = "Yonge Street"
+end = "Walker Avenue"
+start_at = [-208.9, -2468.3]
+end_at = [-597.7, -2587.3]
+curbs = [3.67, -3.67]
+sidewalks = [[3.83, 5.18], [-5.51, -3.83]]
+lanes = { middle = 0.0, width = 3.57, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.97, 1.97]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "poplar_plains_1"
+name = "Poplar Plains Road"
+start = "Clarendon Crescent"
+end = "St. Clair Avenue West"
+start_at = [-985.1, -2693.5]
+end_at = [-1133.1, -2243.7]
+curbs = [3.09, -3.09]
+sidewalks = [[3.25, 4.63], [-4.71, -3.25]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.39, -1.39]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["St. Clair Avenue West"]
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "glen_edyth_2"
+name = "Glen Edyth Drive"
+start = "Davenport Road"
+end = "Ardwold Gate"
+start_at = [-1209.4, -3174.7]
+end_at = [-1348.9, -2922.0]
+curbs = [4.28, -4.28]
+sidewalks = [[4.44, 5.96], [-6.19, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "basil_johnston_terrace"
+name = "Basil Johnston Terrace"
+start = "Hillsboro Avenue"
+end = "Yonge Street"
+start_at = [-124.5, -3352.4]
+end_at = [60.4, -3314.0]
+curbs = [3.68, -3.68]
+sidewalks = [[], [-6.76, -4.94]]
+lanes = { middle = 0.0, width = 3.58, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.98, 1.98]
+numbers_grow = [1, 0]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "foxbar_1"
+name = "Foxbar Road"
+start = "St. Clair Avenue West"
+end = "Avenue Road"
+start_at = [-880.0, -2173.4]
+end_at = [-850.2, -2247.8]
+curbs = [3.71, -3.71]
+sidewalks = [[3.87, 5.41], [-5.51, -3.87]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.01, 2.01]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "walmer_link_4"
+name = "Walmer Road"
+start = "Davenport Road"
+end = "MacPherson Avenue"
+path = [[628228.2, 4837240.5], [628250.1, 4837173.8], [628249.9, 4837145.0], [628253.7, 4837137.3], [628264.4, 4837125.4], [628279.2, 4837076.7]]
+curbs = [4.26, -4.26]
+sidewalks = [[6.46, 8.73], [-9.04, -6.76]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "chicora"
+name = "Chicora Avenue"
+start = "Bedford Road"
+end = "Avenue Road"
+start_at = [-819.0, -3389.5]
+end_at = [-585.5, -3316.0]
+curbs = [3.69, -3.69]
+sidewalks = [[3.85, 5.27], [-5.27, -3.85]]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-1.99, 1.99]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "cottingham_4"
+name = "Cottingham Street"
+start = "Avenue Road"
+end = "Gange Avenue"
+start_at = [-686.6, -2961.9]
+end_at = [-346.0, -2885.4]
+curbs = [3.73, -3.73]
+sidewalks = [[3.89, 5.56], [-5.24, -3.89]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.03, 2.03]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "mcalpine"
+name = "McAlpine Street"
+start = "Davenport Road"
+end = "McMurrich Street"
+start_at = [-111.9, -3579.9]
+end_at = [6.4, -3541.3]
+curbs = [3.69, -3.69]
+sidewalks = [[3.85, 5.03], [-5.33, -3.85]]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.99, 1.99]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "clarendon_1"
+name = "Clarendon Avenue"
+start = "Russell Hill Road"
+end = "Poplar Plains Road"
+start_at = [-1352.5, -2649.6]
+end_at = [-1032.8, -2553.3]
+curbs = [3.71, -3.71]
+sidewalks = [[3.87, 5.46], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.01, 2.01]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "poplar_plains_4"
+name = "Poplar Plains Road"
+start = "Boulton Drive"
+end = "Poplar Plains Crescent"
+start_at = [-1035.5, -3237.1]
+end_at = [-1049.9, -2970.6]
+curbs = [3.14, -3.14]
+sidewalks = [[3.3, 4.91], [-4.58, -3.3]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.44, -1.44]
+numbers_grow = [0, 1]
+speed_limit = 30
+one_way = true
+margins = [75, 0]
+
+[[streets]]
+key = "gibson"
+name = "Gibson Avenue"
+start = "Yonge Street"
+end = "Ramsden Park Lane"
+start_at = [21.1, -3191.9]
+end_at = [-131.3, -3238.0]
+curbs = [3.31, -3.31]
+sidewalks = [[3.47, 4.44], [-4.41, -3.47]]
+lanes = { middle = 0.0, width = 3.21, count = 2 }
+drive = [-1.6, 1.6]
+ride = [-1.61, 1.61]
+numbers_grow = [-1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "ardwold_gate_2"
+name = "Ardwold Gate"
+start = "Baldwin Steps"
+end = "Spadina Road"
+start_at = [-1401.3, -3034.7]
+end_at = [-1570.0, -2864.6]
+curbs = [4.41, -4.41]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.71, 2.71]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "foxbar_2"
+name = "Foxbar Road"
+start = "Avenue Road"
+end = "Avenue Road"
+start_at = [-850.2, -2247.8]
+end_at = [-878.3, -2352.6]
+curbs = [3.62, -3.62]
+sidewalks = [[], [-5.23, -3.78]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.92, -1.92]
+numbers_grow = [0, 1]
+speed_limit = 30
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "walmer_link_2"
+name = "Walmer Road"
+start = "Austin Terrace"
+end = "Davenport Road"
+path = [[628103.7, 4837370.2], [628096.9, 4837364.3], [628093.8, 4837357.9], [628092.5, 4837348.6], [628093.8, 4837338.5], [628130.6, 4837216.0], [628134.9, 4837212.5]]
+curbs = [3.7, -3.7]
+sidewalks = [[16.98, 19.01], [-5.48, -3.86]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.0, -2.0]
+numbers_grow = [0, -1]
+speed_limit = 40
+one_way = true
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "pears_1"
+name = "Pears Avenue"
+start = "Bedford Road"
+end = "Avenue Road"
+start_at = [-790.7, -3473.6]
+end_at = [-556.3, -3406.4]
+curbs = [3.96, -3.96]
+sidewalks = [[4.19, 5.73], [-5.75, -4.12]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.26, 2.26]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "poplar_plains_3"
+name = "Poplar Plains Crescent"
+start = "Poplar Plains Road"
+end = "Avenue Road"
+start_at = [-1049.9, -2970.6]
+end_at = [-740.0, -2830.7]
+curbs = [4.33, -4.33]
+sidewalks = [[4.49, 5.89], [-5.87, -4.49]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "balmoral_1"
+name = "Balmoral Avenue"
+start = "Poplar Plains Road"
+end = "Warren Road"
+start_at = [-1067.2, -2446.8]
+end_at = [-1263.6, -2505.2]
+curbs = [3.73, -3.73]
+sidewalks = [[3.89, 5.07], [-5.52, -3.89]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.03, 2.03]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "macpherson_casa_loma_2"
+name = "MacPherson Avenue"
+start = "Avenue Road"
+end = "Rathnelly Avenue"
+start_at = [-649.0, -3118.8]
+end_at = [-843.8, -3188.6]
+curbs = [3.3, -3.3]
+sidewalks = [[3.46, 4.93], [-5.12, -3.46]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.6, -1.6]
+numbers_grow = [-1, 0]
+speed_limit = 30
+one_way = true
+margins = [75, 0]
+
+[[streets]]
+key = "marlborough_3"
+name = "Marlborough Avenue"
+start = "Yonge Street"
+end = "MacPherson Avenue"
+start_at = [-66.9, -2913.6]
+end_at = [-366.0, -3004.4]
+curbs = [2.79, -2.79]
+sidewalks = [[2.95, 4.39], [-9.22, -7.07]]
+lanes = { middle = 0.0, width = 2.69, count = 2 }
+drive = [-1.34, 1.34]
+ride = [-1.39, 1.39]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "woodlawn_west_1"
+name = "Woodlawn Avenue West"
+start = "Walker Avenue"
+end = "Farnham Avenue"
+start_at = [-578.8, -2581.4]
+end_at = [-616.4, -2460.3]
+curbs = [3.13, -3.13]
+sidewalks = [[3.29, 4.51], [-4.74, -3.29]]
+lanes = { middle = 0.0, width = 3.03, count = 2 }
+drive = [-1.51, 1.51]
+ride = [-1.43, 1.43]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "spadina_casa_loma_2"
+name = "Spadina Road"
+start = "Austin Terrace"
+end = "Ardwold Gate"
+start_at = [-1516.8, -3056.8]
+end_at = [-1570.0, -2864.6]
+curbs = [3.71, -3.71]
+sidewalks = [[3.87, 5.5], [-5.3, -3.87]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.01, 2.01]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "hillsboro_1"
+name = "Hillsboro Avenue"
+start = "Belmont Street"
+end = "Davenport Road"
+start_at = [-183.7, -3406.0]
+end_at = [-299.7, -3444.9]
+curbs = [3.06, -3.06]
+sidewalks = [[12.97, 14.32], [-4.59, -3.22]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.36, -1.36]
+numbers_grow = [-1, 0]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "frichot"
+name = "Frichot Avenue"
+start = "Yonge Street"
+end = "McMurrich Street"
+start_at = [109.4, -3467.8]
+end_at = [-6.2, -3504.0]
+curbs = [2.33, -2.33]
+sidewalks = [[2.49, 4.26], [-4.11, -2.49]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.63, -0.63]
+numbers_grow = [-1, 0]
+speed_limit = 30
+one_way = true
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "clarendon_2"
+name = "Clarendon Avenue"
+start = "Poplar Plains Road"
+end = "Avenue Road"
+start_at = [-1017.7, -2595.2]
+end_at = [-833.3, -2536.5]
+curbs = [3.69, -3.69]
+sidewalks = [[3.85, 5.35], [-5.11, -3.85]]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-1.99, 1.99]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "glen_edyth_1"
+name = "Glen Edyth Place"
+start = "Glen Edyth Drive"
+end = "Glen Edyth Drive"
+start_at = [-1306.1, -2928.5]
+end_at = [-1258.1, -2989.0]
+curbs = [4.45, -4.45]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.75, 2.75]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "rathnelly"
+name = "Rathnelly Avenue"
+start = "MacPherson Avenue"
+end = "Poplar Plains Crescent"
+start_at = [-841.6, -3200.4]
+end_at = [-929.7, -2923.0]
+curbs = [3.2, -3.2]
+sidewalks = [[3.36, 4.76], [-4.96, -3.36]]
+lanes = { middle = 0.0, width = 3.1, count = 2 }
+drive = [-1.55, 1.55]
+ride = [-1.5, 1.5]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "lynwood_1"
+name = "Lynwood Avenue"
+start = "Warren Road"
+end = "Poplar Plains Road"
+start_at = [-1294.8, -2407.3]
+end_at = [-1099.1, -2347.7]
+curbs = [3.67, -3.67]
+sidewalks = [[3.83, 5.68], [-4.94, -3.83]]
+lanes = { middle = 0.0, width = 3.57, count = 2 }
+drive = [-1.78, 1.78]
+ride = [-1.97, 1.97]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "walker_1"
+name = "Walker Avenue"
+start = "Alcorn Avenue"
+end = "Alcorn Avenue"
+start_at = [-541.4, -2701.6]
+end_at = [-516.3, -2778.1]
+curbs = [4.28, -4.28]
+sidewalks = [[4.44, 5.94], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "marlborough_1"
+name = "Marlborough Place"
+start = "MacPherson Avenue"
+end = "Marlborough Avenue"
+start_at = [-608.1, -3175.5]
+end_at = [-459.5, -3039.5]
+curbs = [2.23, -2.23]
+sidewalks = [[], [-3.51, -2.39]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.53, -0.53]
+numbers_grow = [-1, 0]
+speed_limit = 30
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "walmer_link_3"
+name = "Walmer Road"
+start = "Davenport Road"
+end = "Austin Terrace"
+path = [[628134.9, 4837212.5], [628137.7, 4837210.2], [628139.3, 4837217.8], [628103.9, 4837338.2], [628101.8, 4837357.7], [628103.7, 4837370.2]]
+curbs = [3.67, -3.67]
+sidewalks = [[12.6, 14.38], [-10.11, -8.17]]
+lanes = { middle = 0.0, width = 3.57, count = 2 }
+drive = [-1.78, -1.78]
+ride = [-1.97, -1.97]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Davenport Road", "Kendal Avenue"]
+one_way = true
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "hillsboro_2"
+name = "Hillsboro Avenue"
+start = "Davenport Road"
+end = "Belmont Street"
+start_at = [-283.7, -3450.1]
+end_at = [-183.7, -3406.0]
+curbs = [3.06, -3.06]
+sidewalks = [[12.89, 14.42], [-4.49, -3.22]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.36, -1.36]
+numbers_grow = [-1, 0]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "oaklands"
+name = "Oaklands Avenue"
+start = "Avenue Road"
+end = "Cottingham Street"
+start_at = [-717.8, -2861.6]
+end_at = [-546.3, -2938.7]
+curbs = [3.72, -3.72]
+sidewalks = [[3.88, 5.41], [-5.16, -3.88]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.02, 2.02]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "poplar_plains_2"
+name = "Poplar Plains Road"
+start = "Poplar Plains Crescent"
+end = "Clarendon Crescent"
+start_at = [-1049.9, -2970.6]
+end_at = [-985.1, -2693.5]
+curbs = [2.3, -4.1]
+sidewalks = [[2.46, 3.96], []]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.4, -2.4]
+numbers_grow = [0, 1]
+speed_limit = 30
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "gange"
+name = "Gange Avenue"
+start = "Cottingham Street"
+end = "Birch Avenue"
+start_at = [-306.3, -2873.2]
+end_at = [-307.8, -2800.3]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 5.95], [-6.07, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, -1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "macpherson_casa_loma_1"
+name = "MacPherson Avenue"
+start = "Poplar Plains Road"
+end = "Rathnelly Avenue"
+start_at = [-1035.6, -3260.1]
+end_at = [-841.6, -3200.4]
+curbs = [3.26, -3.26]
+sidewalks = [[3.42, 5.24], [-5.1, -3.42]]
+lanes = { middle = 0.0, width = 3.16, count = 2 }
+drive = [-1.58, 1.58]
+ride = [-1.56, 1.56]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "austin_terrace_link_2"
+name = "Austin Terrace"
+start = "Walmer Road"
+end = "Spadina Road"
+path = [[628103.6, 4837370.4], [628144.7, 4837388.8], [628255.5, 4837430.2], [628259.6, 4837433.3]]
+curbs = [3.74, -3.74]
+sidewalks = [[], [-5.22, -3.9]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.04, 2.04]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "balmoral_2"
+name = "Balmoral Avenue"
+start = "Poplar Plains Road"
+end = "Avenue Road"
+start_at = [-1050.0, -2497.5]
+end_at = [-864.5, -2438.2]
+curbs = [3.78, -3.78]
+sidewalks = [[3.94, 5.42], [-5.25, -3.94]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.08, 2.08]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "cottingham_3"
+name = "Cottingham Street"
+start = "Avenue Road"
+end = "Rathnelly Avenue"
+start_at = [-711.9, -2922.9]
+end_at = [-909.0, -2985.2]
+curbs = [3.28, -3.28]
+sidewalks = [[7.72, 9.26], [-9.33, -7.79]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.58, -1.58]
+numbers_grow = [-1, 0]
+speed_limit = 30
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "roden"
+name = "Roden Place"
+start = "McMurrich Street"
+end = "Sarah Street"
+start_at = [-22.5, -3459.0]
+end_at = [54.7, -3435.2]
+curbs = [3.38, -3.38]
+sidewalks = [[], [-4.65, -3.54]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.68, -1.68]
+numbers_grow = [1, 0]
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "ardwold_gate_1"
+name = "Ardwold Gate"
+start = "Spadina Road"
+end = "Spadina Road"
+via = [[-1503.3, -2874.9], [-1495.2, -2898.3], [-1465.6, -2888.5]]
+along = ["residential"]
+curbs = [2.92, -2.92]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.82, count = 2 }
+drive = [-1.41, 1.41]
+ride = [-1.46, 1.46]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "marlborough_2"
+name = "Marlborough Avenue"
+start = "Marlborough Place"
+end = "MacPherson Avenue"
+start_at = [-459.5, -3039.5]
+end_at = [-366.0, -3004.4]
+curbs = [2.79, -2.79]
+sidewalks = [[], [-4.4, -2.95]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.09, -1.09]
+numbers_grow = [1, 0]
+speed_limit = 30
+one_way = true
+margins = [75, 0]
+
+[[streets]]
+key = "edmund"
+name = "Edmund Avenue"
+start = "Clarendon Crescent"
+end = "Avenue Road"
+start_at = [-985.1, -2693.5]
+end_at = [-801.1, -2636.5]
+curbs = [4.28, -4.28]
+sidewalks = [[4.44, 5.96], [-5.69, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "sidney"
+name = "Sidney Street"
+start = "Cottingham Street"
+end = "Marlborough Place"
+start_at = [-606.3, -2948.3]
+end_at = [-570.4, -3060.8]
+curbs = [3.73, -3.73]
+sidewalks = [[3.89, 5.41], [-5.28, -3.89]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.03, 2.03]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "cottingham_1"
+name = "Cottingham Road"
+start = "Poplar Plains Road"
+end = "Davenport Road"
+start_at = [-1059.5, -3133.9]
+end_at = [-1234.7, -3160.1]
+curbs = [4.4, -4.4]
+sidewalks = [[4.56, 6.32], [-6.77, -4.56]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.7, 2.7]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "benvenuto"
+name = "Benvenuto Place"
+start = "Edmund Avenue"
+end = "Edmund Avenue"
+start_at = [-857.2, -2654.4]
+end_at = [-838.2, -2715.5]
+curbs = [5.45, -5.45]
+sidewalks = [[5.61, 6.79], [-7.04, -5.61]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.75, 3.75]
+numbers_grow = [0, -1]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "cottingham_2"
+name = "Cottingham Street"
+start = "Poplar Plains Road"
+end = "Rathnelly Avenue"
+start_at = [-1052.7, -3070.1]
+end_at = [-897.2, -3023.1]
+curbs = [3.19, -3.19]
+sidewalks = [[3.35, 4.81], [-4.52, -3.35]]
+lanes = { middle = 0.0, width = 3.09, count = 2 }
+drive = [-1.54, 1.54]
+ride = [-1.49, 1.49]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "north_view_terrace"
+name = "North View Terrace"
+start = "Davenport Road"
+end = "Hillsboro Avenue"
+start_at = [-340.6, -3400.5]
+end_at = [-293.0, -3436.8]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "edmund_gate"
+name = "Edmund Gate"
+start = "Edmund Avenue"
+end = "Poplar Plains Road"
+start_at = [-953.1, -2683.7]
+end_at = [-928.9, -2767.7]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "casa_loma_path"
+name = "Path"
+start = "Ardwold Gate"
+end = "Boulton Drive"
+via = [[-1395.8, -2802.2], [-1115.4, -2887.8]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+margins = [0, 40]

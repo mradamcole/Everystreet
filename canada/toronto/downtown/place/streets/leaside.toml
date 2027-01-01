@@ -1,0 +1,2701 @@
+# From Bayview Avenue to the Don Valley Parkway, south of Eglinton Avenue: Leaside, Thorncliffe Park and Flemingdon Park.
+# Named in "street_files" of place.toml, whose streets come first. places/README.md explains every field.
+# Widths, sidewalks and lanes were measured on the outlines of the City (pipeline/measure_streets.py) or, for trails and drives, taken from the map. Main streets come first, as those that come first own the ground; trails come last.
+
+# From curb to curb, in metres; of a street in several widths, the one in the middle.
+[road_widths_m]
+"Don Mills Road" = 11.5
+"Laird Drive" = 15.0
+"Overlea Boulevard" = 7.4
+"Donegall Drive" = 7.5
+"Hanna Road" = 8.6
+"St. Cuthberts Road" = 8.7
+"Airdrie Road" = 8.6
+"St Dennis Drive" = 14.1
+"Ferrand Drive" = 10.2
+"Gateway Boulevard" = 7.0
+"Grenoble Drive" = 10.0
+"Beth Nealson Drive" = 9.1
+"Commercial Road" = 9.1
+"Thorncliffe Park Drive" = 14.5
+"Kenrae Road" = 8.7
+"Vanderhoof Avenue" = 8.6
+"Leaside Park Drive" = 9.2
+"Village Station Road" = 9.0
+"Leacrest Road" = 8.7
+"Pat Moore Drive" = 7.4
+"Pottery Road" = 6.0
+"Fleming Crescent" = 8.4
+"Heather Road" = 8.6
+"Spanbridge Road" = 8.6
+"Deauville Lane" = 12.2
+"Wicksteed Avenue" = 8.7
+"Thomas Elgie Drive" = 7.9
+"Industrial Street" = 9.1
+"Heath Road" = 8.7
+"Milepost Place" = 11.0
+"Mallory Crescent" = 9.2
+"Canvarco Road" = 8.5
+"Leadale Avenue" = 8.6
+"Bessborough Drive" = 8.6
+"Windom Road" = 8.6
+"Grandstand Place" = 8.9
+"Banigan Drive" = 9.3
+"Esandar Drive" = 9.0
+"Southvale Drive" = 11.1
+"Rumsey Road" = 8.5
+"Parkhurst Boulevard" = 8.7
+"McRae Drive" = 8.7
+"Sutherland Drive" = 8.6
+"Seton Park Road" = 8.6
+"Redway Road" = 8.5
+"William Morgan Drive" = 9.2
+"Research Road" = 9.3
+"Malcolm Road" = 8.7
+"Parklea Drive" = 8.6
+"Vendome Place" = 7.1
+"Rochefort Drive" = 13.2
+"Crandall Road" = 8.6
+"Aerodrome Crescent" = 8.0
+"Cameron Crescent" = 8.5
+"Berney Crescent" = 8.7
+"Dufresne Court" = 7.0
+"Randolph Road" = 8.5
+"Brentcliffe Road" = 12.2
+"Copeland Street" = 8.6
+"Southlea Avenue" = 8.6
+"MacNaughton Road" = 8.6
+"Wilket Creek Road" = 8.7
+"Brian Peck Crescent" = 8.0
+"Rolph Road" = 7.5
+"Vaughan Street" = 15.1
+"Rolland Road" = 8.7
+"Clarke Street" = 9.1
+"Astor Avenue" = 8.6
+"Rutherglen Road" = 8.8
+"Glassworks Drive" = 8.5
+"Stickney Avenue" = 8.7
+"Sharron Drive" = 8.6
+"Lea Avenue" = 8.8
+"Field Avenue" = 8.6
+"Crofton Road" = 8.6
+
+
+[[streets]]
+key = "don_mills_2"
+name = "Don Mills Road"
+start = "Eglinton Avenue East"
+end = "Gateway Boulevard"
+via = [[4023.9, 1663.6], [4233.1, 1023.8]]
+along = ["secondary"]
+curbs = [6.48, -6.48]
+sidewalks = [[], [-10.53, -9.01]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.78, -4.78]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "laird_1"
+name = "Laird Drive"
+start = "Eglinton Avenue East"
+end = "McRae Drive"
+start_at = [1958.9, 864.6]
+end_at = [2079.6, 477.0]
+curbs = [8.78, -8.78]
+sidewalks = [[11.65, 13.3], [-11.61, -10.05]]
+lanes = { middle = 0.0, width = 2.88, count = 6 }
+drive = [-1.8, 1.8]
+ride = [-7.08, 7.08]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["McRae Drive", "Wicksteed Avenue"]
+margins = [75, 0]
+
+[[streets]]
+key = "don_mills_8"
+name = "Don Mills Road"
+start = "Lower Don River Trail"
+end = "Don Valley Parkway"
+start_at = [4394.5, -259.8]
+end_at = [4166.6, -586.0]
+curbs = [9.4, -9.4]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-7.7, 7.7]
+numbers_grow = [0, -1]
+speed_limit = 50
+is_main = true
+margins = [0, 75]
+gardens = false
+
+[[streets]]
+key = "don_mills_6"
+name = "Don Mills Road"
+start = "Lower Don River Trail"
+end = "Don Mills Underpass"
+start_at = [4454.1, 387.6]
+end_at = [4463.7, 27.6]
+curbs = [7.41, -7.41]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.71, 5.71]
+numbers_grow = [0, -1]
+speed_limit = 50
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "overlea_3"
+name = "Overlea Boulevard"
+start = "Thorncliffe Park Drive"
+end = "Leaside Park Drive"
+start_at = [3672.9, 236.8]
+end_at = [3030.1, -247.8]
+curbs = [3.72, -3.72]
+sidewalks = [[], [-8.46, -6.85]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.02, -2.02]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Thorncliffe Park Drive", "Thorncliffe Park Drive", "Leaside Park Drive"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "overlea_7"
+name = "Overlea Boulevard"
+start = "Catalyst"
+end = "Don Trail"
+start_at = [4015.4, 346.5]
+end_at = [4169.2, 405.2]
+curbs = [7.28, -7.28]
+sidewalks = [[7.69, 9.68], [-9.72, -7.44]]
+lanes = { middle = 0.0, width = 3.54, count = 4 }
+drive = [-1.77, 1.77]
+ride = [-5.58, 5.58]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "millwood_leaside_7"
+name = "Millwood Road"
+start = "Redway Road"
+end = "Crothers Woods Trail"
+start_at = [2521.0, -420.0]
+end_at = [2789.6, -395.7]
+curbs = [8.02, -8.02]
+sidewalks = [[8.18, 9.87], [-10.36, -8.18]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.32, 6.32]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Redway Road", "Village Station Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "laird_7"
+name = "Laird Drive"
+start = "Lea Avenue"
+end = "Millwood Road"
+start_at = [2223.5, 19.6]
+end_at = [2318.5, -279.0]
+curbs = [7.49, -7.49]
+sidewalks = [[8.95, 10.46], [-9.8, -8.29]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.79, 5.79]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Esandar Drive", "Millwood Road"]
+margins = [0, 75]
+
+[[streets]]
+key = "don_mills_1"
+name = "Don Mills Road"
+start = "Rochefort Drive"
+end = "Eglinton Avenue East"
+via = [[4114.6, 1406.6], [4037.1, 1669.6]]
+along = ["secondary"]
+curbs = [5.75, -5.75]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.05, -4.05]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+is_centred = false
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "don_mills_4"
+name = "Don Mills Road"
+start = "Gateway Boulevard"
+end = "Lower Don River Trail"
+via = [[4233.1, 1023.8], [4454.1, 387.6]]
+along = ["secondary"]
+curbs = [4.96, -4.96]
+sidewalks = [[], [-7.12, -5.64]]
+lanes = { middle = 0.0, width = 3.21, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.26, -3.26]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Overlea Boulevard"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "don_mills_7"
+name = "Don Mills Road"
+start = "Don Mills Underpass"
+end = "Lower Don River Trail"
+start_at = [4461.8, 10.6]
+end_at = [4401.6, -249.2]
+curbs = [9.37, -9.37]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-7.67, 7.67]
+numbers_grow = [0, -1]
+speed_limit = 50
+is_main = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "overlea_4"
+name = "Overlea Boulevard"
+start = "Thorncliffe Park Drive"
+end = "William Morgan Drive"
+start_at = [3185.3, -61.0]
+end_at = [3857.2, 284.8]
+curbs = [3.7, -3.7]
+sidewalks = [[], [-7.08, -5.56]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.0, -2.0]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Thorncliffe Park Drive", "Thorncliffe Park Drive", "William Morgan Drive"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "overlea_1"
+name = "Overlea Boulevard"
+start = "Leaside Park Drive"
+end = "Millwood Road"
+start_at = [3030.1, -247.8]
+end_at = [2935.0, -416.0]
+curbs = [5.47, -5.47]
+sidewalks = [[], [-10.15, -8.7]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.77, -3.77]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Leaside Park Drive", "Millwood Road", "Millwood Road"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "millwood_leaside_5"
+name = "Millwood Road"
+start = "Laird Drive"
+end = "Redway Road"
+via = [[2362.3, -337.5], [2487.8, -419.2], [2521.0, -420.0]]
+along = ["secondary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Redway Road", "Village Station Road"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "laird_4"
+name = "Laird Drive"
+start = "Industrial Street"
+end = "Commercial Road"
+start_at = [2191.0, 116.1]
+end_at = [2108.8, 381.1]
+curbs = [7.44, -7.44]
+sidewalks = [[8.32, 9.77], [-10.41, -8.78]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.74, 5.74]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "don_mills_5"
+name = "Don Mills Road"
+start = "Lower Don River Trail"
+end = "Gateway Boulevard"
+via = [[4454.1, 387.6], [4251.3, 1009.4]]
+along = ["secondary"]
+curbs = [5.01, -5.01]
+sidewalks = [[], [-8.08, -6.53]]
+lanes = { middle = 0.0, width = 3.24, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.31, -3.31]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Gateway Boulevard", "Overlea Boulevard", "Gateway Boulevard"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "overlea_2"
+name = "Overlea Boulevard"
+start = "Millwood Road"
+end = "Thorncliffe Park Drive"
+start_at = [2949.7, -422.4]
+end_at = [3185.3, -61.0]
+curbs = [3.68, -3.68]
+sidewalks = [[], [-8.38, -6.87]]
+lanes = { middle = 0.0, width = 3.58, count = 2 }
+drive = [-1.79, -1.79]
+ride = [-1.98, -1.98]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Millwood Road", "Millwood Road", "Leaside Park Drive", "Thorncliffe Park Drive"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "overlea_5"
+name = "Overlea Boulevard"
+start = "Catalyst"
+end = "Thorncliffe Park Drive"
+start_at = [4015.4, 346.5]
+end_at = [3672.9, 236.8]
+curbs = [3.71, -3.71]
+sidewalks = [[], [-8.53, -6.87]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.01, -2.01]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["William Morgan Drive", "Thorncliffe Park Drive"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "millwood_leaside_6"
+name = "Millwood Road"
+start = "Redway Road"
+end = "Laird Drive"
+via = [[2521.0, -420.0], [2362.3, -337.5]]
+along = ["secondary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Redway Road", "Village Station Road"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "laird_3"
+name = "Laird Drive"
+start = "Commercial Road"
+end = "McRae Drive"
+via = [[2108.8, 381.1], [2091.9, 456.0], [2079.6, 477.0]]
+along = ["secondary"]
+curbs = [3.61, -3.61]
+sidewalks = [[14.58, 16.08], [-7.24, -3.77]]
+lanes = { middle = 0.0, width = 3.51, count = 2 }
+drive = [-1.75, -1.75]
+ride = [-1.91, -1.91]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "laird_5"
+name = "Laird Drive"
+start = "Industrial Street"
+end = "Lea Avenue"
+via = [[2191.0, 116.1], [2210.7, 39.8], [2223.5, 19.6]]
+along = ["secondary"]
+curbs = [8.37, -8.37]
+sidewalks = [[8.53, 10.05], [-10.7, -9.36]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, -1.8]
+ride = [-6.67, -6.67]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "don_mills_3"
+name = "Don Mills Road"
+start = "Gateway Boulevard"
+end = "Rochefort Drive"
+via = [[4251.3, 1009.4], [4114.6, 1406.6]]
+along = ["secondary"]
+curbs = [5.11, -5.11]
+sidewalks = [[], [-9.39, -7.85]]
+lanes = { middle = 0.0, width = 3.31, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.41, -3.41]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Gateway Boulevard", "St Dennis Drive"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "overlea_6"
+name = "Overlea Boulevard"
+start = "William Morgan Drive"
+end = "Catalyst"
+path = [[633634.1, 4840773.5], [633643.9, 4840775.9], [633653.6, 4840778.5], [633672.5, 4840785.1], [633691.2, 4840792.1], [633709.7, 4840799.6], [633728.1, 4840807.6], [633746.5, 4840815.6], [633764.9, 4840823.4], [633782.9, 4840832.2], [633791.7, 4840836.6]]  # the middle of the southern roadway: the map has its line on the edge of the median
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["William Morgan Drive"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "millwood_leaside_11"
+name = "Millwood Road"
+start = "Podium Climb"
+end = "Overlea Boulevard"
+start_at = [3069.4, -524.8]
+end_at = [2940.3, -401.4]
+curbs = [5.75, -5.75]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.05, -4.05]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Overlea Boulevard", "Overlea Boulevard"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "millwood_leaside_4"
+name = "Millwood Road"
+start = "Laird Drive"
+end = "Laird Drive"
+start_at = [2318.5, -279.0]
+end_at = [2362.3, -337.5]
+curbs = [8.22, -8.22]
+sidewalks = [[8.38, 9.93], [-9.97, -8.38]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.52, 6.52]
+numbers_grow = [0, -1]
+speed_limit = 50
+is_main = true
+signals_at = ["Laird Drive"]
+margins = [0, 0]
+
+[[streets]]
+key = "overlea_9"
+name = "Overlea Boulevard"
+start = "Don Mills Road"
+end = "Bunny Run"
+start_at = [4416.2, 529.5]
+end_at = [4278.0, 447.0]
+curbs = [3.66, -3.66]
+sidewalks = [[17.47, 19.81], [-5.92, -4.61]]
+lanes = { middle = 0.0, width = 3.56, count = 2 }
+drive = [-1.78, -1.78]
+ride = [-1.96, -1.96]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Don Mills Road", "Gateway Boulevard"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "laird_2"
+name = "Laird Drive"
+start = "McRae Drive"
+end = "Commercial Road"
+via = [[2079.6, 477.0], [2108.8, 381.1]]
+along = ["secondary"]
+curbs = [3.59, -3.59]
+sidewalks = [[13.78, 17.42], [-6.02, -4.52]]
+lanes = { middle = 0.0, width = 3.49, count = 2 }
+drive = [-1.75, -1.75]
+ride = [-1.89, -1.89]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "laird_6"
+name = "Laird Drive"
+start = "Lea Avenue"
+end = "Industrial Street"
+via = [[2223.5, 19.6], [2191.0, 116.1]]
+along = ["secondary"]
+curbs = [8.39, -8.39]
+sidewalks = [[9.29, 10.72], [-10.2, -8.55]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, -1.8]
+ride = [-6.69, -6.69]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "millwood_leaside_9"
+name = "Millwood Road"
+start = "Crothers Woods Trail"
+end = "Overlea Boulevard"
+start_at = [2789.6, -395.7]
+end_at = [2949.7, -422.4]
+curbs = [7.73, -7.73]
+sidewalks = [[17.95, 19.84], []]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-6.03, -6.03]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Overlea Boulevard", "Overlea Boulevard"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "overlea_10"
+name = "Overlea Boulevard"
+start = "Bunny Run"
+end = "Don Mills Road"
+start_at = [4278.0, 447.0]
+end_at = [4418.6, 520.8]
+curbs = [6.21, -6.21]
+sidewalks = [[15.91, 17.31], [-8.57, -6.37]]
+lanes = { middle = 0.0, width = 3.01, count = 4 }
+drive = [-1.5, -1.5]
+ride = [-4.51, -4.51]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Don Mills Road", "Gateway Boulevard"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "overlea_8"
+name = "Overlea Boulevard"
+start = "Don Trail"
+end = "Bunny Run"
+start_at = [4180.4, 409.5]
+end_at = [4278.0, 447.0]
+curbs = [7.3, -7.3]
+sidewalks = [[7.67, 9.45], [-9.53, -7.46]]
+lanes = { middle = 0.0, width = 3.55, count = 4 }
+drive = [-1.78, 1.78]
+ride = [-5.6, 5.6]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "millwood_leaside_10"
+name = "Millwood Road"
+start = "Overlea Boulevard"
+end = "Podium Climb"
+start_at = [2949.7, -422.4]
+end_at = [3059.4, -529.6]
+curbs = [5.75, -5.75]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.05, -4.05]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Overlea Boulevard"]
+is_centred = false
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "millwood_leaside_8"
+name = "Millwood Road"
+start = "Overlea Boulevard"
+end = "Crothers Woods Trail"
+start_at = [2940.3, -401.4]
+end_at = [2789.6, -395.7]
+curbs = [5.51, -5.51]
+sidewalks = [[], [-7.29, -5.67]]
+lanes = { middle = 0.0, width = 3.57, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.81, -3.81]
+numbers_grow = [-1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Overlea Boulevard"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "donegall"
+name = "Donegall Drive"
+start = "Fleming Crescent"
+end = "Millwood Road"
+start_at = [1104.7, 448.2]
+end_at = [1282.8, -149.4]
+curbs = [3.74, -3.74]
+sidewalks = [[3.9, 5.29], [-5.27, -3.9]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.04, 2.04]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "hanna_leaside_1"
+name = "Hanna Road"
+start = "Eglinton Avenue East"
+end = "Millwood Road"
+start_at = [1378.1, 688.0]
+end_at = [1573.4, -96.6]
+curbs = [4.3, -4.3]
+sidewalks = [[5.0, 6.28], [-6.54, -5.02]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "st_cuthberts"
+name = "St. Cuthberts Road"
+start = "Bessborough Drive"
+end = "Bayview Avenue"
+start_at = [1530.4, -332.8]
+end_at = [1263.4, -418.8]
+curbs = [4.36, -4.36]
+sidewalks = [[5.1, 6.32], [-6.49, -5.12]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.66, 2.66]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "airdrie_2"
+name = "Airdrie Road"
+start = "Millwood Road"
+end = "Bayview Avenue"
+start_at = [1918.6, -189.5]
+end_at = [1346.3, -696.6]
+curbs = [4.28, -4.28]
+sidewalks = [[4.44, 5.8], [-5.81, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "st_dennis"
+name = "St Dennis Drive"
+start = "Don Mills Road"
+end = "Don Valley Parkway"
+start_at = [4169.9, 1247.4]
+end_at = [4886.7, 1542.4]
+curbs = [7.06, -7.06]
+sidewalks = [[8.19, 9.73], [-9.6, -8.01]]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.72, 1.72]
+ride = [-5.36, 5.36]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Don Mills Road", "Deauville Lane"]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "ferrand_2"
+name = "Ferrand Drive"
+start = "Eglinton Avenue East"
+end = "Windom Road"
+start_at = [4286.9, 1752.5]
+end_at = [4513.5, 1786.5]
+curbs = [3.0, -4.2]
+sidewalks = [[], [-9.4, -7.9]]
+lanes = { middle = -0.6, width = 3.4, count = 1 }
+drive = [-0.6, -0.6]
+ride = [-3.2, -3.2]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "gateway_1"
+name = "Gateway Boulevard"
+start = "Don Mills Road"
+end = "Grenoble Drive"
+start_at = [4251.3, 1009.4]
+end_at = [4419.4, 1062.5]
+curbs = [3.4, -5.9]
+sidewalks = [[], [-10.0, -8.5]]
+lanes = { middle = 0.05, width = 3.3, count = 2 }
+drive = [-1.6, -1.6]
+ride = [-4.9, -4.9]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Don Mills Road", "Grenoble Drive"]
+is_centred = false
+one_way = true
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "grenoble_4"
+name = "Grenoble Drive"
+start = "Vendome Place"
+end = "Gateway Boulevard"
+start_at = [4906.2, 1156.8]
+end_at = [4741.8, 755.4]
+curbs = [5.02, -5.02]
+sidewalks = [[8.26, 9.91], [-9.7, -7.76]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.32, 3.32]
+numbers_grow = [0, -1]
+speed_limit = 50
+signals_at = ["Gateway Boulevard"]
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "beth_nealson"
+name = "Beth Nealson Drive"
+start = "Wicksteed Avenue"
+end = "Wicksteed Avenue"
+start_at = [3462.2, 777.3]
+end_at = [3430.9, 878.4]
+curbs = [4.54, -4.54]
+sidewalks = [[], [-6.14, -4.7]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.84, 2.84]
+numbers_grow = [0, 1]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "gateway_6"
+name = "Gateway Boulevard"
+start = "Don Mills Road"
+end = "Don Mills Road"
+start_at = [4418.6, 520.8]
+end_at = [4488.9, 548.6]
+curbs = [3.56, -3.56]
+sidewalks = [[16.71, 18.42], [-10.53, -8.95]]
+lanes = { middle = 0.0, width = 3.46, count = 2 }
+drive = [-1.73, -1.73]
+ride = [-1.86, -1.86]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Don Mills Road", "Overlea Boulevard"]
+one_way = true
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "commercial"
+name = "Commercial Road"
+start = "Laird Drive"
+end = "Copeland Street"
+start_at = [2129.5, 316.4]
+end_at = [2892.1, 558.2]
+curbs = [4.55, -4.55]
+sidewalks = [[4.71, 6.3], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.85, 2.85]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "thorncliffe_park_4"
+name = "Thorncliffe Park Drive"
+start = "Overlea Boulevard"
+end = "The Ridge"
+start_at = [3185.3, -61.0]
+end_at = [3748.5, -357.8]
+curbs = [7.36, -7.36]
+sidewalks = [[10.82, 12.37], [-12.57, -11.03]]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-5.66, 5.66]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Overlea Boulevard"]
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "kenrae"
+name = "Kenrae Road"
+start = "Randolph Road"
+end = "Laird Drive"
+start_at = [2125.0, -61.4]
+end_at = [2271.5, -140.2]
+curbs = [4.33, -4.33]
+sidewalks = [[7.32, 8.55], [-7.17, -5.84]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "vanderhoof_2"
+name = "Vanderhoof Avenue"
+start = "Brentcliffe Road"
+end = "Leslie Street"
+start_at = [2417.4, 799.0]
+end_at = [3054.3, 925.6]
+curbs = [5.0, -5.0]
+sidewalks = [[7.48, 9.08], [-9.86, -8.29]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.3, 3.3]
+numbers_grow = [1, 0]
+speed_limit = 30
+signals_at = ["Brentcliffe Road"]
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "leaside_park"
+name = "Leaside Park Drive"
+start = "Overlea Boulevard"
+end = "Overlea Boulevard"
+start_at = [3030.1, -247.8]
+end_at = [3126.2, -307.7]
+curbs = [4.62, -4.62]
+sidewalks = [[], [-8.99, -7.41]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.92, 2.92]
+numbers_grow = [1, 0]
+signals_at = ["Overlea Boulevard", "Overlea Boulevard"]
+margins = [75, 75]
+
+[[streets]]
+key = "village_station"
+name = "Village Station Road"
+start = "Millwood Road"
+end = "Banigan Drive"
+start_at = [2521.0, -420.0]
+end_at = [2771.6, 1.3]
+curbs = [4.52, -4.52]
+sidewalks = [[4.68, 6.31], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.82, 2.82]
+numbers_grow = [0, 1]
+signals_at = ["Millwood Road", "Redway Road"]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "leacrest"
+name = "Leacrest Road"
+start = "Mallory Crescent"
+end = "Hanna Road"
+start_at = [1661.1, -1039.2]
+end_at = [2202.9, -573.4]
+curbs = [4.37, -4.37]
+sidewalks = [[5.52, 6.95], [-6.51, -5.11]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.67, 2.67]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "pat_moore"
+name = "Pat Moore Drive"
+start = "Village Station Road"
+end = "Thorncliffe Park Drive"
+start_at = [3209.8, 317.7]
+end_at = [3605.7, 424.4]
+curbs = [3.7, -3.7]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.0, 2.0]
+numbers_grow = [1, 0]
+is_main = true
+margins = [75, 75]
+gardens = false
+
+[[streets]]
+key = "pottery_4"
+name = "Pottery Road"
+start = "Bayview Avenue"
+end = "Bayview Multi-Use Trail"
+start_at = [2120.3, -1969.0]
+end_at = [2194.3, -1877.0]
+curbs = [6.25, -6.25]
+sidewalks = [[6.41, 8.51], []]
+lanes = { middle = 0.0, width = 3.03, count = 4 }
+drive = [-1.51, 1.51]
+ride = [-4.55, 4.55]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "fleming"
+name = "Fleming Crescent"
+start = "Bayview Avenue"
+end = "Donegall Drive"
+start_at = [1102.6, 117.6]
+end_at = [1104.7, 448.2]
+curbs = [4.2, -4.2]
+sidewalks = [[], [-6.46, -4.69]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.5, 2.5]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "hanna_leaside_2"
+name = "Hanna Road"
+start = "Millwood Road"
+end = "Leacrest Road"
+start_at = [1573.4, -96.6]
+end_at = [2155.2, -628.8]
+curbs = [4.29, -4.29]
+sidewalks = [[4.77, 6.21], [-6.34, -5.02]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "heather"
+name = "Heather Road"
+start = "McRae Drive"
+end = "Airdrie Road"
+start_at = [1440.7, -447.6]
+end_at = [1439.5, -668.3]
+curbs = [4.31, -4.31]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "spanbridge"
+name = "Spanbridge Road"
+start = "Grenoble Drive"
+end = "Don Valley Parkway"
+start_at = [5009.7, 872.0]
+end_at = [5154.0, 817.6]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 6.25], [-5.31, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "deauville"
+name = "Deauville Lane"
+start = "Ferrand Drive"
+end = "Grenoble Drive"
+start_at = [4587.1, 1573.1]
+end_at = [4721.4, 1261.8]
+curbs = [6.1, -6.1]
+sidewalks = [[8.13, 9.77], [-9.6, -8.06]]
+lanes = { middle = 0.0, width = 3.2, count = 2 }
+drive = [-1.47, 1.47]
+ride = [-4.4, 4.4]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["St Dennis Drive"]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "wicksteed_3"
+name = "Wicksteed Avenue"
+start = "Party Atmosphere"
+end = "Leslie Street"
+start_at = [3558.9, 919.1]
+end_at = [3098.8, 810.5]
+curbs = [4.36, -4.36]
+sidewalks = [[4.52, 5.61], [-5.93, -4.52]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.66, 2.66]
+numbers_grow = [1, 0]
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "gateway_3"
+name = "Gateway Boulevard"
+start = "Grenoble Drive"
+end = "Don Mills Road"
+start_at = [4662.2, 869.1]
+end_at = [4251.3, 1009.4]
+curbs = [3.48, -3.48]
+sidewalks = [[18.4, 19.85], [-5.95, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.78, -1.78]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Grenoble Drive", "Don Mills Road"]
+one_way = true
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "ferrand_1"
+name = "Ferrand Drive"
+start = "Rochefort Drive"
+end = "Eglinton Avenue East"
+start_at = [4345.4, 1487.6]
+end_at = [4286.9, 1752.5]
+curbs = [5.1, -5.1]
+sidewalks = [[7.24, 8.8], [-9.97, -8.53]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.4, 3.4]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "thomas_elgie"
+name = "Thomas Elgie Drive"
+start = "Vanderhoof Avenue"
+end = "Aerodrome Crescent"
+start_at = [2647.7, 871.8]
+end_at = [2612.9, 1000.7]
+curbs = [3.96, -3.96]
+sidewalks = [[5.73, 7.28], [-7.14, -5.66]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.26, 2.26]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "thorncliffe_park_2"
+name = "Thorncliffe Park Drive"
+start = "Banigan Drive"
+end = "Overlea Boulevard"
+start_at = [3030.6, 52.6]
+end_at = [3185.3, -61.0]
+curbs = [4.65, -4.65]
+sidewalks = [[8.4, 9.9], [-7.66, -5.83]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.95, 2.95]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Overlea Boulevard", "Overlea Boulevard"]
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "thorncliffe_park_3"
+name = "Thorncliffe Park Drive"
+start = "The Ridge"
+end = "Overlea Boulevard"
+start_at = [3748.5, -357.8]
+end_at = [3672.9, 236.8]
+curbs = [7.25, -7.25]
+sidewalks = [[10.89, 12.28], [-12.58, -11.1]]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.76, 1.76]
+ride = [-5.55, 5.55]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Overlea Boulevard", "Overlea Boulevard"]
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "industrial"
+name = "Industrial Street"
+start = "Laird Drive"
+end = "Commercial Road"
+start_at = [2173.0, 175.7]
+end_at = [2762.9, 511.2]
+curbs = [4.56, -4.56]
+sidewalks = [[4.72, 6.14], [-6.8, -4.72]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.86, 2.86]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "pottery_3"
+name = "Pottery Road"
+start = "Lower Don Recreation Trail"
+end = "Bayview Multi-Use Trail"
+via = [[2237.2, -1929.8], [2194.3, -1877.0]]
+along = ["tertiary"]
+curbs = [2.52, -2.52]
+sidewalks = [[], [-4.44, -2.68]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.82, -0.82]
+numbers_grow = [0, 1]
+speed_limit = 40
+one_way = true
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "vanderhoof_1"
+name = "Vanderhoof Avenue"
+start = "Rumsey Road"
+end = "Brentcliffe Road"
+start_at = [1630.4, 552.4]
+end_at = [2417.4, 799.0]
+curbs = [4.3, -4.3]
+sidewalks = [[6.38, 7.91], [-7.6, -6.11]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+speed_limit = 30
+signals_at = ["Brentcliffe Road"]
+margins = [75, 0]
+
+[[streets]]
+key = "heath"
+name = "Heath Road"
+start = "Airdrie Road"
+end = "Rumsey Road"
+start_at = [1895.9, 42.1]
+end_at = [1801.0, 9.8]
+curbs = [4.37, -4.37]
+sidewalks = [[4.53, 5.67], [-5.82, -4.53]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.67, 2.67]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "milepost_2"
+name = "Milepost Place"
+start = "Grandstand Place"
+end = "Thorncliffe Park Drive"
+start_at = [3442.5, -249.2]
+end_at = [3353.0, -319.8]
+curbs = [5.5, -5.5]
+sidewalks = [[7.76, 9.25], [-9.1, -7.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.8, 3.8]
+numbers_grow = [-1, 0]
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "mallory_1"
+name = "Mallory Crescent"
+start = "Bessborough Drive"
+end = "Moore Avenue"
+via = [[1624.5, -955.2], [1803.8, -1165.0], [1789.3, -904.5]]
+along = ["residential"]
+curbs = [4.59, -4.59]
+sidewalks = [[4.75, 6.04], [-6.0, -4.75]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.89, 2.89]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "canvarco"
+name = "Canvarco Road"
+start = "Laird Drive"
+end = "Esandar Drive"
+start_at = [2293.6, -214.2]
+end_at = [2571.1, -44.5]
+curbs = [4.27, -4.27]
+sidewalks = [[5.69, 7.18], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "gateway_5"
+name = "Gateway Boulevard"
+start = "Don Mills Road"
+end = "Don Mills Road"
+start_at = [4488.9, 548.6]
+end_at = [4416.2, 529.5]
+curbs = [5.1, -5.1]
+sidewalks = [[], [-8.28, -6.57]]
+lanes = { middle = 0.0, width = 3.3, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.4, -3.4]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Don Mills Road", "Overlea Boulevard"]
+one_way = true
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "leadale"
+name = "Leadale Avenue"
+start = "Bayview Avenue"
+end = "Sutherland Drive"
+start_at = [1492.6, -859.9]
+end_at = [1463.7, -762.2]
+curbs = [4.31, -4.31]
+sidewalks = [[5.09, 6.38], [-6.39, -5.11]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "bessborough_1"
+name = "Bessborough Drive"
+start = "Parkhurst Boulevard"
+end = "Millwood Road"
+start_at = [1444.2, 449.5]
+end_at = [1463.3, -103.5]
+curbs = [4.34, -4.34]
+sidewalks = [[10.82, 12.29], [-11.87, -10.38]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "grenoble_2"
+name = "Grenoble Drive"
+start = "Gateway Boulevard"
+end = "Deauville Lane"
+start_at = [4419.4, 1062.5]
+end_at = [4721.4, 1261.8]
+curbs = [6.23, -6.23]
+sidewalks = [[8.39, 9.87], [-9.77, -8.28]]
+lanes = { middle = 0.0, width = 3.02, count = 4 }
+drive = [-1.51, 1.51]
+ride = [-4.53, 4.53]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Gateway Boulevard", "Gateway Boulevard"]
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "windom"
+name = "Windom Road"
+start = "Ferrand Drive"
+end = "Ferrand Drive"
+start_at = [4513.5, 1786.5]
+end_at = [4279.8, 1681.3]
+curbs = [4.28, -4.28]
+sidewalks = [[6.76, 8.24], [-8.35, -6.89]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "wicksteed_2"
+name = "Wicksteed Avenue"
+start = "Leslie Street"
+end = "Brentcliffe Road"
+start_at = [3098.8, 810.5]
+end_at = [2465.3, 641.3]
+curbs = [4.32, -4.32]
+sidewalks = [[6.15, 7.75], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [1, 0]
+signals_at = ["Brentcliffe Road"]
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "gateway_4"
+name = "Gateway Boulevard"
+start = "Don Mills Road"
+end = "Grenoble Drive"
+start_at = [4488.9, 548.6]
+end_at = [4662.2, 869.1]
+curbs = [7.34, -7.34]
+sidewalks = [[11.78, 13.34], [-15.04, -13.21]]
+lanes = { middle = 0.0, width = 3.57, count = 4 }
+drive = [-1.79, 1.79]
+ride = [-5.64, 5.64]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Grenoble Drive"]
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "thorncliffe_park_1"
+name = "Thorncliffe Park Drive"
+start = "Overlea Boulevard"
+end = "Pat Moore Drive"
+start_at = [3672.9, 236.8]
+end_at = [3605.7, 424.4]
+curbs = [5.48, -5.48]
+sidewalks = [[6.58, 8.04], [-8.31, -6.79]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.78, 3.78]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Overlea Boulevard"]
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "grandstand"
+name = "Grandstand Place"
+start = "Thorncliffe Park Drive"
+end = "Milepost Place"
+start_at = [3509.8, -198.4]
+end_at = [3442.5, -249.2]
+curbs = [4.43, -4.43]
+sidewalks = [[7.03, 9.79], [-9.1, -7.7]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.73, 2.73]
+numbers_grow = [-1, 0]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "banigan"
+name = "Banigan Drive"
+start = "Overlea Boulevard"
+end = "Thorncliffe Park Drive"
+start_at = [2950.2, -92.3]
+end_at = [3045.8, 42.2]
+curbs = [4.63, -4.63]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.93, 2.93]
+numbers_grow = [0, 1]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "pottery_2"
+name = "Pottery Road"
+start = "Bayview Multi-Use Trail"
+end = "Lower Don Recreation Trail"
+via = [[2194.3, -1877.0], [2225.9, -1928.1]]
+along = ["tertiary"]
+curbs = [2.51, -2.51]
+sidewalks = [[11.43, 13.38], []]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.81, -0.81]
+numbers_grow = [0, -1]
+speed_limit = 40
+one_way = true
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "esandar"
+name = "Esandar Drive"
+start = "Industrial Street"
+end = "Laird Drive"
+start_at = [2583.9, 304.3]
+end_at = [2243.7, -46.8]
+curbs = [4.51, -4.51]
+sidewalks = [[5.93, 7.49], [-7.77, -6.11]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.81, 2.81]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Laird Drive"]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "southvale"
+name = "Southvale Drive"
+start = "Mallory Crescent"
+end = "Millwood Road"
+start_at = [1789.3, -904.5]
+end_at = [2240.0, -354.5]
+curbs = [5.53, -5.53]
+sidewalks = [[6.68, 8.1], [-8.1, -6.69]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.83, 3.83]
+numbers_grow = [0, -1]
+speed_limit = 30
+signals_at = ["Millwood Road"]
+margins = [75, 75]
+
+[[streets]]
+key = "rumsey_2"
+name = "Rumsey Road"
+start = "Bessborough Drive"
+end = "McRae Drive"
+start_at = [1575.1, -501.6]
+end_at = [1754.6, 150.9]
+curbs = [4.26, -4.26]
+sidewalks = [[4.42, 5.84], [-5.4, -4.42]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "leaside_path"
+name = "Path"
+start = "Village Station Road"
+end = "Village Station Road"
+via = [[2568.1, -311.4], [2554.4, -284.8], [2612.8, -213.5]]
+along = ["unclassified"]
+curbs = [3.5, -3.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.75, 1.75]
+ride = [-1.75, 1.75]
+numbers_grow = [0, 1]
+surface = "asphalt"
+is_main = true
+margins = [75, 75]
+gardens = false
+
+[[streets]]
+key = "frederick_todd"
+name = "Frederick Todd Way"
+start = "Eglinton Avenue East"
+end = "Eglinton Avenue East"
+start_at = [2245.6, 953.0]
+end_at = [2272.7, 862.3]
+curbs = [3.75, -3.75]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.88, 1.88]
+ride = [-1.88, 1.88]
+numbers_grow = [0, -1]
+surface = "asphalt"
+margins = [75, 75]
+
+[[streets]]
+key = "parkhurst_1"
+name = "Parkhurst Boulevard"
+start = "Bayview Avenue"
+end = "Hanna Road"
+start_at = [1044.0, 314.0]
+end_at = [1569.1, 423.5]
+curbs = [4.26, -4.26]
+sidewalks = [[4.42, 5.84], [-6.23, -4.57]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "mcrae_2"
+name = "McRae Drive"
+start = "Field Avenue"
+end = "Bayview Avenue"
+start_at = [1701.2, -8.7]
+end_at = [1299.5, -541.0]
+curbs = [4.35, -4.35]
+sidewalks = [[8.81, 10.15], [-9.17, -7.79]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.65, 2.65]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Millwood Road"]
+margins = [0, 75]
+
+[[streets]]
+key = "sutherland_1"
+name = "Sutherland Drive"
+start = "Eglinton Avenue East"
+end = "Stickney Avenue"
+start_at = [1762.7, 806.7]
+end_at = [1963.6, 163.6]
+curbs = [4.28, -4.28]
+sidewalks = [[4.44, 6.1], [-6.06, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "sutherland_3"
+name = "Sutherland Drive"
+start = "Hanna Road"
+end = "Bayview Avenue"
+start_at = [1917.4, -466.4]
+end_at = [1374.2, -789.6]
+curbs = [4.3, -4.3]
+sidewalks = [[4.84, 6.2], [-6.31, -5.01]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "moore_leaside"
+name = "Moore Avenue"
+start = "Bayview Avenue"
+end = "Mallory Crescent"
+start_at = [1495.0, -998.8]
+end_at = [1789.3, -904.5]
+curbs = [5.51, -5.51]
+sidewalks = [[5.67, 6.9], [-7.74, -6.33]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.81, 3.81]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "seton_park"
+name = "Seton Park Road"
+start = "Ferrand Drive"
+end = "Ferrand Drive"
+start_at = [4535.0, 1724.3]
+end_at = [4301.0, 1620.1]
+curbs = [4.3, -4.3]
+sidewalks = [[6.79, 8.27], [-8.44, -6.94]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "gateway_2"
+name = "Gateway Boulevard"
+start = "Grenoble Drive"
+end = "Grenoble Drive"
+via = [[4419.4, 1062.5], [4662.2, 869.1]]
+along = ["tertiary"]
+curbs = [3.52, -3.52]
+sidewalks = [[18.25, 19.52], [-5.84, -4.39]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.82, -1.82]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Grenoble Drive"]
+one_way = true
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "grenoble_1"
+name = "Grenoble Drive"
+start = "Deauville Lane"
+end = "Dufresne Court"
+start_at = [4721.4, 1261.8]
+end_at = [4782.7, 1131.7]
+curbs = [5.99, -5.99]
+sidewalks = [[8.37, 9.98], [-9.78, -8.1]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-4.29, 4.29]
+numbers_grow = [0, -1]
+speed_limit = 50
+margins = [0, 75]
+
+[[streets]]
+key = "milepost_1"
+name = "Milepost Place"
+start = "Thorncliffe Park Drive"
+end = "Thorncliffe Park Drive"
+via = [[3352.0, -329.0], [3345.9, -313.0], [3332.4, -320.0], [3352.0, -329.0]]
+along = ["residential"]
+curbs = [5.3, -5.8]
+sidewalks = [[], [-8.9, -7.3]]
+lanes = { middle = 0.0, width = 4.5, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.55, -0.55]
+numbers_grow = [0, 0]
+is_centred = false
+one_way = true
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "redway"
+name = "Redway Road"
+start = "Redway Water Treatment Service Road"
+end = "Millwood Road"
+start_at = [2364.9, -795.8]
+end_at = [2521.0, -420.0]
+curbs = [4.26, -4.26]
+sidewalks = [[5.7, 7.08], [-5.94, -4.42]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [0, 1]
+signals_at = ["Millwood Road", "Village Station Road"]
+is_main = true
+margins = [75, 75]
+gardens = false
+
+[[streets]]
+key = "william_morgan_2"
+name = "William Morgan Drive"
+start = "Overlea Boulevard"
+end = "Patriarch Bartholomew Way"
+start_at = [3762.9, 373.3]
+end_at = [3936.1, 427.5]
+curbs = [4.6, -4.6]
+sidewalks = [[7.59, 9.2], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.9, 2.9]
+numbers_grow = [1, 0]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "research"
+name = "Research Road"
+start = "Leslie Street"
+end = "Brentcliffe Road"
+start_at = [3069.1, 894.4]
+end_at = [2447.3, 701.3]
+curbs = [4.64, -4.64]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.94, 2.94]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "malcolm"
+name = "Malcolm Road"
+start = "Laird Drive"
+end = "Randolph Road"
+start_at = [2258.8, -255.5]
+end_at = [2124.5, -183.8]
+curbs = [4.33, -4.33]
+sidewalks = [[5.06, 6.5], [-6.32, -5.05]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "bessborough_2"
+name = "Bessborough Drive"
+start = "Millwood Road"
+end = "Sutherland Drive"
+start_at = [1463.3, -103.5]
+end_at = [1582.4, -716.4]
+curbs = [4.3, -4.3]
+sidewalks = [[9.18, 10.67], [-10.43, -8.96]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "parklea"
+name = "Parklea Drive"
+start = "Hanna Road"
+end = "Laird Drive"
+start_at = [1463.2, 606.7]
+end_at = [1987.0, 772.3]
+curbs = [4.28, -4.28]
+sidewalks = [[4.44, 5.88], [-5.92, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "sutherland_2"
+name = "Sutherland Drive"
+start = "Stickney Avenue"
+end = "Hanna Road"
+start_at = [1963.6, 163.6]
+end_at = [1917.4, -466.4]
+curbs = [4.36, -4.36]
+sidewalks = [[6.26, 7.84], [-7.51, -5.95]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.66, 2.66]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Millwood Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "vendome_1"
+name = "Vendome Place"
+start = "Grenoble Drive"
+end = "Grenoble Drive"
+via = [[4867.6, 1248.2], [4866.4, 1269.6], [4913.7, 1283.0], [4867.6, 1248.2]]
+along = ["residential"]
+curbs = [3.53, -3.53]
+sidewalks = [[4.29, 5.74], []]
+lanes = { middle = 0.0, width = 3.43, count = 2 }
+drive = [-1.71, 1.71]
+ride = [-1.83, 1.83]
+numbers_grow = [0, 0]
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "rochefort_1"
+name = "Rochefort Drive"
+start = "Don Mills Road"
+end = "Ferrand Drive"
+start_at = [4102.8, 1401.9]
+end_at = [4345.4, 1487.6]
+curbs = [7.13, -7.13]
+sidewalks = [[8.21, 9.74], [-9.59, -8.2]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-5.43, 5.43]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "wicksteed_1"
+name = "Wicksteed Avenue"
+start = "Brentcliffe Road"
+end = "Laird Drive"
+start_at = [2465.3, 641.3]
+end_at = [2068.2, 510.2]
+curbs = [6.11, -6.11]
+sidewalks = [[6.27, 8.13], [-7.88, -6.27]]
+lanes = { middle = 0.0, width = 2.96, count = 4 }
+drive = [-1.48, 1.48]
+ride = [-4.41, 4.41]
+numbers_grow = [1, 0]
+signals_at = ["Brentcliffe Road", "Laird Drive", "McRae Drive"]
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "ferrand_3"
+name = "Ferrand Drive"
+start = "Windom Road"
+end = "Deauville Lane"
+start_at = [4513.5, 1786.5]
+end_at = [4587.1, 1573.1]
+curbs = [5.09, -5.09]
+sidewalks = [[7.46, 9.05], [-10.11, -8.51]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.39, 3.39]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "mallory_2"
+name = "Mallory Crescent"
+start = "Bayview Avenue"
+end = "Leacrest Road"
+via = [[1739.6, -1126.0], [1844.6, -1093.4]]
+along = ["residential"]
+curbs = [4.6, -4.6]
+sidewalks = [[4.76, 6.04], [-6.46, -4.76]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.9, 2.9]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "crandall"
+name = "Crandall Road"
+start = "Hanna Road"
+end = "McRae Drive"
+start_at = [1582.8, 117.5]
+end_at = [1719.8, 80.4]
+curbs = [4.31, -4.31]
+sidewalks = [[5.07, 6.56], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "aerodrome"
+name = "Aerodrome Crescent"
+start = "Vanderhoof Avenue"
+end = "Vanderhoof Avenue"
+start_at = [2580.3, 852.1]
+end_at = [2714.4, 892.9]
+curbs = [3.99, -3.99]
+sidewalks = [[5.37, 6.88], [-7.2, -5.66]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.29, 2.29]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "leslie_leaside"
+name = "Leslie Street"
+start = "Vanderhoof Avenue"
+end = "Wicksteed Avenue"
+start_at = [3054.3, 925.6]
+end_at = [3098.8, 810.5]
+curbs = [4.59, -4.59]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.89, 2.89]
+numbers_grow = [0, -1]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "william_morgan_1"
+name = "William Morgan Drive"
+start = "Overlea Boulevard"
+end = "Overlea Boulevard"
+start_at = [3821.0, 387.3]
+end_at = [3857.2, 284.8]
+curbs = [4.61, -4.61]
+sidewalks = [[7.67, 9.25], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.91, 2.91]
+numbers_grow = [0, -1]
+signals_at = ["Overlea Boulevard", "Overlea Boulevard"]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "millwood_leaside_3"
+name = "Millwood Road"
+start = "Southvale Drive"
+end = "Laird Drive"
+start_at = [2240.0, -354.5]
+end_at = [2318.5, -279.0]
+curbs = [7.3, -7.3]
+sidewalks = [[7.46, 8.67], [-9.41, -8.2]]
+lanes = { middle = 0.0, width = 3.55, count = 4 }
+drive = [-1.77, 1.77]
+ride = [-5.6, 5.6]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Southvale Drive", "Malcolm Road", "Laird Drive"]
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "cameron"
+name = "Cameron Crescent"
+start = "Donegall Drive"
+end = "Fleming Crescent"
+start_at = [1224.2, 47.9]
+end_at = [1308.3, 453.8]
+curbs = [4.26, -4.26]
+sidewalks = [[4.42, 5.46], [-5.92, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "berney"
+name = "Berney Crescent"
+start = "St. Cuthberts Road"
+end = "Millwood Road"
+start_at = [1429.4, -364.1]
+end_at = [1373.9, -177.9]
+curbs = [4.36, -4.36]
+sidewalks = [[11.44, 12.74], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.66, 2.66]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "mcrae_1"
+name = "McRae Drive"
+start = "Laird Drive"
+end = "Field Avenue"
+start_at = [2068.2, 510.2]
+end_at = [1701.2, -8.7]
+curbs = [4.29, -4.29]
+sidewalks = [[9.31, 10.77], [-10.37, -8.97]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Laird Drive", "Wicksteed Avenue"]
+margins = [75, 0]
+
+[[streets]]
+key = "dufresne"
+name = "Dufresne Court"
+start = "Grenoble Drive"
+end = "Grenoble Drive"
+start_at = [4782.7, 1131.7]
+end_at = [4797.2, 1120.8]
+curbs = [3.49, -3.49]
+sidewalks = [[], [-5.71, -4.26]]
+lanes = { middle = 0.0, width = 3.39, count = 2 }
+drive = [-1.7, 1.7]
+ride = [-1.79, 1.79]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "rochefort_2"
+name = "Rochefort Drive"
+start = "Ferrand Drive"
+end = "Deauville Lane"
+start_at = [4345.4, 1487.6]
+end_at = [4587.1, 1573.1]
+curbs = [6.07, -6.07]
+sidewalks = [[9.6, 11.03], [-9.6, -8.12]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-4.37, 4.37]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "randolph_2"
+name = "Randolph Road"
+start = "Lea Avenue"
+end = "Hanna Road"
+start_at = [2113.3, 15.3]
+end_at = [2004.0, -524.1]
+curbs = [4.2, -4.2]
+sidewalks = [[5.0, 6.29], [-6.3, -5.05]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.5, 2.5]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "brentcliffe"
+name = "Brentcliffe Road"
+start = "Wicksteed Avenue"
+end = "Eglinton Avenue East"
+start_at = [2465.3, 641.3]
+end_at = [2356.3, 987.6]
+curbs = [6.08, -6.08]
+sidewalks = [[6.24, 7.8], [-7.65, -6.24]]
+lanes = { middle = 0.0, width = 2.94, count = 4 }
+drive = [-1.47, 1.47]
+ride = [-4.38, 4.38]
+numbers_grow = [0, 1]
+signals_at = ["Wicksteed Avenue", "Vanderhoof Avenue"]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "copeland"
+name = "Copeland Street"
+start = "Commercial Road"
+end = "Wicksteed Avenue"
+start_at = [2892.1, 558.2]
+end_at = [2844.4, 730.9]
+curbs = [4.29, -4.29]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, 1]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "southlea"
+name = "Southlea Avenue"
+start = "Moore Avenue"
+end = "Sutherland Drive"
+start_at = [1716.3, -926.5]
+end_at = [1645.8, -689.5]
+curbs = [4.3, -4.3]
+sidewalks = [[4.87, 6.16], [-6.42, -5.14]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "macnaughton"
+name = "MacNaughton Road"
+start = "Cameron Crescent"
+end = "Millwood Road"
+start_at = [1367.3, 161.1]
+end_at = [1357.0, -127.2]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.93], [-6.17, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "bessborough_3"
+name = "Bessborough Drive"
+start = "Sutherland Drive"
+end = "Mallory Crescent"
+start_at = [1556.4, -727.6]
+end_at = [1624.5, -955.2]
+curbs = [4.26, -4.26]
+sidewalks = [[5.12, 6.39], [-6.2, -4.85]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.56, -2.56]
+numbers_grow = [0, 1]
+speed_limit = 30
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "millwood_leaside_2"
+name = "Millwood Road"
+start = "McRae Drive"
+end = "Southvale Drive"
+start_at = [1706.6, -110.4]
+end_at = [2240.0, -354.5]
+curbs = [4.35, -4.35]
+sidewalks = [[4.51, 6.02], [-6.13, -4.51]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.65, 2.65]
+numbers_grow = [1, 0]
+speed_limit = 30
+signals_at = ["McRae Drive", "Sutherland Drive", "Southvale Drive"]
+margins = [0, 0]
+
+[[streets]]
+key = "vendome_2"
+name = "Vendome Place"
+start = "Grenoble Drive"
+end = "Grenoble Drive"
+start_at = [4906.2, 1156.8]
+end_at = [4867.6, 1248.2]
+curbs = [4.61, -4.61]
+sidewalks = [[8.35, 9.77], [-9.84, -8.22]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.91, 2.91]
+numbers_grow = [0, 1]
+margins = [75, 0]
+
+[[streets]]
+key = "wilket_creek"
+name = "Wilket Creek Road"
+start = "Seton Park Road"
+end = "Ferrand Drive"
+start_at = [4414.9, 1673.7]
+end_at = [4323.1, 1557.3]
+curbs = [4.33, -4.33]
+sidewalks = [[6.8, 8.25], [-8.39, -6.92]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "randolph_1"
+name = "Randolph Road"
+start = "Parkhurst Boulevard"
+end = "Lea Avenue"
+start_at = [1952.4, 543.4]
+end_at = [2113.3, 15.3]
+curbs = [4.31, -4.31]
+sidewalks = [[5.17, 6.53], [-6.54, -5.1]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "brian_peck"
+name = "Brian Peck Crescent"
+start = "Vanderhoof Avenue"
+end = "Aerodrome Crescent"
+start_at = [2784.9, 915.8]
+end_at = [2696.2, 956.1]
+curbs = [3.99, -3.99]
+sidewalks = [[5.69, 7.2], [-6.11, -4.15]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.29, 2.29]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "rolph"
+name = "Rolph Road"
+start = "Leacrest Road"
+end = "Rumsey Road"
+start_at = [1996.7, -846.3]
+end_at = [1666.2, -445.1]
+curbs = [3.73, -3.73]
+sidewalks = [[3.89, 4.98], [-5.17, -3.89]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.03, 2.03]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "vaughan"
+name = "Vaughan Street"
+start = "Vanderhoof Avenue"
+end = "Wicksteed Avenue"
+start_at = [2247.8, 746.0]
+end_at = [2276.8, 653.5]
+curbs = [7.55, -7.55]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-5.85, 5.85]
+numbers_grow = [0, -1]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "rumsey_1"
+name = "Rumsey Road"
+start = "McRae Drive"
+end = "Eglinton Avenue East"
+start_at = [1754.6, 150.9]
+end_at = [1568.7, 745.9]
+curbs = [4.32, -4.32]
+sidewalks = [[5.08, 6.51], [-6.27, -4.62]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "pottery_1"
+name = "Pottery Road"
+start = "Bayview Avenue"
+end = "Moore Avenue"
+start_at = [1588.6, -1069.9]
+end_at = [1558.9, -977.9]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.55, -0.55]
+numbers_grow = [0, 1]
+is_centred = false
+one_way = true
+is_main = true
+margins = [75, 75]
+surface = "asphalt"
+gardens = false
+
+[[streets]]
+key = "rolland"
+name = "Rolland Road"
+start = "Hanna Road"
+end = "Bessborough Drive"
+start_at = [1607.5, -209.6]
+end_at = [1521.5, -301.0]
+curbs = [4.37, -4.37]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.67, 2.67]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "airdrie_1"
+name = "Airdrie Road"
+start = "Crofton Road"
+end = "Millwood Road"
+start_at = [1788.1, 384.1]
+end_at = [1918.6, -189.5]
+curbs = [4.34, -4.34]
+sidewalks = [[5.06, 6.34], [-6.4, -5.13]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "sonic"
+name = "Sonic Way"
+start = "Foresters Lane"
+end = "Ferrand Drive"
+start_at = [4200.2, 1540.5]
+end_at = [4314.8, 1579.4]
+curbs = [3.75, -3.75]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.88, 1.88]
+ride = [-1.88, 1.88]
+numbers_grow = [1, 0]
+surface = "asphalt"
+margins = [75, 75]
+
+[[streets]]
+key = "grenoble_3"
+name = "Grenoble Drive"
+start = "Dufresne Court"
+end = "Vendome Place"
+start_at = [4813.9, 1122.6]
+end_at = [4906.2, 1156.8]
+curbs = [6.08, -6.08]
+sidewalks = [[8.33, 9.88], [-9.32, -7.96]]
+lanes = { middle = 0.0, width = 2.94, count = 4 }
+drive = [-1.47, 1.47]
+ride = [-4.38, 4.38]
+numbers_grow = [1, 0]
+speed_limit = 50
+margins = [75, 0]
+
+[[streets]]
+key = "clarke"
+name = "Clarke Street"
+start = "Research Road"
+end = "Wicksteed Avenue"
+start_at = [2630.7, 755.6]
+end_at = [2653.1, 684.4]
+curbs = [4.54, -4.54]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.84, 2.84]
+numbers_grow = [0, -1]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "astor"
+name = "Astor Avenue"
+start = "Sutherland Drive"
+end = "Southvale Drive"
+start_at = [1719.9, -652.5]
+end_at = [1823.7, -871.3]
+curbs = [4.3, -4.3]
+sidewalks = [[5.07, 6.4], [-6.31, -5.02]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "rutherglen"
+name = "Rutherglen Road"
+start = "Randolph Road"
+end = "Southvale Drive"
+start_at = [2075.6, -391.1]
+end_at = [2174.6, -446.1]
+curbs = [4.38, -4.38]
+sidewalks = [[5.21, 6.5], [-6.54, -5.27]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.68, 2.68]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "glassworks"
+name = "Glassworks Drive"
+start = "Vanderhoof Avenue"
+end = "Behemoth"
+start_at = [2857.2, 938.5]
+end_at = [2838.9, 1016.1]
+curbs = [4.25, -4.25]
+sidewalks = [[16.21, 17.76], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.55, 2.55]
+numbers_grow = [0, 1]
+speed_limit = 10
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "parkhurst_2"
+name = "Parkhurst Boulevard"
+start = "Hanna Road"
+end = "Laird Drive"
+start_at = [1569.1, 423.5]
+end_at = [2047.8, 575.3]
+curbs = [4.42, -4.42]
+sidewalks = [[5.51, 7.0], [-6.97, -5.51]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.72, 2.72]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "millwood_leaside_1"
+name = "Millwood Road"
+start = "Bayview Avenue"
+end = "McRae Drive"
+start_at = [1191.1, -177.9]
+end_at = [1706.6, -110.4]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 6.2], [-5.94, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [1, 0]
+speed_limit = 30
+signals_at = ["McRae Drive"]
+margins = [0, 0]
+
+[[streets]]
+key = "stickney"
+name = "Stickney Avenue"
+start = "Airdrie Road"
+end = "Laird Drive"
+start_at = [1868.5, 132.8]
+end_at = [2157.2, 224.2]
+curbs = [4.33, -4.33]
+sidewalks = [[4.79, 5.98], [-7.6, -6.26]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "sharron"
+name = "Sharron Drive"
+start = "Cameron Crescent"
+end = "Rumsey Road"
+start_at = [1376.6, 215.1]
+end_at = [1742.1, 191.3]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 6.21], [-5.97, -4.49]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "lea"
+name = "Lea Avenue"
+start = "Airdrie Road"
+end = "Laird Drive"
+start_at = [1918.3, -44.6]
+end_at = [2208.8, 46.1]
+curbs = [4.38, -4.38]
+sidewalks = [[], [-7.17, -5.94]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.68, 2.68]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "field"
+name = "Field Avenue"
+start = "MacNaughton Road"
+end = "McRae Drive"
+start_at = [1350.7, 39.1]
+end_at = [1701.2, -8.7]
+curbs = [4.28, -4.28]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "crofton"
+name = "Crofton Road"
+start = "Rumsey Road"
+end = "Sutherland Drive"
+start_at = [1693.4, 353.7]
+end_at = [1885.3, 411.5]
+curbs = [4.29, -4.29]
+sidewalks = [[5.01, 6.42], [-6.58, -5.19]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "redway_water_treatment_service_1"
+name = "Redway Water Treatment Service Road"
+start = "Transformer Road"
+end = "Redway Road"
+start_at = [2814.2, -728.5]
+end_at = [2364.9, -795.8]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 75]
+
+[[streets]]
+key = "transformer"
+name = "Transformer Road"
+start = "Redway Water Treatment Service Road"
+end = "The Ridge"
+start_at = [2814.2, -728.5]
+end_at = [3045.1, -624.2]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 0]
+
+[[streets]]
+key = "redway_water_treatment_service_2"
+name = "Redway Water Treatment Service Road"
+start = "Drainpipe"
+end = "Transformer Road"
+start_at = [2709.4, -604.4]
+end_at = [2814.2, -728.5]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 0]
+
+[[streets]]
+key = "sun_valley_loop"
+name = "Sun Valley Loop"
+start = "3 Rocks to Sun Valley Trail"
+end = "Cottonwood Flats Access Trail"
+via = [[2386.4, -993.1], [2353.8, -1138.4]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "sun_valley_access"
+name = "Sun Valley Access Trail"
+start = "Bayview Avenue"
+end = "Sun Valley Loop"
+via = [[2034.0, -1323.2], [2088.7, -1266.5]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "millwood_leaside_12"
+name = "Millwood Road"
+start = "Podium Climb"
+end = "Overlea Boulevard"
+via = [[3061.0, -543.7], [2949.7, -422.4]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]

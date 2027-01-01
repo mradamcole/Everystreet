@@ -1,4 +1,5 @@
-# Toronto from the lake to Lawrence Avenue: everything south of Queen Street and The Queensway from Park Lawn Road to Fallingbrook Road, the Toronto Islands, High Park,
+# Toronto from the lake to Lawrence Avenue: everything south of Queen Street and The Queensway from Park Lawn Road to Fallingbrook Road, everything from Queen Street
+# to Lawrence Avenue between Spadina Avenue and the Don Valley Parkway with the ravines and the Beltline there, the Toronto Islands, High Park,
 # the trails along the Humber and the Don, Mount Pleasant Cemetery, and the main streets between them and Lawrence Avenue. This file has the streets of
 # midtown, the core of downtown and the Port Lands; "street_files" below names those of the other parts.
 # Read by pipeline/site_config.py and pipeline/streets.py. places/README.md explains how to add a street.
@@ -17,11 +18,26 @@ street_files = [
     "streets/downtown.toml",     # south of Queen Street from Bathurst to Leslie Street, what this file does not have
     "streets/west_shore.toml",   # south of The Queensway and Queen Street, from Park Lawn Road to Bathurst Street
     "streets/east_shore.toml",   # south of Queen Street, from Leslie Street to Fallingbrook Road
+    "streets/lytton_park.toml",  # Eglinton to Lawrence Avenue, the line of Spadina Road to Yonge Street
+    "streets/lawrence_park.toml",# Eglinton to Lawrence Avenue, Yonge Street to Bayview Avenue
+    "streets/bridle_path.toml",  # Eglinton to Lawrence Avenue, Bayview Avenue to Leslie Street
+    "streets/don_mills.toml",    # Eglinton to Lawrence Avenue, Leslie Street to the Don Valley Parkway
     "streets/high_park.toml",
     "streets/islands.toml",      # the Toronto Islands
     "streets/don_valley.toml",   # the trails from the Port Lands to Edwards Gardens
     "streets/humber.toml",       # the trail from the lake to Lawrence Avenue
     "streets/parks.toml",        # paths of Mount Pleasant Cemetery, High Park and Ontario Place that no other file has
+    "streets/grange.toml",       # Queen to College Street, Spadina Avenue to Yonge Street
+    "streets/university.toml",   # College Street to Davenport Road, Spadina to Yonge Street
+    "streets/cabbagetown.toml",  # Queen to Bloor Street, Yonge Street to the Don Valley Parkway
+    "streets/casa_loma.toml",    # Davenport Road to St. Clair Avenue, Spadina Road to Yonge Street
+    "streets/rosedale.toml",     # Bloor Street to Moore Avenue, Yonge Street to Bayview Avenue
+    "streets/forest_hill.toml",  # St. Clair to Eglinton Avenue, Spadina Road to Yonge Street
+    "streets/davisville.toml",   # Merton Street to Eglinton Avenue, Yonge Street to Bayview Avenue
+    "streets/leaside.toml",      # south of Eglinton Avenue, Bayview Avenue to the Don Valley Parkway
+    "streets/ravines.toml",      # Cedarvale and Nordheimer Ravine, the Beltline and the Vale of Avoca
+    "streets/don_valley_paths.toml",  # the paths beside and off the trail along the Don, with Taylor Creek Park
+    "streets/north_paths.toml",  # the paths through the parks and ravines between Eglinton and Lawrence Avenue
 ]
 
 # Shown in the viewer. Every source used for this place has to be credited here.
@@ -35,9 +51,9 @@ attribution = [
 # Where it goes in the public repository of models, and what the table of its city says about it. Read by pipeline/share_place.py.
 [shared]
 folder = "canada/toronto/downtown"  # <country>/<city>/<unique name>, in small letters, digits and underscores
-covers = "Every public street, bike lane and path south of Queen Street and The Queensway, from Park Lawn Road to Fallingbrook Road; the Toronto Islands, Tommy Thompson Park, Biidaasige Park, Woodbine Beach, High Park and Mount Pleasant Cemetery; the trails along the Humber and the Don from the lake to Lawrence Avenue; Yonge Street, Avenue Road, Mount Pleasant Road and Bayview Avenue from Lawrence Avenue to the lake; Lawrence and Eglinton Avenue from Scarlett Road to Victoria Park Avenue; Soudan Avenue"
-authored = 2026-12-26  # when it was made
-notes = "Over 780 landmarks and 700 free-standing structures are described, somewhat more than half of them from photos, and so are many fronts; other fronts are guesses"
+covers = "Every public street, bike lane and path south of Queen Street and The Queensway, from Park Lawn Road to Fallingbrook Road; every public street from Queen Street up to Lawrence Avenue, between Spadina Avenue with Spadina Road and the Don Valley Parkway, with its ravines and the Beltline; the Toronto Islands, Tommy Thompson Park, Biidaasige Park, Woodbine Beach, High Park and Mount Pleasant Cemetery; the trails along the Humber and the Don from the lake to Lawrence Avenue, and the park trails off the Don; Yonge Street, Avenue Road, Mount Pleasant Road and Bayview Avenue from Lawrence Avenue to the lake; Lawrence and Eglinton Avenue from Scarlett Road to Victoria Park Avenue; Soudan Avenue"
+authored = 2027-01-01  # when it was made
+notes = "Over 2,100 landmarks and 1,300 free-standing structures are described, most of the landmarks from photos, and so are many fronts; other fronts are guesses"
 
 
 # ---------------------------------------------------------------- where it is
@@ -57,7 +73,7 @@ time_zone = "America/Toronto"
 # Which pieces of the aerial photo, squares of LiDAR and tree records are needed follows from the streets below.
 
 [map]
-file = "lake_to_lawrence_osm.json"  # name in data/raw/toronto-midtown/osm/; choose a new one after changing the area, as files that exist are kept
+file = "lake_to_lawrence_and_taylor_creek_osm.json"  # name in data/raw/toronto-midtown/osm/; choose a new one after changing the area, as files that exist are kept
 # South, west, north and east edge of the area around the streets, in degrees. Several areas may overlap; small ones spare the map of everything between them.
 area = [
     "43.6380,-79.4250,43.7320,-79.3700",  # Yonge, Avenue Road, Mount Pleasant and Soudan, from downtown to Lawrence Avenue
@@ -70,6 +86,7 @@ area = [
     "43.6900,-79.4500,43.7290,-79.4100",
     "43.7120,-79.3500,43.7520,-79.2950",  # up to Victoria Park Avenue
     "43.6480,-79.3750,43.7420,-79.3250",  # Bayview Avenue and the valley of the Don
+    "43.6850,-79.3300,43.7150,-79.2850",  # Taylor Creek Park up to Victoria Park Avenue
     "43.6500,-79.3500,43.6730,-79.3100",  # the eastern shore up to Queen Street
     "43.6580,-79.3200,43.6820,-79.2700",  # the Beaches as far as Fallingbrook Road
 ]
@@ -121,6 +138,41 @@ rubble_shores = [
 ]
 # building sites that the map says nothing of, or where it already shows the park to come, seen in the aerial photo of 2025: the west of Ookwemin Minising (Villiers Island) and the bank across the river
 bare_ground = [
+    [-995, 44, -962, 70],  # Building site between Henning and Duplex Avenues, soil and rubble in the 2025 aerial photo
+    [-962, 44, -915, 59],  # The same, its eastern part up to Duplex Avenue
+    [-943, 304, -923, 320],  # Building site at the corner of Duplex and Montgomery Avenues, soil in the 2025 aerial photo
+    [-1215, 1702, -1125, 1736],  # Building site on the south side of Chatsworth Drive, its foundations under construction in the 2025 aerial photo
+    [-1075, 1702, -1047, 1730],  # Gravel lot at the south-west corner of Yonge Street and Chatsworth Drive in the 2025 aerial photo
+    [78, 1278, 117, 1289],  # Wood chips of the playground in Sherwood Park
+    [88, 1264, 112, 1278],  # The southern half of the same playground
+    [-403, 580, -363, 618],  # Rubble of a building pulled down on Redpath Avenue, aerial photo of 2025
+    [-404, 330, -350, 360],  # Building pit at Roehampton and Redpath Avenues, aerial photo of 2025
+    [-474, 1497, -459, 1520],  # Bare earth and wood chips below the northern end of the Mount Pleasant Road bridge, in photos taken under it
+    [-470, 1470, -448, 1497],  # The same below the span over the trail; in the City's 2025 aerial photo it also shows beside the deck
+    [-464, 1442, -446, 1470],  # The same below the southern end
+    [-479, 1476, -470, 1484],  # Worn earth beside the trail west of the bridge in the City's 2025 aerial photo
+    [-448, 1484, -440, 1491],  # The same east of it
+    [1302, 2684, 1396, 2762],  # Building site of a new house at 42 Park Lane Circle in 2025: sand and gravel up to the street
+    [1394, 2572, 1478, 2655],  # Building site of the large house further south on Park Lane Circle in 2025: sand around the walls
+    [1672, 2680, 1778, 2758],  # Building site of a new house on High Point Road in 2025: heaps of sand around the foundations
+    [2172, 2852, 2202, 2878],  # Forecourt of the new house on the Bridle Path, a building site in 2025
+    [1170, 2215, 1260, 2305],  # Cleared bank above the West Don east of Glendon College, covered with dry brush in 2025
+    [985, 612, 1030, 655],  # Site of Sunnybrook Plaza, Bayview and Eglinton: its buildings are gone in the aerial photo of 2025, compacted gravel
+    [1030, 624, 1078, 668],  # The same, further east
+    [943, 820, 970, 867],  # Lot of demolished houses on Bayview Avenue south of Broadway Avenue, pale gravel
+    [3220, 2136, 3250, 2160],  # Gravel yard east of Leslie Street
+    [3250, 2128, 3285, 2146],  # The same, its middle
+    [3285, 2116, 3302, 2136],  # The same, its eastern end
+    [3590, 2947, 3642, 3018],  # Empty lot east of O'Neill Road: crushed stone and rubble behind a fence
+    [3296, 3215, 3352, 3278],  # Empty lot inside the bend of The Donway West: crushed stone and weeds
+    [4340, 2618, 4440, 2690],  # Unbuilt end of David Dunlap Circle: weeds, earth and a loop of gravel
+    [3496, 1715, 3866, 1912],  # Building lots of the former Celestica site between Moriyama Drive and Kyle Lowry Road: pale earth with weeds in the aerial photo of 2025
+    [3632, 1608, 3870, 1715],  # The southern lots of the same site, down to the bank of Eglinton Avenue
+    [3866, 1655, 3930, 1795],  # Building lot behind the office building at Don Mills Road and Eglinton Avenue
+    [3655, 1912, 3742, 1985],  # Yard with heaps of rubble and earth north of Moriyama Drive, beside the railway
+    [3992, 1872, 4050, 1958],  # Building site of the Ontario Line at Don Mills Road and Wynford Drive
+    [4030, 1738, 4092, 1788],  # Building site between Don Mills Road and the bus terminal of the station
+    [4338, 1880, 4412, 1950],  # Cleared lot of white gravel north of Eglinton Avenue, east of 15 Gervais Drive
     [2690, -7055, 2960, -6690],
     [3130, -6975, 3230, -6810],
     [3185, -6560, 3480, -6440],  # building ground between Munition Street, Commissioners Street and the river, 2025: soil and gravel
@@ -172,6 +224,177 @@ bare_ground = [
     [3035, -1018, 3080, -912],  # The same, eastern part, 2025 photo
     [4035, 745, 4215, 808],  # Ontario Line works in E.T. Seton Park south of the archery field, 2025 photo: two foundation pits, trailers and gravel
     [4165, 808, 4225, 880],  # The same works east of the archery field, 2025 photo
+    [-1041, -4366, -1018, -4330],  # Empty lot at the north-west corner of Bloor Street and Madison Avenue: pale earth and rubble in the 2025 aerial photo
+    [-712, -4263, -687, -4236],  # Yard of a building site between the York Club and the OISE building on Bloor Street: earth and gravel in the 2025 aerial photo
+    [-612, -1048, -572, -985],  # Davisville subway yard, beside the carhouse: ballast between the tracks (aerial photo of 2025)
+    [-640, -1110, -556, -1048],  # the same, south of the carhouse
+    [-625, -1165, -545, -1110],  # the same, north of the Beltline bridge
+    [-598, -1230, -540, -1165],  # the same, south of the Beltline bridge
+    [-928, -1001, -902, -973],  # sand of the ball diamond in Oriole Park
+    [1992, -4905, 2134, -4846],  # Cleared block of Regent Park between Gerrard, Sackville and Oak Streets, waiting to be built on: pale soil with weeds, aerial photo of 2025
+    [2050, -4846, 2124, -4834],  # The same, towards Gerrard Street
+    [2088, -4926, 2144, -4905],  # The same, towards Oak Street, with a pool of rain water
+    [2224, -4896, 2246, -4864],  # Bare ground where a low building on Oak Street was pulled down, aerial photo of 2025
+    [-3215, -1650, -3160, -1605],  # Dog park in Cedarvale Park: red-brown wood chips in the aerial photo, no grass
+    [-3192, -1666, -3160, -1650],  # The same dog park, its southern part
+    [-1622, -2656, -1609, -2632],  # Dog park in Sir Winston Churchill Park, below the bridge of Spadina Road: sand in the aerial photo
+    [2768.7, -4136.0, 2787.1, -4133.0],  # Running track of Riverdale Park East, in strips from south to north, since only boxes along the axes are possible
+    [2761.3, -4133.0, 2794.4, -4130.0],  # Running track of Riverdale Park East, strip 2
+    [2756.9, -4130.0, 2798.8, -4127.0],  # Running track of Riverdale Park East, strip 3
+    [2754.6, -4127.0, 2801.2, -4124.0],  # Running track of Riverdale Park East, strip 4
+    [2785.8, -4124.0, 2803.1, -4121.0],  # Running track of Riverdale Park East, strip 5
+    [2752.6, -4124.0, 2769.9, -4121.0],  # Running track of Riverdale Park East, strip 6
+    [2791.4, -4121.0, 2805.9, -4118.0],  # Running track of Riverdale Park East, strip 7
+    [2749.8, -4121.0, 2764.4, -4118.0],  # Running track of Riverdale Park East, strip 8
+    [2794.6, -4118.0, 2807.7, -4115.0],  # Running track of Riverdale Park East, strip 9
+    [2748.0, -4118.0, 2761.2, -4115.0],  # Running track of Riverdale Park East, strip 10
+    [2796.7, -4115.0, 2809.0, -4112.0],  # Running track of Riverdale Park East, strip 11
+    [2746.4, -4115.0, 2759.0, -4112.0],  # Running track of Riverdale Park East, strip 12
+    [2798.1, -4112.0, 2809.9, -4109.0],  # Running track of Riverdale Park East, strip 13
+    [2745.0, -4112.0, 2757.4, -4109.0],  # Running track of Riverdale Park East, strip 14
+    [2799.1, -4109.0, 2810.5, -4106.0],  # Running track of Riverdale Park East, strip 15
+    [2743.6, -4109.0, 2756.0, -4106.0],  # Running track of Riverdale Park East, strip 16
+    [2799.5, -4106.0, 2810.9, -4103.0],  # Running track of Riverdale Park East, strip 17
+    [2742.2, -4106.0, 2754.7, -4103.0],  # Running track of Riverdale Park East, strip 18
+    [2799.6, -4103.0, 2810.9, -4100.0],  # Running track of Riverdale Park East, strip 19
+    [2740.9, -4103.0, 2753.3, -4100.0],  # Running track of Riverdale Park East, strip 20
+    [2799.1, -4100.0, 2810.5, -4097.0],  # Running track of Riverdale Park East, strip 21
+    [2739.5, -4100.0, 2751.9, -4097.0],  # Running track of Riverdale Park East, strip 22
+    [2798.2, -4097.0, 2810.0, -4094.0],  # Running track of Riverdale Park East, strip 23
+    [2738.2, -4097.0, 2750.6, -4094.0],  # Running track of Riverdale Park East, strip 24
+    [2797.0, -4094.0, 2809.1, -4091.0],  # Running track of Riverdale Park East, strip 25
+    [2736.8, -4094.0, 2749.2, -4091.0],  # Running track of Riverdale Park East, strip 26
+    [2795.7, -4091.0, 2808.1, -4088.0],  # Running track of Riverdale Park East, strip 27
+    [2735.4, -4091.0, 2747.9, -4088.0],  # Running track of Riverdale Park East, strip 28
+    [2794.4, -4088.0, 2806.8, -4085.0],  # Running track of Riverdale Park East, strip 29
+    [2734.1, -4088.0, 2746.5, -4085.0],  # Running track of Riverdale Park East, strip 30
+    [2793.0, -4085.0, 2805.4, -4082.0],  # Running track of Riverdale Park East, strip 31
+    [2732.7, -4085.0, 2745.1, -4082.0],  # Running track of Riverdale Park East, strip 32
+    [2791.6, -4082.0, 2804.1, -4079.0],  # Running track of Riverdale Park East, strip 33
+    [2731.4, -4082.0, 2743.8, -4079.0],  # Running track of Riverdale Park East, strip 34
+    [2790.3, -4079.0, 2802.7, -4076.0],  # Running track of Riverdale Park East, strip 35
+    [2730.0, -4079.0, 2742.4, -4076.0],  # Running track of Riverdale Park East, strip 36
+    [2788.9, -4076.0, 2801.3, -4073.0],  # Running track of Riverdale Park East, strip 37
+    [2728.6, -4076.0, 2741.0, -4073.0],  # Running track of Riverdale Park East, strip 38
+    [2787.6, -4073.0, 2800.0, -4070.0],  # Running track of Riverdale Park East, strip 39
+    [2727.3, -4073.0, 2739.7, -4070.0],  # Running track of Riverdale Park East, strip 40
+    [2786.2, -4070.0, 2798.6, -4067.0],  # Running track of Riverdale Park East, strip 41
+    [2725.9, -4070.0, 2738.3, -4067.0],  # Running track of Riverdale Park East, strip 42
+    [2784.8, -4067.0, 2797.3, -4064.0],  # Running track of Riverdale Park East, strip 43
+    [2724.6, -4067.0, 2737.0, -4064.0],  # Running track of Riverdale Park East, strip 44
+    [2783.5, -4064.0, 2795.9, -4061.0],  # Running track of Riverdale Park East, strip 45
+    [2723.2, -4064.0, 2735.6, -4061.0],  # Running track of Riverdale Park East, strip 46
+    [2782.1, -4061.0, 2794.5, -4058.0],  # Running track of Riverdale Park East, strip 47
+    [2721.8, -4061.0, 2734.2, -4058.0],  # Running track of Riverdale Park East, strip 48
+    [2780.8, -4058.0, 2793.2, -4055.0],  # Running track of Riverdale Park East, strip 49
+    [2720.5, -4058.0, 2732.9, -4055.0],  # Running track of Riverdale Park East, strip 50
+    [2779.4, -4055.0, 2791.8, -4052.0],  # Running track of Riverdale Park East, strip 51
+    [2719.1, -4055.0, 2731.5, -4052.0],  # Running track of Riverdale Park East, strip 52
+    [2778.0, -4052.0, 2790.4, -4049.0],  # Running track of Riverdale Park East, strip 53
+    [2717.8, -4052.0, 2730.2, -4049.0],  # Running track of Riverdale Park East, strip 54
+    [2776.7, -4049.0, 2789.1, -4046.0],  # Running track of Riverdale Park East, strip 55
+    [2716.4, -4049.0, 2728.8, -4046.0],  # Running track of Riverdale Park East, strip 56
+    [2775.3, -4046.0, 2787.7, -4043.0],  # Running track of Riverdale Park East, strip 57
+    [2715.0, -4046.0, 2727.4, -4043.0],  # Running track of Riverdale Park East, strip 58
+    [2774.0, -4043.0, 2786.4, -4040.0],  # Running track of Riverdale Park East, strip 59
+    [2713.7, -4043.0, 2726.1, -4040.0],  # Running track of Riverdale Park East, strip 60
+    [2772.6, -4040.0, 2785.0, -4037.0],  # Running track of Riverdale Park East, strip 61
+    [2712.3, -4040.0, 2724.7, -4037.0],  # Running track of Riverdale Park East, strip 62
+    [2771.2, -4037.0, 2783.6, -4034.0],  # Running track of Riverdale Park East, strip 63
+    [2710.9, -4037.0, 2723.4, -4034.0],  # Running track of Riverdale Park East, strip 64
+    [2769.9, -4034.0, 2782.3, -4031.0],  # Running track of Riverdale Park East, strip 65
+    [2709.6, -4034.0, 2722.0, -4031.0],  # Running track of Riverdale Park East, strip 66
+    [2768.5, -4031.0, 2780.9, -4028.0],  # Running track of Riverdale Park East, strip 67
+    [2708.2, -4031.0, 2720.6, -4028.0],  # Running track of Riverdale Park East, strip 68
+    [2767.2, -4028.0, 2779.6, -4025.0],  # Running track of Riverdale Park East, strip 69
+    [2706.9, -4028.0, 2719.3, -4025.0],  # Running track of Riverdale Park East, strip 70
+    [2765.8, -4025.0, 2778.2, -4022.0],  # Running track of Riverdale Park East, strip 71
+    [2705.5, -4025.0, 2717.9, -4022.0],  # Running track of Riverdale Park East, strip 72
+    [2764.4, -4022.0, 2776.8, -4019.0],  # Running track of Riverdale Park East, strip 73
+    [2704.1, -4022.0, 2716.6, -4019.0],  # Running track of Riverdale Park East, strip 74
+    [2763.1, -4019.0, 2775.5, -4016.0],  # Running track of Riverdale Park East, strip 75
+    [2702.8, -4019.0, 2715.2, -4016.0],  # Running track of Riverdale Park East, strip 76
+    [2761.7, -4016.0, 2774.1, -4013.0],  # Running track of Riverdale Park East, strip 77
+    [2701.4, -4016.0, 2713.8, -4013.0],  # Running track of Riverdale Park East, strip 78
+    [2760.3, -4013.0, 2772.8, -4010.0],  # Running track of Riverdale Park East, strip 79
+    [2700.1, -4013.0, 2712.5, -4010.0],  # Running track of Riverdale Park East, strip 80
+    [2699.0, -4010.0, 2711.2, -4007.0],  # Running track of Riverdale Park East, strip 81
+    [2759.0, -4010.0, 2771.4, -4007.0],  # Running track of Riverdale Park East, strip 82
+    [2698.1, -4007.0, 2710.0, -4004.0],  # Running track of Riverdale Park East, strip 83
+    [2757.6, -4007.0, 2770.0, -4004.0],  # Running track of Riverdale Park East, strip 84
+    [2697.5, -4004.0, 2709.0, -4001.0],  # Running track of Riverdale Park East, strip 85
+    [2756.3, -4004.0, 2768.7, -4001.0],  # Running track of Riverdale Park East, strip 86
+    [2697.2, -4001.0, 2708.5, -3998.0],  # Running track of Riverdale Park East, strip 87
+    [2754.9, -4001.0, 2767.3, -3998.0],  # Running track of Riverdale Park East, strip 88
+    [2697.1, -3998.0, 2708.4, -3995.0],  # Running track of Riverdale Park East, strip 89
+    [2753.5, -3998.0, 2766.0, -3995.0],  # Running track of Riverdale Park East, strip 90
+    [2697.4, -3995.0, 2708.8, -3992.0],  # Running track of Riverdale Park East, strip 91
+    [2752.2, -3995.0, 2764.6, -3992.0],  # Running track of Riverdale Park East, strip 92
+    [2698.0, -3992.0, 2709.7, -3989.0],  # Running track of Riverdale Park East, strip 93
+    [2750.8, -3992.0, 2763.2, -3989.0],  # Running track of Riverdale Park East, strip 94
+    [2698.8, -3989.0, 2711.0, -3986.0],  # Running track of Riverdale Park East, strip 95
+    [2749.3, -3989.0, 2761.8, -3986.0],  # Running track of Riverdale Park East, strip 96
+    [2700.1, -3986.0, 2713.1, -3983.0],  # Running track of Riverdale Park East, strip 97
+    [2747.2, -3986.0, 2760.2, -3983.0],  # Running track of Riverdale Park East, strip 98
+    [2701.7, -3983.0, 2716.0, -3980.0],  # Running track of Riverdale Park East, strip 99
+    [2744.2, -3983.0, 2758.5, -3980.0],  # Running track of Riverdale Park East, strip 100
+    [2704.3, -3980.0, 2721.0, -3977.0],  # Running track of Riverdale Park East, strip 101
+    [2739.2, -3980.0, 2755.9, -3977.0],  # Running track of Riverdale Park East, strip 102
+    [2707.3, -3977.0, 2752.9, -3974.0],  # Running track of Riverdale Park East, strip 103
+    [2708.7, -3974.0, 2751.6, -3971.0],  # Running track of Riverdale Park East, strip 104
+    [2712.8, -3971.0, 2747.4, -3968.0],  # Running track of Riverdale Park East, strip 105
+    [2719.4, -3968.0, 2741.0, -3965.0],  # Running track of Riverdale Park East, strip 106
+    [2726.7, -3965.0, 2733.7, -3964.6],  # Running track of Riverdale Park East, strip 107
+    [2855.0, -4077.5, 2867.0, -4074.5],  # Eastern ball diamond of Riverdale Park East, in strips from south to north, since only boxes along the axes are possible
+    [2850.6, -4074.5, 2871.4, -4071.5],  # Eastern ball diamond of Riverdale Park East, strip 2
+    [2848.4, -4071.5, 2873.6, -4068.5],  # Eastern ball diamond of Riverdale Park East, strip 3
+    [2847.1, -4068.5, 2874.9, -4065.5],  # Eastern ball diamond of Riverdale Park East, strip 4
+    [2846.6, -4065.5, 2875.4, -4062.5],  # Eastern ball diamond of Riverdale Park East, strip 5
+    [2846.7, -4062.5, 2875.3, -4059.5],  # Eastern ball diamond of Riverdale Park East, strip 6
+    [2847.4, -4059.5, 2874.6, -4056.5],  # Eastern ball diamond of Riverdale Park East, strip 7
+    [2849.0, -4056.5, 2873.0, -4053.5],  # Eastern ball diamond of Riverdale Park East, strip 8
+    [2851.7, -4053.5, 2870.3, -4050.5],  # Eastern ball diamond of Riverdale Park East, strip 9
+    [2856.1, -4050.5, 2865.9, -4048.5],  # Eastern ball diamond of Riverdale Park East, strip 10
+    [2740.4, -3913.0, 2747.6, -3910.0],  # Northern ball diamond of Riverdale Park East, in strips from south to north, since only boxes along the axes are possible
+    [2733.5, -3910.0, 2754.5, -3907.0],  # Northern ball diamond of Riverdale Park East, strip 2
+    [2730.6, -3907.0, 2757.2, -3904.0],  # Northern ball diamond of Riverdale Park East, strip 3
+    [2729.0, -3904.0, 2758.7, -3901.0],  # Northern ball diamond of Riverdale Park East, strip 4
+    [2727.4, -3901.0, 2760.2, -3898.0],  # Northern ball diamond of Riverdale Park East, strip 5
+    [2725.8, -3898.0, 2761.7, -3895.0],  # Northern ball diamond of Riverdale Park East, strip 6
+    [2725.4, -3895.0, 2763.6, -3892.0],  # Northern ball diamond of Riverdale Park East, strip 7
+    [2725.2, -3892.0, 2763.9, -3889.0],  # Northern ball diamond of Riverdale Park East, strip 8
+    [2725.5, -3889.0, 2763.9, -3886.0],  # Northern ball diamond of Riverdale Park East, strip 9
+    [2725.7, -3886.0, 2763.9, -3883.0],  # Northern ball diamond of Riverdale Park East, strip 10
+    [2725.9, -3883.0, 2763.9, -3880.0],  # Northern ball diamond of Riverdale Park East, strip 11
+    [2726.6, -3880.0, 2763.4, -3877.0],  # Northern ball diamond of Riverdale Park East, strip 12
+    [2729.2, -3877.0, 2763.4, -3874.0],  # Northern ball diamond of Riverdale Park East, strip 13
+    [2732.4, -3874.0, 2762.7, -3871.0],  # Northern ball diamond of Riverdale Park East, strip 14
+    [2735.0, -3871.0, 2760.2, -3868.0],  # Northern ball diamond of Riverdale Park East, strip 15
+    [2737.8, -3868.0, 2757.5, -3865.0],  # Northern ball diamond of Riverdale Park East, strip 16
+    [2745.6, -3865.0, 2752.9, -3862.0],  # Northern ball diamond of Riverdale Park East, strip 17
+    [1824, -1833, 1838, -1806],  # Bare pale face of the old quarry wall north of the Brick Works ponds, part 1
+    [1842, -1822, 1870, -1808],  # Bare pale face of the old quarry wall north of the Brick Works ponds, part 2
+    [1866, -1830, 1884, -1814],  # Bare pale face of the old quarry wall north of the Brick Works ponds, part 3
+    [1884, -1842, 1896, -1810],  # Bare pale face of the old quarry wall north of the Brick Works ponds, part 4
+    [1894, -1826, 1918, -1810],  # Bare pale face of the old quarry wall north of the Brick Works ponds, part 5
+    [1948, -1826, 1978, -1809],  # Bare pale face of the old quarry wall north of the Brick Works ponds, part 6
+    [1984, -1860, 1990, -1842],  # Bare pale face of the old quarry wall north of the Brick Works ponds, part 7
+    [1986, -1870, 2000, -1860],  # Bare pale face of the old quarry wall north of the Brick Works ponds, part 8
+    [2460.1, -4416.0, 2471.9, -4413.0],  # Ball diamond of Riverdale Park West, in strips from south to north, since only boxes along the axes are possible
+    [2455.8, -4413.0, 2476.2, -4410.0],  # Ball diamond of Riverdale Park West, strip 2
+    [2453.7, -4410.0, 2478.3, -4407.0],  # Ball diamond of Riverdale Park West, strip 3
+    [2452.5, -4407.0, 2479.5, -4404.0],  # Ball diamond of Riverdale Park West, strip 4
+    [2452.0, -4404.0, 2480.0, -4401.0],  # Ball diamond of Riverdale Park West, strip 5
+    [2452.3, -4401.0, 2479.7, -4398.0],  # Ball diamond of Riverdale Park West, strip 6
+    [2453.2, -4398.0, 2478.8, -4395.0],  # Ball diamond of Riverdale Park West, strip 7
+    [2454.9, -4395.0, 2477.1, -4392.0],  # Ball diamond of Riverdale Park West, strip 8
+    [2458.2, -4392.0, 2473.8, -4389.0],  # Ball diamond of Riverdale Park West, strip 9
+    [2462.6, -4389.0, 2469.4, -4388.0],  # Ball diamond of Riverdale Park West, strip 10
+    [238, -783, 272, -752],  # City's 2025 aerial photo: excavated lot at the south-east corner of Mount Pleasant Road and Balliol Street
+    [-528, -140, -492, -110],  # City's 2025 aerial photo: building site north of Soudan Avenue and east of Holly Street, next to Raccoon Park, of which the map makes it a part
+    [-162, -30, -124, 4],  # City's 2025 aerial photo: building site at Soudan and Brownlow Avenues
+    [404, -545, 414, -480],  # City's 2025 aerial photo: eastern yard of Hodgson school, a building site
+    [58, -846, 104, -806],  # City's 2025 aerial photo: site of the unfinished tower between 221 and 265 Balliol Street
 ]
 # Groves of one kind: every tree within so many metres of the line `along` that is lower than `lower_than` and that nobody recorded. The taller ones are what they grew between.
 groves = [
@@ -180,6 +403,11 @@ groves = [
     { species = "Cherry, Japanese", within = 60, lower_than = 12, along = [[-6146, -6816], [-6166, -6827], [-6179, -6849], [-6180, -6906], [-6189, -6941], [-6183, -6993], [-6154, -7049], [-6154, -7137], [-6139, -7166], [-6105, -7197], [-6049, -7227]] },
 ]
 waterfront = [[-900, -10800, 6600, -5300]]     # trees that nobody recorded are cottonwoods, poplars and willows in the wild places here, not those of midtown gardens
+
+
+# A style of facade_styles.json for all houses of an area that nobody has described. Boxes are west, south, east and north edge in metres from the origin above.
+[house_styles]
+mid_century = [[2780, 2250, 4700, 4300]]  # Don Mills, built from 1953 on, north of the railway and east of Leslie Street
 
 
 # Which module in pipeline/adapters/ provides which kind of data. A kind that is left out does not exist here, and the model goes without it.
@@ -210,10 +438,11 @@ lines = [
 level = -83.25
 
 # Ponds on which swans live (pipeline/swans.py writes them into world/toronto-midtown/swans.json). at: any place on the water, in metres east and north of the
-# origin above. swans: how many; one that is on its own or a pair suits a small pond. That there are so many, and here, is made up: swans were on these lagoons a hundred years ago.
+# origin above. swans: how many; one that is on its own or a pair suits a small pond. jets: of water that spring from the pond, with how high in metres, after the owner's photo.
+# That there are so many swans, and here, is made up: swans were on these lagoons a hundred years ago.
 [swans]
 ponds = [
-    { name = "Duck Pond, Centreville", at = [1402, -9584], swans = 8 },
+    { name = "Duck Pond, Centreville", at = [1402, -9584], swans = 8, jets = [{ at = [1402.0, -9561.7], height = 2.0 }, { at = [1410.0, -9559.0], height = 2.0 }] },
     { name = "Pond at the Franklin Children's Garden", at = [1147, -9973], swans = 2 },
 ]
 

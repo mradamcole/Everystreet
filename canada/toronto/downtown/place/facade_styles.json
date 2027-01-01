@@ -57,6 +57,14 @@
       "upper": [["stucco", "#6f675d", 3], ["stucco", "#d8d4cb", 2], ["stucco", "#45474a", 2], ["wood", "#8a5d3b", 2]],
       "halves_differ": 0.0, "ground_window": {"large": 1}, "upper_window": {"large": 3, "wide_low": 2, "tall_pair": 2},
       "ornamental_gable": 0.0, "posts": [["steel", 1]], "shutters": 0.0, "arched": 0.0, "timbers": 0.0
+    },
+    {
+      "id": "mid_century", "seen": 0,
+      "description": "Houses of the 1950s and 1960s, as in Don Mills: brown, buff or red brick below and pale siding above, wide low windows, no porch, often a garage beside the door. Nobody has seen their fronts in an open photo, so this is a guess. 'seen' is 0, so it is only used where place.toml asks for it under [house_styles]",
+      "lower": [["brick", "#8a5f4b", 4], ["brick", "#b59a7c", 3], ["brick", "#9e5f4a", 3], ["brick", "#6f5647", 1]],
+      "upper": [["siding", "#dedacd", 4], ["siding", "#c3b9a2", 2], ["siding", "#9aa39c", 1], ["brick", "#a58468", 2]],
+      "halves_differ": 0.2, "ground_window": {"large": 5, "wide_low": 2}, "upper_window": {"wide_low": 4, "pair": 3},
+      "ornamental_gable": 0.0, "posts": [["steel", 2], ["square", 1]], "shutters": 0.1, "arched": 0.0, "timbers": 0.0
     }
   ],
   "trims": {"traditional": [["#eeece6", 9], ["#d8cfbc", 2], ["#4a3a30", 2], ["#2f3133", 2]], "modern": [["#1f2123", 1]]},

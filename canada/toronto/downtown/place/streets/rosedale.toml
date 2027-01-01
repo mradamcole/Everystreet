@@ -1,0 +1,2977 @@
+# From Bloor Street to Moore Avenue, between Yonge Street and Bayview Avenue: Rosedale and Moore Park.
+# Named in "street_files" of place.toml, whose streets come first. places/README.md explains every field.
+# Widths, sidewalks and lanes were measured on the outlines of the City (pipeline/measure_streets.py) or, for trails and drives, taken from the map. Main streets come first, as those that come first own the ground; trails come last.
+
+# From curb to curb, in metres; of a street in several widths, the one in the middle.
+[road_widths_m]
+"Bloor Street East" = 20.0
+"St. Clair Avenue East" = 8.6
+"Castle Frank Road" = 7.4
+"Crescent Road" = 6.5
+"Inglewood Drive" = 8.6
+"Ridge Drive" = 8.6
+"Douglas Drive" = 8.5
+"Summerhill Avenue" = 7.5
+"Rosehill Avenue" = 9.1
+"Rowanwood Avenue" = 6.4
+"Sherbourne Street North" = 15.2
+"Moore Avenue" = 8.7
+"Rose Park Drive" = 8.5
+"Heath Street East" = 8.6
+"Douglas Crescent" = 7.4
+"Dale Avenue" = 6.5
+"Elm Avenue" = 7.4
+"Lamport Avenue" = 5.5
+"Hudson Drive" = 8.6
+"Astley Avenue" = 7.4
+"Carstowe Road" = 7.3
+"St Paul's Square" = 7.3
+"Aylmer Avenue" = 7.3
+"Jackes Avenue" = 7.3
+"Pleasant Boulevard" = 10.0
+"Roxborough Street East" = 7.4
+"Shaftesbury Avenue" = 7.1
+"Bennington Heights Drive" = 8.5
+"Garfield Avenue" = 7.4
+"Glen Elm Avenue" = 6.4
+"Price Street" = 7.8
+"Highland Avenue" = 7.3
+"Hampton Park Crescent" = 8.4
+"Maple Avenue" = 7.4
+"South Drive" = 7.4
+"Bin-Scarth Road" = 7.4
+"Rosedale Heights Drive" = 8.6
+"Whitehall Road" = 8.6
+"Park Road" = 7.4
+"Mathersfield Drive" = 8.0
+"Chestnut Park" = 6.5
+"Bayview Heights Drive" = 8.6
+"Welland Avenue" = 8.6
+"Alvin Avenue" = 7.4
+"Clifton Road" = 8.6
+"Woodlawn Avenue East" = 7.4
+"True Davidson Drive" = 8.4
+"McKenzie Avenue" = 6.6
+"Beaumont Road" = 6.3
+"Roxborough Drive" = 7.4
+"Standish Avenue" = 8.7
+"Glenrose Avenue" = 8.6
+"Avoca Avenue" = 9.7
+"Highland Crescent" = 8.6
+"Nesbitt Drive" = 7.2
+"Nanton Avenue" = 7.3
+"Highland Gardens" = 5.5
+"Collier Street" = 5.6
+"Summerhill Gardens" = 7.4
+"Wrentham Place" = 6.5
+"Cluny Drive" = 6.4
+"Moorehill Drive" = 8.1
+"Scrivener Square" = 9.1
+"Ferndale Avenue" = 7.4
+"Whitney Avenue" = 7.4
+"Harper Avenue" = 8.6
+"Sighthill Avenue" = 7.3
+"Rosedale Road" = 6.5
+"Pricefield Road" = 6.5
+"Red Oaks Crescent" = 8.7
+"Hawthorn Avenue" = 7.4
+"Asquith Avenue" = 8.8
+"Governors Road" = 6.8
+"Dunbar Road" = 5.6
+"Gregory Avenue" = 8.6
+"Kingsmere Road" = 8.7
+"Errington Avenue" = 8.5
+"Rose Park Crescent" = 8.6
+"St. Andrew's Gardens" = 7.3
+"Powell Avenue" = 7.3
+"Ancroft Place" = 8.7
+"Scarth Road" = 7.4
+"May Street" = 6.7
+"Edgar Avenue" = 7.3
+"Edgewood Crescent" = 7.4
+"Valley View" = 8.9
+"Maclennan Avenue" = 8.7
+"Avondale Road" = 6.1
+"Thornwood Road" = 6.4
+"Ottawa Street" = 5.4
+"Cornish Road" = 8.7
+"Rachael Street" = 8.2
+"Meredith Crescent" = 7.4
+"Tacoma Avenue" = 5.6
+"Scholfield Avenue" = 7.4
+"Old Bridle Path" = 6.2
+"Severn Street" = 8.2
+"Cluny Avenue" = 5.9
+"Jean Street" = 7.6
+"Pine Hill Road" = 5.4
+
+
+[[streets]]
+key = "bloor_east_4"
+name = "Bloor Street East"
+start = "Sherbourne Street"
+end = "Rosedale Valley Road"
+start_at = [1073.3, -3729.1]
+end_at = [1633.6, -3691.6]
+curbs = [9.98, -9.98]
+sidewalks = [[10.62, 12.16], [-12.53, -10.33]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-8.28, 8.28]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Sherbourne Street", "Sherbourne Street North", "Parliament Street"]
+margins = [0, 0]
+
+[[streets]]
+key = "bloor_east_6"
+name = "Bloor Street East"
+start = "Bayview Multi-Use Trail"
+end = "Lower Don River Trail"
+start_at = [2072.9, -3399.0]
+end_at = [2215.3, -3359.7]  # the whole bridge, so that it joins the next piece; the trail passes below
+curbs = [10.68, -10.68]
+sidewalks = [[10.84, 13.23], []]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-8.98, 8.98]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+margins = [75, 0]
+gardens = false
+
+[[streets]]
+key = "st_clair_east_4"
+name = "St. Clair Avenue East"
+start = "Avoca Avenue"
+end = "Inglewood Drive"
+start_at = [-6.3, -1899.5]
+end_at = [219.0, -1829.2]
+curbs = [8.23, -8.23]
+sidewalks = [[8.57, 11.24], [-10.64, -8.39]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.53, 6.53]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Avoca Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "st_clair_east_6"
+name = "St. Clair Avenue East"
+start = "Mount Pleasant Road"
+end = "Harper Avenue"
+start_at = [519.7, -1734.9]
+end_at = [1148.8, -1542.3]
+curbs = [4.29, -4.29]
+sidewalks = [[6.35, 7.81], [-7.63, -6.18]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "church_rosedale_4"
+name = "Church Street"
+start = "Collier Street"
+end = "Bloor Street East"
+start_at = [352.1, -3746.9]
+end_at = [569.5, -3884.5]
+curbs = [7.67, -7.67]
+sidewalks = [[7.83, 10.2], [-10.47, -7.83]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.97, 5.97]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Park Road", "Bloor Street East"]
+margins = [0, 0]
+
+[[streets]]
+key = "bloor_east_2"
+name = "Bloor Street East"
+start = "Church Street"
+end = "Mount Pleasant Road"
+start_at = [569.5, -3884.5]
+end_at = [858.3, -3795.4]
+curbs = [8.26, -8.26]
+sidewalks = [[8.42, 13.02], [-13.15, -8.42]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.56, 6.56]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Church Street", "Ted Rogers Way"]
+margins = [0, 0]
+
+[[streets]]
+key = "bloor_east_5"
+name = "Bloor Street East"
+start = "Rosedale Valley Road"
+end = "Bayview Avenue"
+start_at = [1633.6, -3691.6]
+end_at = [2073.4, -3400.8]  # the whole bridge, so that it joins the next piece; the trail passes below
+curbs = [10.72, -10.72]
+sidewalks = [[10.88, 13.09], []]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-9.02, 9.02]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Castle Frank Road"]
+margins = [0, 75]
+
+[[streets]]
+key = "st_clair_east_3"
+name = "St. Clair Avenue East"
+start = "Alvin Avenue"
+end = "Avoca Avenue"
+start_at = [-213.0, -1964.8]
+end_at = [-6.3, -1899.5]
+curbs = [7.08, -7.08]
+sidewalks = [[7.24, 9.62], [-9.77, -7.24]]
+lanes = { middle = 0.0, width = 3.44, count = 4 }
+drive = [-1.72, 1.72]
+ride = [-5.38, 5.38]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+signals_at = ["Ferndale Avenue", "Avoca Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "st_clair_east_5"
+name = "St. Clair Avenue East"
+start = "Inglewood Drive"
+end = "Mount Pleasant Road"
+start_at = [219.0, -1829.2]
+end_at = [508.3, -1738.7]
+curbs = [7.06, -7.06]
+sidewalks = [[7.22, 8.97], [-8.97, -7.22]]
+lanes = { middle = 0.0, width = 3.43, count = 4 }
+drive = [-1.71, 1.71]
+ride = [-5.36, 5.36]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "church_rosedale_1"
+name = "Church Street"
+start = "Yonge Street"
+end = "Collier Street"
+start_at = [192.8, -3687.9]
+end_at = [278.7, -3712.7]
+curbs = [7.68, -7.68]
+sidewalks = [[7.84, 10.05], [-10.35, -7.84]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.98, 5.98]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "bloor_east_1"
+name = "Bloor Street East"
+start = "Bloor Street West"
+end = "Church Street"
+start_at = [284.4, -3976.3]
+end_at = [569.5, -3884.5]
+curbs = [7.05, -7.05]
+sidewalks = [[7.21, 12.21], [-14.18, -7.21]]
+lanes = { middle = 0.0, width = 3.42, count = 4 }
+drive = [-1.71, 1.71]
+ride = [-5.35, 5.35]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Church Street"]
+margins = [75, 0]
+
+[[streets]]
+key = "bloor_east_3"
+name = "Bloor Street East"
+start = "Huntley Street"
+end = "Sherbourne Street"
+start_at = [878.5, -3789.2]
+end_at = [1073.3, -3729.1]
+curbs = [8.26, -8.26]
+sidewalks = [[8.42, 12.97], [-12.75, -8.42]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.56, 6.56]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Huntley Street", "Sherbourne Street", "Sherbourne Street North"]
+margins = [0, 0]
+
+[[streets]]
+key = "bloor_east_7"
+name = "Bloor Street East"
+start = "Lower Don River Trail"
+end = "Danforth Avenue"
+start_at = [2214.6, -3357.4]
+end_at = [2337.6, -3321.4]
+curbs = [10.7, -10.7]
+sidewalks = [[10.86, 13.24], [-13.47, -10.86]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-9.0, 9.0]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+margins = [0, 75]
+gardens = false
+
+[[streets]]
+key = "st_clair_east_1"
+name = "St. Clair Avenue East"
+start = "Alvin Avenue"
+end = "Yonge Street"
+start_at = [-213.0, -1964.8]
+end_at = [-347.6, -1998.2]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "church_rosedale_2"
+name = "Church Street"
+start = "Collier Street"
+end = "Collier Street"
+via = [[278.7, -3712.7], [352.1, -3746.9]]
+along = ["secondary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "st_clair_east_2"
+name = "St. Clair Avenue East"
+start = "Yonge Street"
+end = "Alvin Avenue"
+start_at = [-343.8, -2010.2]
+end_at = [-213.0, -1964.8]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "church_rosedale_3"
+name = "Church Street"
+start = "Collier Street"
+end = "Collier Street"
+via = [[352.1, -3746.9], [325.7, -3729.2], [278.7, -3712.7]]
+along = ["secondary"]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "castle_frank_2"
+name = "Castle Frank Road"
+start = "Hawthorn Avenue"
+end = "Bloor Street East"
+start_at = [1550.5, -3231.1]
+end_at = [1771.9, -3552.5]
+curbs = [3.71, -3.71]
+sidewalks = [[], [-5.34, -3.87]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.01, 2.01]
+numbers_grow = [0, -1]
+speed_limit = 50
+signals_at = ["Bloor Street East"]
+margins = [0, 75]
+
+[[streets]]
+key = "glen_5"
+name = "Glen Road"
+start = "Maple Avenue"
+end = "Highland Avenue"
+start_at = [1233.1, -3427.1]
+end_at = [1296.9, -2765.1]
+curbs = [4.48, -4.48]
+sidewalks = [[4.64, 6.62], [-6.38, -4.64]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.78, 2.78]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "crescent_road_1"
+name = "Crescent Road"
+start = "Yonge Street"
+end = "Mount Pleasant Road"
+start_at = [47.3, -3234.9]
+end_at = [733.0, -3058.5]
+curbs = [3.24, -3.24]
+sidewalks = [[3.4, 4.94], [-6.72, -5.36]]
+lanes = { middle = 0.0, width = 3.14, count = 2 }
+drive = [-1.57, 1.57]
+ride = [-1.54, 1.54]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "rosedale_path_2"
+name = "Path"
+start = "Roxborough Drive"
+end = "Highland Avenue"
+via = [[1039.4, -2650.7], [1022.5, -2663.5], [1036.7, -2670.6], [1039.4, -2650.7]]
+along = ["tertiary"]
+curbs = [4.25, -4.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 4.05, count = 2 }
+drive = [-2.12, 2.12]
+ride = [-2.12, 2.12]
+numbers_grow = [0, 1]
+surface = "asphalt"
+margins = [75, 75]
+
+[[streets]]
+key = "inglewood_4"
+name = "Inglewood Drive"
+start = "Mount Pleasant Road"
+end = "Rosedale Heights Drive"
+start_at = [506.7, -1960.5]
+end_at = [1315.4, -1713.3]
+curbs = [4.28, -4.28]
+sidewalks = [[6.01, 7.48], [-5.71, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "ridge"
+name = "Ridge Drive"
+start = "Ridge Drive Park"
+end = "Maclennan Avenue"
+start_at = [472.4, -2256.7]
+end_at = [875.3, -2132.0]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 5.92], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "douglas_1"
+name = "Douglas Drive"
+start = "Highland Crescent"
+end = "Glen Road"
+start_at = [597.7, -2525.0]
+end_at = [1378.8, -2269.4]
+curbs = [4.24, -4.24]
+sidewalks = [[7.01, 8.53], [-7.51, -5.9]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.54, 2.54]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "rosedale_valley_2"
+name = "Rosedale Valley Road"
+start = "Aylmer Avenue"
+end = "Mount Pleasant Road"
+start_at = [383.1, -3600.4]
+end_at = [833.2, -3640.2]
+curbs = [4.48, -4.48]
+sidewalks = [[4.64, 6.06], [-8.58, -6.35]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.78, 2.78]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Park Road"]
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "summerhill_1"
+name = "Summerhill Avenue"
+start = "Yonge Street"
+end = "Shaftesbury Avenue"
+start_at = [-167.3, -2559.2]
+end_at = [299.9, -2500.3]
+curbs = [3.73, -3.73]
+sidewalks = [[3.89, 5.46], [-5.16, -3.89]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.03, 2.03]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "rosehill"
+name = "Rosehill Avenue"
+start = "Yonge Street"
+end = "Avoca Avenue"
+start_at = [-278.2, -2210.5]
+end_at = [114.1, -2085.9]
+curbs = [4.55, -4.55]
+sidewalks = [[4.71, 6.16], [-6.81, -4.71]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.85, 2.85]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "rowanwood"
+name = "Rowanwood Avenue"
+start = "Yonge Street"
+end = "Thornwood Road"
+start_at = [-29.4, -2993.7]
+end_at = [438.6, -2797.2]
+curbs = [3.21, -3.21]
+sidewalks = [[7.68, 8.97], [-8.91, -7.54]]
+lanes = { middle = 0.0, width = 3.11, count = 2 }
+drive = [-1.56, 1.56]
+ride = [-1.51, 1.51]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "sherbourne_north_1"
+name = "Sherbourne Street North"
+start = "South Drive"
+end = "Elm Avenue"
+start_at = [931.5, -3257.8]
+end_at = [987.3, -3430.3]
+curbs = [6.11, -6.11]
+sidewalks = [[7.95, 9.79], [-9.57, -7.79]]
+lanes = { middle = 0.0, width = 2.95, count = 4 }
+drive = [-1.48, 1.48]
+ride = [-4.41, 4.41]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "moore_1"
+name = "Moore Avenue"
+start = "Inglewood Drive"
+end = "Mount Pleasant Road"
+start_at = [86.2, -1486.2]
+end_at = [395.5, -1386.2]
+curbs = [4.36, -4.36]
+sidewalks = [[], [-8.43, -7.13]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.66, 2.66]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "rose_park_4"
+name = "Rose Park Drive"
+start = "Mount Pleasant Road"
+end = "Hudson Drive"
+start_at = [486.4, -1631.4]
+end_at = [926.6, -1497.2]
+curbs = [4.27, -4.27]
+sidewalks = [[6.22, 7.72], [-8.37, -6.92]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "heath_east_1"
+name = "Heath Street East"
+start = "Yonge Street"
+end = "Double Indemnity"
+start_at = [-411.3, -1795.0]
+end_at = [-149.5, -1712.4]
+curbs = [3.65, -3.65]
+sidewalks = [[3.81, 5.33], [-5.33, -3.81]]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.77, 1.77]
+ride = [-1.95, 1.95]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "douglas_4"
+name = "Douglas Crescent"
+start = "Governors Road"
+end = "Nesbitt Drive"
+start_at = [1726.1, -1669.9]
+end_at = [1782.1, -1422.7]
+curbs = [3.68, -3.68]
+sidewalks = [[6.34, 7.61], []]
+lanes = { middle = 0.0, width = 3.58, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.98, 1.98]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "dale"
+name = "Dale Avenue"
+start = "Glen Road"
+end = "Castle Frank Road"
+start_at = [1215.2, -3590.3]
+end_at = [1720.4, -3407.2]
+curbs = [3.27, -3.27]
+sidewalks = [[4.46, 6.31], []]
+lanes = { middle = 0.0, width = 3.17, count = 2 }
+drive = [-1.58, 1.58]
+ride = [-1.57, 1.57]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "elm"
+name = "Elm Avenue"
+start = "Castle Frank Road"
+end = "Mount Pleasant Road"
+start_at = [1434.5, -3236.7]
+end_at = [806.7, -3485.3]
+curbs = [3.69, -3.69]
+sidewalks = [[3.85, 5.48], [-8.37, -6.73]]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-1.99, 1.99]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "glen_3"
+name = "Glen Road"
+start = "Highland Avenue"
+end = "Summerhill Avenue"
+start_at = [1296.9, -2765.1]
+end_at = [1336.9, -2134.8]
+curbs = [3.84, -3.84]
+sidewalks = [[5.01, 6.77], [-5.64, -4.1]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.14, 2.14]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "lamport"
+name = "Lamport Avenue"
+start = "Crescent Road"
+end = "May Square"
+start_at = [934.5, -3105.4]
+end_at = [1034.3, -3032.0]
+curbs = [2.76, -2.76]
+sidewalks = [[2.92, 4.07], []]
+lanes = { middle = 0.0, width = 2.66, count = 2 }
+drive = [-1.33, 1.33]
+ride = [-1.38, 1.38]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "hudson_1"
+name = "Hudson Drive"
+start = "Moore Avenue"
+end = "St. Clair Avenue East"
+start_at = [685.8, -1304.9]
+end_at = [1053.4, -1567.4]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 5.99], [-6.02, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "astley"
+name = "Astley Avenue"
+start = "Standish Avenue"
+end = "Douglas Drive"
+start_at = [1466.4, -1780.5]
+end_at = [1659.6, -2011.6]
+curbs = [3.69, -3.69]
+sidewalks = [[3.85, 5.4], [-5.24, -3.85]]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.99, 1.99]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "carstowe"
+name = "Carstowe Road"
+start = "Mount Pleasant Road"
+end = "Maclennan Avenue"
+start_at = [489.2, -2352.7]
+end_at = [925.1, -2215.2]
+curbs = [3.65, -3.65]
+sidewalks = [[3.81, 5.31], []]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.95, -1.95]
+numbers_grow = [1, 0]
+speed_limit = 30
+one_way = true
+is_main = true
+margins = [75, 75]
+gardens = false
+
+[[streets]]
+key = "st_pauls_square"
+name = "St Paul's Square"
+start = "Asquith Avenue"
+end = "Bloor Street East"
+start_at = [590.5, -3756.1]
+end_at = [631.6, -3865.3]
+curbs = [3.65, -3.65]
+sidewalks = [[3.81, 5.57], [-8.06, -5.43]]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.78, 1.78]
+ride = [-1.95, 1.95]
+numbers_grow = [0, -1]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "aylmer"
+name = "Aylmer Avenue"
+start = "Yonge Street"
+end = "Rosedale Valley Road"
+start_at = [95.8, -3385.9]
+end_at = [383.1, -3600.4]
+curbs = [3.67, -3.67]
+sidewalks = [[3.83, 5.36], []]
+lanes = { middle = 0.0, width = 3.57, count = 2 }
+drive = [-1.78, 1.78]
+ride = [-1.97, 1.97]
+numbers_grow = [1, 0]
+speed_limit = 50
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "jackes"
+name = "Jackes Avenue"
+start = "Yonge Street"
+end = "Woodlawn Avenue East"
+start_at = [-235.8, -2344.2]
+end_at = [-46.3, -2282.2]
+curbs = [3.63, -3.63]
+sidewalks = [[3.79, 5.49], [-5.51, -3.79]]
+lanes = { middle = 0.0, width = 3.53, count = 2 }
+drive = [-1.76, 1.76]
+ride = [-1.93, 1.93]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "pleasant"
+name = "Pleasant Boulevard"
+start = "Yonge Street"
+end = "Avoca Avenue"
+start_at = [-310.6, -2111.9]
+end_at = [51.1, -1958.7]
+curbs = [5.01, -5.01]
+sidewalks = [[5.17, 6.66], [-6.88, -5.17]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.31, 3.31]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "roxborough_east"
+name = "Roxborough Street East"
+start = "Yonge Street"
+end = "Mount Pleasant Road"
+start_at = [16.2, -3137.2]
+end_at = [665.2, -2942.3]
+curbs = [3.69, -3.69]
+sidewalks = [[8.43, 9.7], [-5.31, -3.85]]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.99, 1.99]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "shaftesbury_2"
+name = "Shaftesbury Avenue"
+start = "Summerhill Avenue"
+end = "Yonge Street"
+start_at = [299.9, -2500.3]
+end_at = [-127.8, -2680.9]
+curbs = [3.57, -3.57]
+sidewalks = [[3.73, 4.82], [-5.3, -3.73]]
+lanes = { middle = 0.0, width = 3.47, count = 2 }
+drive = [-1.73, 1.73]
+ride = [-1.87, 1.87]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "bennington_heights_1"
+name = "Bennington Heights Drive"
+start = "Heath Street East"
+end = "Bayview Heights Drive"
+start_at = [1218.6, -1290.0]
+end_at = [1645.9, -1344.5]
+curbs = [4.23, -4.23]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.53, 2.53]
+numbers_grow = [1, 0]
+margins = [75, 0]
+
+[[streets]]
+key = "garfield"
+name = "Garfield Avenue"
+start = "Errington Avenue"
+end = "Mount Pleasant Road"
+start_at = [1054.1, -1894.0]
+end_at = [492.8, -2001.3]
+curbs = [3.72, -3.72]
+sidewalks = [[4.12, 5.82], [-5.38, -3.88]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.02, 2.02]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "heath_east_3"
+name = "Heath Street East"
+start = "Inglewood Drive"
+end = "Mount Pleasant Road"
+start_at = [129.3, -1630.8]
+end_at = [441.5, -1532.1]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 5.97], [-7.48, -6.18]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "glen_elm"
+name = "Glen Elm Avenue"
+start = "Yonge Street"
+end = "Alvin Avenue"
+start_at = [-435.5, -1654.3]
+end_at = [-267.1, -1601.7]
+curbs = [3.22, -3.22]
+sidewalks = [[5.56, 6.86], []]
+lanes = { middle = 0.0, width = 3.12, count = 2 }
+drive = [-1.56, 1.56]
+ride = [-1.52, 1.52]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "price"
+name = "Price Street"
+start = "Yonge Street"
+end = "Rowanwood Avenue"
+start_at = [-54.2, -2914.2]
+end_at = [109.3, -2864.4]
+curbs = [3.9, -3.9]
+sidewalks = [[4.06, 5.37], [-5.34, -4.06]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.2, 2.2]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "highland_2"
+name = "Highland Avenue"
+start = "Highland Gardens"
+end = "Scholfield Avenue"
+start_at = [683.6, -2606.3]
+end_at = [1022.0, -2660.1]
+curbs = [3.67, -3.67]
+sidewalks = [[], [-5.28, -3.83]]
+lanes = { middle = 0.0, width = 3.57, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.97, 1.97]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "hampton_park"
+name = "Hampton Park Crescent"
+start = "True Davidson Drive"
+end = "True Davidson Drive"
+start_at = [2051.4, -1426.8]
+end_at = [2145.9, -1585.4]
+curbs = [4.22, -4.22]
+sidewalks = [[], [-7.89, -6.41]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.52, 2.52]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "maple"
+name = "Maple Avenue"
+start = "Elm Avenue"
+end = "Dale Avenue"
+start_at = [987.3, -3430.3]
+end_at = [1448.5, -3490.8]
+curbs = [3.71, -3.71]
+sidewalks = [[3.87, 5.42], [-5.32, -3.87]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.01, 2.01]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "south_3"
+name = "South Drive"
+start = "Crescent Road"
+end = "Milkman's Lane"
+start_at = [996.0, -3172.3]
+end_at = [1282.7, -3146.6]
+curbs = [4.21, -4.21]
+sidewalks = [[4.37, 5.75], [-5.57, -4.37]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.51, 2.51]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "bin_scarth"
+name = "Bin-Scarth Road"
+start = "Highland Avenue"
+end = "Roxborough Drive"
+start_at = [1145.6, -2692.3]
+end_at = [1714.2, -2511.7]
+curbs = [3.7, -3.7]
+sidewalks = [[3.86, 5.32], [-8.25, -6.42]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.0, 2.0]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "rosedale_heights_2"
+name = "Rosedale Heights Drive"
+start = "Errington Avenue"
+end = "Inglewood Drive"
+start_at = [1082.9, -1988.9]
+end_at = [1315.4, -1713.3]
+curbs = [4.26, -4.26]
+sidewalks = [[4.42, 6.0], [-6.1, -4.69]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "inglewood_3"
+name = "Inglewood Drive"
+start = "St. Clair Avenue East"
+end = "Mount Pleasant Road"
+start_at = [219.0, -1829.2]
+end_at = [492.3, -1965.1]
+curbs = [4.38, -4.38]
+sidewalks = [[8.18, 9.29], [-5.95, -4.54]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.68, 2.68]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [0, 0]
+
+[[streets]]
+key = "whitehall"
+name = "Whitehall Road"
+start = "Mount Pleasant Road"
+end = "Maclennan Avenue"
+start_at = [516.1, -2438.9]
+end_at = [960.2, -2308.9]
+curbs = [4.28, -4.28]
+sidewalks = [[6.99, 8.46], [-8.42, -6.93]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "douglas_2"
+name = "Douglas Drive"
+start = "Glen Road"
+end = "Glen Road"
+start_at = [1378.8, -2269.4]
+end_at = [1503.6, -2083.1]
+curbs = [4.24, -4.24]
+sidewalks = [[8.58, 9.9], [-7.85, -6.33]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.54, 2.54]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "park_rosedale_1"
+name = "Park Road"
+start = "Collier Street"
+end = "South Drive"
+start_at = [425.8, -3728.2]
+end_at = [690.5, -3266.6]
+curbs = [3.69, -3.69]
+sidewalks = [[4.76, 6.1], []]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.99, 1.99]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Rosedale Valley Road"]
+margins = [0, 75]
+
+[[streets]]
+key = "mathersfield_1"
+name = "Mathersfield Drive"
+start = "Grapes of Wrath"
+end = "Pricefield Road"
+via = [[331.7, -2587.0], [279.8, -2632.4]]
+along = ["residential"]
+curbs = [5.18, -5.18]
+sidewalks = [[7.26, 8.87], [-8.68, -7.21]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.48, 3.48]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "chestnut_park_1"
+name = "Chestnut Park"
+start = "Roxborough Street East"
+end = "Roxborough Street East"
+start_at = [94.1, -3111.2]
+end_at = [567.5, -2963.2]
+curbs = [3.27, -3.27]
+sidewalks = [[8.48, 9.69], [-9.03, -7.53]]
+lanes = { middle = 0.0, width = 3.17, count = 2 }
+drive = [-1.58, 1.58]
+ride = [-1.57, 1.57]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "bayview_heights"
+name = "Bayview Heights Drive"
+start = "Bayview Avenue"
+end = "Moorehill Drive"
+start_at = [1470.9, -1138.7]
+end_at = [1583.8, -1519.6]
+curbs = [4.32, -4.32]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, -1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "welland"
+name = "Welland Avenue"
+start = "Moore Avenue"
+end = "Inglewood Drive"
+start_at = [655.3, -1304.8]
+end_at = [877.7, -1848.4]
+curbs = [4.28, -4.28]
+sidewalks = [[4.44, 5.93], [-6.03, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "alvin"
+name = "Alvin Avenue"
+start = "Glen Elm Avenue"
+end = "St. Clair Avenue East"
+start_at = [-306.2, -1613.6]
+end_at = [-231.6, -1974.2]
+curbs = [3.7, -3.7]
+sidewalks = [[3.86, 5.33], [-5.5, -3.86]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.0, 2.0]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "clifton_1"
+name = "Clifton Road"
+start = "Moore Avenue"
+end = "Heath Street East"
+start_at = [295.3, -1419.6]
+end_at = [340.2, -1564.5]
+curbs = [4.26, -4.26]
+sidewalks = [[6.36, 7.7], [-7.86, -6.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "woodlawn_east"
+name = "Woodlawn Avenue East"
+start = "Summerhill Path"
+end = "Yonge Street"
+start_at = [78.7, -2378.9]
+end_at = [-197.3, -2465.0]
+curbs = [3.71, -3.71]
+sidewalks = [[3.87, 4.82], [-5.59, -3.87]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.01, 2.01]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "true_davidson"
+name = "True Davidson Drive"
+start = "Nesbitt Drive"
+end = "Bayview Avenue"
+start_at = [1841.3, -1348.7]
+end_at = [2157.7, -1654.0]
+curbs = [4.21, -4.21]
+sidewalks = [[5.73, 7.27], [-7.64, -6.17]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.51, 2.51]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "mckenzie"
+name = "McKenzie Avenue"
+start = "Dale Avenue"
+end = "Castle Frank Road"
+start_at = [1525.8, -3467.0]
+end_at = [1737.1, -3484.9]
+curbs = [3.28, -3.28]
+sidewalks = [[], [-6.93, -5.13]]
+lanes = { middle = 0.0, width = 3.18, count = 2 }
+drive = [-1.59, 1.59]
+ride = [-1.58, 1.58]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "south_4"
+name = "South Drive"
+start = "Elm Avenue"
+end = "Glen Road"
+start_at = [1292.5, -3284.1]
+end_at = [1235.1, -3143.2]
+curbs = [3.74, -3.74]
+sidewalks = [[5.68, 7.35], [-5.49, -3.9]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.04, 2.04]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "beaumont"
+name = "Beaumont Road"
+start = "Glen Road"
+end = "Park Drive Reservation Trail"
+start_at = [1273.9, -2852.4]
+end_at = [1559.6, -2860.5]
+curbs = [3.17, -3.17]
+sidewalks = [[3.33, 4.46], []]
+lanes = { middle = 0.0, width = 3.07, count = 2 }
+drive = [-1.53, 1.53]
+ride = [-1.47, 1.47]
+numbers_grow = [1, 0]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "south_1"
+name = "South Drive"
+start = "Crescent Road"
+end = "Mount Pleasant Road"
+start_at = [590.2, -3060.6]
+end_at = [753.7, -3300.6]
+curbs = [3.25, -3.25]
+sidewalks = [[3.41, 4.72], [-4.63, -3.41]]
+lanes = { middle = 0.0, width = 3.15, count = 2 }
+drive = [-1.58, 1.58]
+ride = [-1.55, 1.55]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "roxborough_1"
+name = "Roxborough Drive"
+start = "Highland Avenue"
+end = "Mount Pleasant Road"
+start_at = [1026.6, -2669.1]
+end_at = [614.5, -2803.2]
+curbs = [3.68, -3.68]
+sidewalks = [[3.84, 5.29], []]
+lanes = { middle = 0.0, width = 3.58, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.98, 1.98]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "rosedale_heights_1"
+name = "Rosedale Heights Drive"
+start = "Ridge Drive"
+end = "Errington Avenue"
+start_at = [578.5, -2145.0]
+end_at = [1082.9, -1988.9]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.92], [-6.0, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "rosedale_valley_1"
+name = "Rosedale Valley Road"
+start = "Rosedale Ravine Lands Trail"
+end = "Aylmer Avenue"
+start_at = [249.6, -3401.0]
+end_at = [383.1, -3600.4]
+curbs = [3.64, -3.64]
+sidewalks = [[], [-19.94, -18.31]]
+lanes = { middle = 0.0, width = 3.54, count = 2 }
+drive = [-1.77, 1.77]
+ride = [-1.94, 1.94]
+numbers_grow = [0, -1]
+speed_limit = 40
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "mathersfield_2"
+name = "Mathersfield Drive"
+start = "Pricefield Road"
+end = "Shaftesbury Avenue"
+via = [[138.9, -2766.6], [331.7, -2616.1], [318.5, -2544.7]]
+along = ["residential"]
+curbs = [3.99, -3.99]
+sidewalks = [[5.71, 7.17], [-7.48, -5.89]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.29, 2.29]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "sherbourne_north_2"
+name = "Sherbourne Street North"
+start = "Elm Avenue"
+end = "Bloor Street East"
+start_at = [987.3, -3430.3]
+end_at = [1073.3, -3729.1]
+curbs = [7.61, -7.61]
+sidewalks = [[7.77, 9.76], [-9.92, -7.77]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-5.91, 5.91]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Bloor Street East", "Sherbourne Street"]
+margins = [0, 75]
+
+[[streets]]
+key = "standish"
+name = "Standish Avenue"
+start = "Astley Avenue"
+end = "Douglas Drive"
+start_at = [1490.1, -1794.4]
+end_at = [1575.5, -2047.5]
+curbs = [4.34, -4.34]
+sidewalks = [[8.36, 9.42], [-9.45, -8.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "chestnut_park_2"
+name = "Chestnut Park"
+start = "Roxborough Street East"
+end = "Cluny Drive"
+via = [[345.4, -3032.5], [318.8, -2946.9]]
+along = ["residential"]
+curbs = [3.31, -3.31]
+sidewalks = [[8.41, 9.66], [-9.75, -8.45]]
+lanes = { middle = 0.0, width = 3.21, count = 2 }
+drive = [-1.61, 1.61]
+ride = [-1.61, 1.61]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "heath_east_4"
+name = "Heath Street East"
+start = "Mount Pleasant Road"
+end = "Hudson Drive"
+start_at = [453.0, -1528.7]
+end_at = [796.2, -1421.8]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.92], [-7.61, -6.07]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "glenrose_2"
+name = "Glenrose Avenue"
+start = "Mount Pleasant Road"
+end = "Hudson Drive"
+start_at = [544.9, -1836.0]
+end_at = [1026.8, -1688.3]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.66], [-5.97, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "avoca"
+name = "Avoca Avenue"
+start = "Rosehill Avenue"
+end = "St. Clair Avenue East"
+start_at = [114.1, -2085.9]
+end_at = [-6.3, -1899.5]
+curbs = [4.87, -4.87]
+sidewalks = [[5.03, 6.59], [-7.53, -5.6]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.17, 3.17]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["St. Clair Avenue East"]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "highland_1"
+name = "Highland Crescent"
+start = "Summerhill Avenue"
+end = "Douglas Drive"
+start_at = [545.3, -2391.8]
+end_at = [597.7, -2525.0]
+curbs = [4.3, -4.3]
+sidewalks = [[], [-5.97, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "inglewood_1"
+name = "Inglewood Drive"
+start = "Moore Avenue"
+end = "Heath Street East"
+start_at = [86.2, -1486.2]
+end_at = [129.3, -1630.8]
+curbs = [4.38, -4.38]
+sidewalks = [[7.84, 9.49], [-5.92, -4.54]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.68, 2.68]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "roxborough_3"
+name = "Roxborough Drive"
+start = "Glen Road"
+end = "Bin-Scarth Road"
+start_at = [1396.6, -2372.2]
+end_at = [1633.9, -2534.5]
+curbs = [3.73, -3.73]
+sidewalks = [[3.89, 5.39], [-5.44, -3.89]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.03, 2.03]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "nesbitt"
+name = "Nesbitt Drive"
+start = "Governors Road"
+end = "Bayview Avenue"
+start_at = [1717.4, -1665.0]
+end_at = [1871.0, -1305.4]
+curbs = [3.61, -3.61]
+sidewalks = [[3.77, 4.89], [-7.18, -5.77]]
+lanes = { middle = 0.0, width = 3.51, count = 2 }
+drive = [-1.75, 1.75]
+ride = [-1.91, 1.91]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "nanton"
+name = "Nanton Avenue"
+start = "Castle Frank Road"
+end = "Dale Avenue"
+start_at = [1434.5, -3236.7]
+end_at = [1510.7, -3471.7]
+curbs = [3.67, -3.67]
+sidewalks = [[], [-5.63, -3.83]]
+lanes = { middle = 0.0, width = 3.57, count = 2 }
+drive = [-1.78, 1.78]
+ride = [-1.97, 1.97]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "south_2"
+name = "South Drive"
+start = "Mount Pleasant Road"
+end = "Crescent Road"
+start_at = [765.8, -3301.0]
+end_at = [996.0, -3172.3]
+curbs = [3.68, -3.68]
+sidewalks = [[5.73, 6.87], [-5.73, -4.39]]
+lanes = { middle = 0.0, width = 3.58, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.98, 1.98]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [0, 0]
+
+[[streets]]
+key = "highland_gardens"
+name = "Highland Gardens"
+start = "Highland Avenue"
+end = "Highland Avenue"
+via = [[683.6, -2606.3], [658.6, -2599.5], [644.1, -2614.9], [683.6, -2606.3]]
+along = ["residential"]
+curbs = [2.76, -2.76]
+sidewalks = [[2.92, 3.83], [-5.01, -3.33]]
+lanes = { middle = 0.0, width = 2.66, count = 2 }
+drive = [-1.33, 1.33]
+ride = [-1.38, 1.38]
+numbers_grow = [0, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "roxborough_2"
+name = "Roxborough Drive"
+start = "Highland Avenue"
+end = "Glen Road"
+start_at = [1039.4, -2650.7]
+end_at = [1383.2, -2420.4]
+curbs = [3.72, -3.72]
+sidewalks = [[3.88, 5.45], [-5.33, -3.88]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.02, 2.02]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "hudson_2"
+name = "Hudson Drive"
+start = "St. Clair Avenue East"
+end = "Rosedale Heights Drive"
+start_at = [1053.4, -1567.4]
+end_at = [1174.9, -1960.2]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.93], [-5.85, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "douglas_3"
+name = "Douglas Drive"
+start = "Glen Road"
+end = "Astley Avenue"
+start_at = [1471.6, -2092.7]
+end_at = [1703.9, -1997.4]
+curbs = [3.91, -3.91]
+sidewalks = [[4.07, 5.42], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.21, 2.21]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "rosedale_valley_3"
+name = "Rosedale Valley Road"
+start = "Mount Pleasant Road"
+end = "Sherbourne Street North"
+start_at = [845.5, -3640.7]
+end_at = [1048.3, -3635.0]
+curbs = [4.3, -4.3]
+sidewalks = [[], [-7.59, -5.51]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "collier_2"
+name = "Collier Street"
+start = "Church Street"
+end = "Hazeldean Trail"
+start_at = [370.8, -3729.9]
+end_at = [574.8, -3682.1]
+curbs = [2.79, -2.79]
+sidewalks = [[2.95, 4.23], [-4.18, -2.95]]
+lanes = { middle = 0.0, width = 2.69, count = 2 }
+drive = [-1.34, 1.34]
+ride = [-1.39, 1.39]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "summerhill_gardens"
+name = "Summerhill Gardens"
+start = "Summerhill Avenue"
+end = "Shaftesbury Avenue"
+start_at = [170.0, -2453.6]
+end_at = [299.9, -2500.3]
+curbs = [3.69, -3.69]
+sidewalks = [[3.85, 5.27], [-5.25, -3.85]]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.99, 1.99]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "wrentham"
+name = "Wrentham Place"
+start = "Crescent Road"
+end = "Roxborough Street East"
+start_at = [650.5, -3045.1]
+end_at = [618.8, -2948.8]
+curbs = [3.23, -3.23]
+sidewalks = [[3.39, 4.83], [-4.93, -3.39]]
+lanes = { middle = 0.0, width = 3.13, count = 2 }
+drive = [-1.57, 1.57]
+ride = [-1.53, 1.53]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "cluny_3"
+name = "Cluny Drive"
+start = "Roxborough Street East"
+end = "Cluny Avenue"
+start_at = [278.5, -3053.9]
+end_at = [336.1, -3269.3]
+curbs = [3.19, -3.19]
+sidewalks = [[8.11, 9.68], [-4.74, -3.35]]
+lanes = { middle = 0.0, width = 3.09, count = 2 }
+drive = [-1.55, 1.55]
+ride = [-1.49, 1.49]
+numbers_grow = [0, 1]
+speed_limit = 30
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "moore_2"
+name = "Moore Avenue"
+start = "Mount Pleasant Road"
+end = "Welland Avenue"
+start_at = [406.9, -1382.6]
+end_at = [655.3, -1304.8]
+curbs = [4.24, -4.24]
+sidewalks = [[4.4, 5.59], [-7.12, -4.4]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.54, 2.54]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "moorehill"
+name = "Moorehill Drive"
+start = "Bennington Heights Drive"
+end = "Bayview Heights Drive"
+start_at = [1400.0, -1405.5]
+end_at = [1583.8, -1519.6]
+curbs = [4.06, -4.06]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.36, 2.36]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "clifton_3"
+name = "Clifton Road"
+start = "Mount Pleasant Road"
+end = "Rose Park Drive"
+start_at = [488.7, -1934.9]
+end_at = [395.6, -1663.5]
+curbs = [4.28, -4.28]
+sidewalks = [[4.44, 5.94], [-6.01, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "inglewood_2"
+name = "Inglewood Drive"
+start = "St. Clair Avenue East"
+end = "Heath Street East"
+start_at = [193.0, -1837.0]
+end_at = [125.5, -1639.0]
+curbs = [4.34, -4.34]
+sidewalks = [[4.5, 6.07], [-9.31, -7.87]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [0, 0]
+
+[[streets]]
+key = "scrivener_square_1"
+name = "Scrivener Square"
+start = "Yonge Street"
+end = "Yonge Street"
+start_at = [-75.9, -2840.5]
+end_at = [-5.7, -2812.4]
+curbs = [4.53, -4.53]
+sidewalks = [[], [-6.75, -4.69]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.83, 2.83]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "summerhill_2"
+name = "Summerhill Avenue"
+start = "Highland Crescent"
+end = "Maclennan Avenue"
+start_at = [545.3, -2391.8]
+end_at = [944.6, -2258.8]
+curbs = [3.02, -3.02]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.92, count = 2 }
+drive = [-1.46, 1.46]
+ride = [-1.32, 1.32]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "ferndale"
+name = "Ferndale Avenue"
+start = "Heath Street East"
+end = "St. Clair Avenue East"
+start_at = [-192.3, -1779.5]
+end_at = [-141.2, -1941.9]
+curbs = [3.7, -3.7]
+sidewalks = [[3.86, 5.33], [-5.22, -3.86]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.0, 2.0]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["St. Clair Avenue East"]
+margins = [75, 75]
+
+[[streets]]
+key = "glen_6"
+name = "Glen Road"
+start = "Maple Avenue"
+end = "Dale Avenue"
+start_at = [1167.9, -3442.3]
+end_at = [1215.2, -3590.3]
+curbs = [3.67, -3.67]
+sidewalks = [[3.83, 5.1], [-5.25, -3.83]]
+lanes = { middle = 0.0, width = 3.57, count = 2 }
+drive = [-1.78, 1.78]
+ride = [-1.97, 1.97]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "crescent_road_2"
+name = "Crescent Road"
+start = "Mount Pleasant Road"
+end = "South Drive"
+start_at = [758.2, -3071.9]
+end_at = [996.0, -3172.3]
+curbs = [3.77, -3.77]
+sidewalks = [[5.77, 7.33], [-5.21, -3.93]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.07, 2.07]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "highland_3"
+name = "Highland Avenue"
+start = "Roxborough Drive"
+end = "Glen Road"
+start_at = [1043.9, -2663.3]
+end_at = [1296.9, -2765.1]
+curbs = [3.73, -3.73]
+sidewalks = [[], [-5.55, -3.89]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.03, 2.03]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "whitney"
+name = "Whitney Avenue"
+start = "Glen Road"
+end = "Roxborough Drive"
+start_at = [1365.2, -2492.7]
+end_at = [1686.5, -2398.7]
+curbs = [3.72, -3.72]
+sidewalks = [[3.88, 5.35], [-5.39, -3.88]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.02, 2.02]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "harper"
+name = "Harper Avenue"
+start = "St. Clair Avenue East"
+end = "Rosedale Heights Drive"
+start_at = [1148.8, -1542.3]
+end_at = [1257.0, -1876.3]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.93], [-5.76, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "sighthill"
+name = "Sighthill Avenue"
+start = "Inglewood Drive"
+end = "Ridge Drive"
+start_at = [624.9, -1925.0]
+end_at = [706.3, -2183.9]
+curbs = [3.67, -3.67]
+sidewalks = [[], [-5.55, -3.86]]
+lanes = { middle = 0.0, width = 3.57, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.97, 1.97]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "rosedale_1"
+name = "Rosedale Road"
+start = "Crescent Road"
+end = "Avondale Road"
+start_at = [416.1, -3137.7]
+end_at = [465.6, -3340.6]
+curbs = [3.08, -3.08]
+sidewalks = [[3.24, 4.39], []]
+lanes = { middle = 0.0, width = 2.98, count = 2 }
+drive = [-1.49, 1.49]
+ride = [-1.38, 1.38]
+numbers_grow = [0, -1]
+margins = [75, 0]
+
+[[streets]]
+key = "pricefield"
+name = "Pricefield Road"
+start = "Thornwood Road"
+end = "Mathersfield Drive"
+start_at = [390.3, -2699.1]
+end_at = [138.9, -2766.6]
+curbs = [3.27, -3.27]
+sidewalks = [[], [-9.23, -7.8]]
+lanes = { middle = 0.0, width = 3.17, count = 2 }
+drive = [-1.58, 1.58]
+ride = [-1.57, 1.57]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "red_oaks"
+name = "Red Oaks Crescent"
+start = "Bayview Heights Drive"
+end = "Moorehill Drive"
+start_at = [1561.3, -1447.5]
+end_at = [1451.5, -1507.2]
+curbs = [4.35, -4.35]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.65, 2.65]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "hawthorn"
+name = "Hawthorn Avenue"
+start = "Castle Frank Road"
+end = "Dale Avenue"
+start_at = [1550.5, -3231.1]
+end_at = [1615.0, -3438.2]
+curbs = [3.68, -3.68]
+sidewalks = [[3.84, 5.3], [-5.28, -3.84]]
+lanes = { middle = 0.0, width = 3.58, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.98, 1.98]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "summerhill_3"
+name = "Summerhill Avenue"
+start = "Maclennan Avenue"
+end = "Glen Road"
+start_at = [944.6, -2258.8]
+end_at = [1336.9, -2134.8]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.96], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "asquith_1"
+name = "Asquith Avenue"
+start = "Park Road"
+end = "Yonge Street"
+start_at = [449.5, -3800.2]
+end_at = [247.0, -3860.8]
+curbs = [4.42, -4.42]
+sidewalks = [[4.58, 7.39], [-6.64, -4.58]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.72, 2.72]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "rose_park_2"
+name = "Rose Park Drive"
+start = "Inglewood Drive"
+end = "Clifton Road"
+start_at = [161.2, -1732.9]
+end_at = [395.6, -1663.5]
+curbs = [4.24, -4.24]
+sidewalks = [[6.38, 7.78], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.54, 2.54]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "governors_1"
+name = "Governors Road"
+start = "Douglas Crescent"
+end = "Douglas Crescent"
+start_at = [1724.4, -1664.1]
+end_at = [1861.0, -1486.7]
+curbs = [3.77, -3.77]
+sidewalks = [[6.28, 7.6], [-7.8, -6.53]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.07, 2.07]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "castle_frank_1"
+name = "Castle Frank Road"
+start = "Elm Avenue"
+end = "Hawthorn Avenue"
+start_at = [1434.5, -3236.7]
+end_at = [1550.5, -3231.1]
+curbs = [3.68, -3.68]
+sidewalks = [[], [-5.38, -3.84]]
+lanes = { middle = 0.0, width = 3.58, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.98, 1.98]
+numbers_grow = [1, 0]
+margins = [75, 0]
+
+[[streets]]
+key = "dunbar"
+name = "Dunbar Road"
+start = "South Drive"
+end = "Elm Avenue"
+start_at = [1031.5, -3163.5]
+end_at = [1114.6, -3354.1]
+curbs = [2.78, -2.78]
+sidewalks = [[2.94, 4.19], [-3.93, -2.94]]
+lanes = { middle = 0.0, width = 2.68, count = 2 }
+drive = [-1.34, 1.34]
+ride = [-1.39, 1.39]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "glen_1"
+name = "Glen Road"
+start = "Standish Avenue"
+end = "Douglas Drive"
+start_at = [1403.4, -1872.5]
+end_at = [1471.6, -2092.7]
+curbs = [3.6, -3.6]
+sidewalks = [[5.01, 6.36], [-5.25, -3.76]]
+lanes = { middle = 0.0, width = 3.5, count = 2 }
+drive = [-1.75, 1.75]
+ride = [-1.9, 1.9]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "gregory"
+name = "Gregory Avenue"
+start = "Summerhill Avenue"
+end = "Douglas Drive"
+start_at = [779.4, -2308.9]
+end_at = [826.5, -2456.5]
+curbs = [4.28, -4.28]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "park_rosedale_2"
+name = "Park Road"
+start = "Bloor Street East"
+end = "Collier Street"
+start_at = [485.3, -3911.6]
+end_at = [425.8, -3728.2]
+curbs = [4.64, -4.64]
+sidewalks = [[4.8, 8.07], [-9.04, -4.8]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.94, 2.94]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["Church Street"]
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "rosedale_3"
+name = "Rosedale Road"
+start = "Cluny Drive"
+end = "Park Road"
+via = [[388.6, -3403.1], [546.3, -3514.2]]
+along = ["residential"]
+curbs = [3.27, -3.27]
+sidewalks = [[], [-4.77, -3.43]]
+lanes = { middle = 0.0, width = 3.17, count = 2 }
+drive = [-1.59, 1.59]
+ride = [-1.57, 1.57]
+numbers_grow = [1, 0]
+margins = [0, 75]
+
+[[streets]]
+key = "kingsmere"
+name = "Kingsmere Road"
+start = "Moore Avenue"
+end = "Heath Street East"
+start_at = [489.3, -1356.8]
+end_at = [535.7, -1502.3]
+curbs = [4.34, -4.34]
+sidewalks = [[4.5, 6.05], [-5.9, -4.5]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "errington"
+name = "Errington Avenue"
+start = "Inglewood Drive"
+end = "Rosedale Heights Drive"
+start_at = [1026.0, -1801.7]
+end_at = [1082.9, -1988.9]
+curbs = [4.27, -4.27]
+sidewalks = [[4.43, 5.95], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "glenrose_1"
+name = "Glenrose Avenue"
+start = "Inglewood Drive"
+end = "Mount Pleasant Road"
+start_at = [302.2, -1915.7]
+end_at = [520.5, -1847.1]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.93], [-5.89, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "rose_park_1"
+name = "Rose Park Crescent"
+start = "Heath Street East"
+end = "Inglewood Drive"
+start_at = [51.4, -1661.2]
+end_at = [161.2, -1732.9]
+curbs = [4.3, -4.3]
+sidewalks = [[6.7, 8.13], [-8.24, -6.79]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "st_andrews_gardens"
+name = "St. Andrew's Gardens"
+start = "Douglas Drive"
+end = "Douglas Drive"
+start_at = [1063.0, -2369.8]
+end_at = [1303.6, -2300.2]
+curbs = [3.64, -3.64]
+sidewalks = [[3.8, 5.33], []]
+lanes = { middle = 0.0, width = 3.54, count = 2 }
+drive = [-1.77, 1.77]
+ride = [-1.94, 1.94]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "cluny_1"
+name = "Cluny Drive"
+start = "Chestnut Park"
+end = "Pricefield Road"
+start_at = [258.5, -2960.1]
+end_at = [233.3, -2750.1]
+curbs = [3.2, -3.2]
+sidewalks = [[7.54, 8.87], [-8.97, -7.68]]
+lanes = { middle = 0.0, width = 3.1, count = 2 }
+drive = [-1.55, 1.55]
+ride = [-1.5, 1.5]
+numbers_grow = [0, 1]
+margins = [0, 75]
+
+[[streets]]
+key = "bennington_heights_2"
+name = "Bennington Heights Drive"
+start = "Noel Avenue"
+end = "Noel Avenue"
+via = [[1652.4, -1330.2], [1650.2, -1351.0], [1669.7, -1345.2], [1652.4, -1330.2]]
+along = ["residential"]
+curbs = [3.75, -3.75]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.88, 1.88]
+ride = [-1.88, 1.88]
+numbers_grow = [0, 1]
+surface = "asphalt"
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "powell"
+name = "Powell Avenue"
+start = "Maple Avenue"
+end = "Dale Avenue"
+start_at = [1330.4, -3400.7]
+end_at = [1370.8, -3522.4]
+curbs = [3.67, -3.67]
+sidewalks = [[3.83, 5.26], [-5.38, -3.83]]
+lanes = { middle = 0.0, width = 3.57, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.97, 1.97]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "ancroft"
+name = "Ancroft Place"
+start = "Sherbourne Street North"
+end = "Rosedale Valley Road"
+start_at = [1027.6, -3561.6]
+end_at = [1122.0, -3574.1]
+curbs = [4.35, -4.35]
+sidewalks = [[6.92, 8.41], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.65, 2.65]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "scarth"
+name = "Scarth Road"
+start = "Mount Pleasant Road"
+end = "South Drive"
+start_at = [780.6, -3166.1]
+end_at = [851.6, -3272.9]
+curbs = [3.7, -3.7]
+sidewalks = [[4.17, 5.66], [-5.32, -3.86]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.0, 2.0]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "may"
+name = "May Street"
+start = "May Square"
+end = "South Drive"
+start_at = [1088.2, -2996.3]
+end_at = [1131.9, -3136.1]
+curbs = [3.34, -3.34]
+sidewalks = [[], [-6.65, -5.39]]
+lanes = { middle = 0.0, width = 3.24, count = 2 }
+drive = [-1.62, 1.62]
+ride = [-1.64, 1.64]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "edgar"
+name = "Edgar Avenue"
+start = "Maclennan Avenue"
+end = "Glen Road"
+start_at = [1023.1, -2503.6]
+end_at = [1298.8, -2469.7]
+curbs = [3.66, -3.66]
+sidewalks = [[5.36, 6.84], [-6.86, -5.35]]
+lanes = { middle = 0.0, width = 3.56, count = 2 }
+drive = [-1.78, 1.78]
+ride = [-1.96, 1.96]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "edgewood"
+name = "Edgewood Crescent"
+start = "Glen Road"
+end = "Glen Road"
+start_at = [1368.0, -2124.2]
+end_at = [1365.6, -1975.2]
+curbs = [3.71, -3.71]
+sidewalks = [[3.87, 5.33], [-5.21, -3.87]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.01, 2.01]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "valley_view"
+name = "Valley View"
+start = "Harper Avenue"
+end = "Harper Avenue"
+start_at = [1186.6, -1650.1]
+end_at = [1266.7, -1624.3]
+curbs = [4.46, -4.46]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.76, 2.76]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "maclennan_1"
+name = "Maclennan Avenue"
+start = "Old Bridle Path"
+end = "Inglewood Drive"
+start_at = [918.1, -2181.7]
+end_at = [817.0, -1865.8]
+curbs = [4.34, -4.34]
+sidewalks = [[4.5, 6.01], [-5.83, -4.5]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "avondale"
+name = "Avondale Road"
+start = "Rosedale Road"
+end = "Park Road"
+start_at = [474.7, -3351.4]
+end_at = [597.6, -3421.1]
+curbs = [3.06, -3.06]
+sidewalks = [[3.22, 4.45], [-4.74, -3.22]]
+lanes = { middle = 0.0, width = 2.96, count = 2 }
+drive = [-1.48, 1.48]
+ride = [-1.36, 1.36]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "cluny_2"
+name = "Cluny Drive"
+start = "Roxborough Street East"
+end = "Chestnut Park"
+start_at = [270.5, -3056.6]
+end_at = [235.3, -2974.4]
+curbs = [3.26, -3.26]
+sidewalks = [[6.53, 7.62], [-9.93, -8.71]]
+lanes = { middle = 0.0, width = 3.16, count = 2 }
+drive = [-1.58, 1.58]
+ride = [-1.56, 1.56]
+numbers_grow = [0, 1]
+margins = [0, 0]
+
+[[streets]]
+key = "thornwood"
+name = "Thornwood Road"
+start = "Chestnut Park"
+end = "Pricefield Road"
+start_at = [464.7, -2895.8]
+end_at = [390.3, -2699.1]
+curbs = [3.21, -3.21]
+sidewalks = [[7.89, 9.19], [-9.05, -7.69]]
+lanes = { middle = 0.0, width = 3.11, count = 2 }
+drive = [-1.56, 1.56]
+ride = [-1.51, 1.51]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "ottawa"
+name = "Ottawa Street"
+start = "Summerhill Avenue"
+end = "Shaftesbury Avenue"
+start_at = [102.2, -2475.6]
+end_at = [140.4, -2599.4]
+curbs = [2.7, -2.7]
+sidewalks = [[2.86, 4.29], [-3.86, -2.86]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.0, -1.0]
+numbers_grow = [0, -1]
+speed_limit = 40
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "cornish"
+name = "Cornish Road"
+start = "Moore Avenue"
+end = "Heath Street East"
+start_at = [188.5, -1453.6]
+end_at = [233.4, -1598.4]
+curbs = [4.35, -4.35]
+sidewalks = [[6.31, 7.54], [-7.59, -6.31]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.65, 2.65]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "asquith_2"
+name = "Asquith Avenue"
+start = "Church Street"
+end = "St Paul's Square"
+start_at = [488.5, -3787.6]
+end_at = [590.5, -3756.1]
+curbs = [3.65, -3.65]
+sidewalks = [[3.81, 5.47], [-9.1, -3.96]]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.78, 1.78]
+ride = [-1.95, 1.95]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "governors_2"
+name = "Governors Road"
+start = "Astley Avenue"
+end = "Douglas Crescent"
+start_at = [1610.5, -1859.4]
+end_at = [1718.9, -1672.7]
+curbs = [3.03, -3.03]
+sidewalks = [[3.19, 4.04], [-4.09, -3.19]]
+lanes = { middle = 0.0, width = 2.93, count = 2 }
+drive = [-1.46, 1.46]
+ride = [-1.33, 1.33]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "rachael"
+name = "Rachael Street"
+start = "Rosedale Valley Road"
+end = "Sherbourne Street North"
+start_at = [931.8, -3553.9]
+end_at = [1011.9, -3508.2]
+curbs = [4.12, -4.12]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.42, 2.42]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "maclennan_2"
+name = "Maclennan Avenue"
+start = "Summerhill Avenue"
+end = "Edgar Avenue"
+start_at = [944.6, -2258.8]
+end_at = [1023.1, -2503.6]
+curbs = [3.71, -3.71]
+sidewalks = [[3.87, 5.4], [-5.34, -3.87]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.01, 2.01]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "glen_2"
+name = "Glen Road"
+start = "Douglas Drive"
+end = "Summerhill Avenue"
+start_at = [1471.6, -2092.7]
+end_at = [1336.9, -2134.8]
+curbs = [3.74, -3.74]
+sidewalks = [[3.9, 5.21], [-5.36, -3.9]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.04, 2.04]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "meredith"
+name = "Meredith Crescent"
+start = "Park Road"
+end = "Mount Pleasant Road"
+start_at = [638.7, -3330.9]
+end_at = [757.6, -3347.9]
+curbs = [3.71, -3.71]
+sidewalks = [[3.87, 5.35], [-5.3, -3.87]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.01, 2.01]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "collier_1"
+name = "Collier Street"
+start = "Yonge Street"
+end = "Church Street"
+start_at = [217.7, -3763.7]
+end_at = [313.2, -3732.5]
+curbs = [2.76, -2.76]
+sidewalks = [[2.92, 5.34], [-5.48, -2.92]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.06, -1.06]
+numbers_grow = [1, 0]
+speed_limit = 30
+one_way = true
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "cluny_5"
+name = "Cluny Drive"
+start = "Cluny Avenue"
+end = "Rosedale Road"
+start_at = [336.1, -3269.3]
+end_at = [388.6, -3403.1]
+curbs = [4.31, -4.31]
+sidewalks = [[5.97, 7.43], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "chestnut_park_3"
+name = "Chestnut Park"
+start = "Roxborough Street East"
+end = "Thornwood Road"
+start_at = [480.4, -2990.4]
+end_at = [426.1, -2915.1]
+curbs = [3.34, -3.34]
+sidewalks = [[8.5, 9.59], [-9.69, -8.41]]
+lanes = { middle = 0.0, width = 3.24, count = 2 }
+drive = [-1.62, 1.62]
+ride = [-1.64, 1.64]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "heath_east_2"
+name = "Heath Street East"
+start = "Heath Crescent"
+end = "Inglewood Drive"
+start_at = [1.4, -1664.4]
+end_at = [125.5, -1639.0]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.94], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "tacoma"
+name = "Tacoma Avenue"
+start = "Shaftesbury Avenue"
+end = "Shaftesbury Place"
+start_at = [51.9, -2626.6]
+end_at = [33.5, -2565.9]
+curbs = [2.81, -2.81]
+sidewalks = [[2.97, 4.14], []]
+lanes = { middle = 0.0, width = 2.71, count = 2 }
+drive = [-1.36, 1.36]
+ride = [-1.41, 1.41]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "glen_4"
+name = "Glen Road"
+start = "Edgar Avenue"
+end = "Whitney Avenue"
+start_at = [1298.8, -2469.7]
+end_at = [1357.8, -2518.9]
+curbs = [3.78, -3.78]
+sidewalks = [[], [-7.13, -5.72]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.08, 2.08]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "clifton_2"
+name = "Clifton Road"
+start = "Rose Park Drive"
+end = "Heath Street East"
+start_at = [399.1, -1654.3]
+end_at = [364.8, -1556.8]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 6.0], [-5.87, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "scholfield"
+name = "Scholfield Avenue"
+start = "Edgar Avenue"
+end = "Highland Avenue"
+start_at = [1023.1, -2503.6]
+end_at = [1024.3, -2653.2]
+curbs = [3.71, -3.71]
+sidewalks = [[3.87, 5.33], [-5.68, -3.87]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.01, 2.01]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "old_bridle_path"
+name = "Old Bridle Path"
+start = "Maclennan Avenue"
+end = "Ol' Bridle Path"
+start_at = [918.1, -2181.7]
+end_at = [1100.5, -2086.2]
+curbs = [3.09, -3.09]
+sidewalks = [[9.6, 10.59], []]
+lanes = { middle = 0.0, width = 2.99, count = 2 }
+drive = [-1.49, 1.49]
+ride = [-1.39, 1.39]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "severn"
+name = "Severn Street"
+start = "Aylmer Avenue"
+end = "Aylmer Avenue"
+start_at = [314.5, -3629.6]
+end_at = [383.1, -3600.4]
+curbs = [4.08, -4.08]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.38, 2.38]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "cluny_4"
+name = "Cluny Avenue"
+start = "Cluny Drive"
+end = "Rosedale Road"
+start_at = [336.1, -3269.3]
+end_at = [437.0, -3250.8]
+curbs = [2.97, -2.97]
+sidewalks = [[9.13, 10.34], []]
+lanes = { middle = 0.0, width = 2.87, count = 2 }
+drive = [-1.44, 1.44]
+ride = [-1.49, 1.49]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "rose_park_3"
+name = "Rose Park Drive"
+start = "Clifton Road"
+end = "Mount Pleasant Road"
+start_at = [399.1, -1654.3]
+end_at = [475.0, -1635.2]
+curbs = [4.3, -4.3]
+sidewalks = [[6.34, 7.66], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "jean"
+name = "Jean Street"
+start = "Ol' Bridle Path"
+end = "Summerhill Avenue"
+start_at = [1248.9, -2060.2]
+end_at = [1278.7, -2153.4]
+curbs = [3.78, -3.78]
+sidewalks = [[3.94, 5.42], [-5.39, -3.94]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.08, 2.08]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "pine_hill"
+name = "Pine Hill Road"
+start = "Rosedale Valley Road"
+end = "Rosedale Road"
+start_at = [419.5, -3534.6]
+end_at = [482.4, -3471.0]
+curbs = [2.7, -2.7]
+sidewalks = [[2.86, 4.57], [-3.92, -2.86]]
+lanes = { middle = 0.0, width = 2.6, count = 2 }
+drive = [-1.3, 1.3]
+ride = [-1.35, 1.35]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "rosedale_2"
+name = "Rosedale Road"
+start = "Cluny Drive"
+end = "Avondale Road"
+start_at = [388.6, -3403.1]
+end_at = [462.7, -3354.5]
+curbs = [3.23, -3.23]
+sidewalks = [[3.39, 4.58], []]
+lanes = { middle = 0.0, width = 3.13, count = 2 }
+drive = [-1.56, 1.56]
+ride = [-1.53, 1.53]
+numbers_grow = [1, 0]
+margins = [0, 0]
+
+[[streets]]
+key = "shaftesbury_1"
+name = "Shaftesbury Place"
+start = "Tacoma Avenue"
+end = "Shaftesbury Avenue"
+start_at = [49.8, -2550.7]
+end_at = [-19.0, -2648.7]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "scrivener_square_2"
+name = "Scrivener Square"
+start = "Price Street"
+end = "Price Street"
+start_at = [2.4, -2813.1]
+end_at = [26.6, -2890.5]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 75]
+
+[[streets]]
+key = "park_reservation_1"
+name = "Park Drive Reservation Trail"
+start = "Roxborough Drive"
+end = "Glen Road"
+via = [[619.2, -2807.7], [1249.0, -2948.4]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "rosedale_path_4"
+name = "Path"
+start = "Rosedale Valley Road"
+end = "Rosedale Valley Trail"
+via = [[846.7, -3646.7], [1588.5, -3686.9]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "rosedale_path_5"
+name = "Path"
+start = "Dale Avenue"
+end = "Bloor Street East"
+via = [[1215.2, -3590.3], [1230.6, -3704.5]]  # not on through the pedestrian tunnel below Bloor Street, which is not modelled
+along = ["cycleway"]
+curbs = [2.38, -2.38]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.27, count = 2 }
+drive = []
+ride = [-1.19, 1.19]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "castle_frank_3"
+name = "Castle Frank Trail"
+start = "Castle Frank Road"
+end = "Rosedale Valley Road"
+via = [[1733.3, -3510.7], [1574.4, -3680.3]]
+along = ["footway"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "park_reservation_2"
+name = "Park Drive Reservation Trail"
+start = "Glen Road"
+end = "Ravine Beltline Trail"
+via = [[1249.0, -2948.4], [1697.0, -2949.7]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+margins = [0, 40]
+
+[[streets]]
+key = "rosedale_path_1"
+name = "Path"
+start = "Rosedale Valley Road"
+end = "Mount Pleasant Road"
+via = [[498.5, -3620.1], [834.4, -3646.3]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 0]
+
+[[streets]]
+key = "milkmans"
+name = "Milkman's Lane"
+start = "South Drive"
+end = "Park Drive Reservation Trail"
+via = [[1282.7, -3146.6], [1550.8, -3015.3]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "gravel"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "rosedale_path_3"
+name = "Path"
+start = "Bloor Street East"
+end = "Bloor Street East"
+via = [[1148.7, -3702.2], [1230.6, -3704.5]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]

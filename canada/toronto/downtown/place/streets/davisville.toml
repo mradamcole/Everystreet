@@ -1,0 +1,1578 @@
+# From Merton Street to Eglinton Avenue, between Yonge Street and Bayview Avenue: Davisville, and Bennington Heights south of the cemetery.
+# Named in "street_files" of place.toml, whose streets come first. places/README.md explains every field.
+# Widths, sidewalks and lanes were measured on the outlines of the City (pipeline/measure_streets.py) or, for trails and drives, taken from the map. Main streets come first, as those that come first own the ground; trails come last.
+
+# From curb to curb, in metres; of a street in several widths, the one in the middle.
+[road_widths_m]
+"Davisville Avenue" = 8.7
+"Forman Avenue" = 8.6
+"Cleveland Street" = 8.6
+"Manor Road East" = 8.6
+"Merton Street" = 8.8
+"Hillsdale Avenue East" = 8.6
+"Belsize Drive" = 8.6
+"Millwood Road" = 8.7
+"Noel Avenue" = 8.6
+"Balliol Street" = 8.6
+"Dunfield Avenue" = 8.6
+"Harwood Road" = 8.6
+"Servington Crescent" = 8.6
+"Holly Street" = 8.7
+"Heathbridge Park" = 5.7
+"Tullis Drive" = 8.6
+"Pailton Crescent" = 8.6
+"Redpath Avenue" = 8.7
+"Hoyle Avenue" = 8.6
+"Lillian Street" = 8.6
+"Gresham Road" = 8.6
+"Cuthbert Crescent" = 8.6
+"Banff Road" = 8.7
+"Mann Avenue" = 8.6
+"Brownlow Avenue" = 8.6
+"Orchard Green" = 5.6
+"Brendan Road" = 8.8
+"Wilfrid Avenue" = 8.0
+"Falcon Street" = 8.6
+"Cheston Road" = 8.6
+"Forsyth Road" = 8.6
+"Martin Road" = 8.7
+"Lumley Avenue" = 8.9
+"Petman Avenue" = 8.6
+"Taunton Road" = 8.6
+"Le May Road" = 8.7
+"Evergreen Gardens" = 7.5
+"Oswald Crescent" = 8.5
+"Marmot Street" = 8.5
+"Tilson Road" = 8.6
+"McCord Road" = 8.7
+"Whitewood Road" = 8.7
+"Burnham Road" = 8.8
+"Carey Road" = 8.6
+"Hadley Road" = 8.6
+"Boyton Road" = 8.6
+"Martin Crescent" = 8.7
+"Glebe Road East" = 8.6
+"Belcourt Road" = 8.7
+"Belle Ayre Boulevard" = 8.6
+"De-Savery Crescent" = 8.7
+"Thurston Road" = 8.6
+"Forsyth Crescent" = 8.6
+"Acacia Road" = 8.6
+"Thurloe Avenue" = 8.6
+"Penrose Road" = 8.7
+
+
+[[streets]]
+key = "davisville_1"
+name = "Davisville Avenue"
+start = "Mount Pleasant Road"
+end = "Yonge Street"
+start_at = [192.9, -638.3]
+end_at = [-569.6, -875.0]
+curbs = [6.48, -6.48]
+sidewalks = [[6.64, 8.29], [-8.35, -6.7]]
+lanes = { middle = 0.0, width = 3.14, count = 4 }
+drive = [-1.57, 1.57]
+ride = [-4.78, 4.78]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "forman_2"
+name = "Forman Avenue"
+start = "Balliol Street"
+end = "Soudan Avenue"
+start_at = [739.1, -590.9]
+end_at = [318.4, 89.6]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.96], [-6.0, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "cleveland_2"
+name = "Cleveland Street"
+start = "Soudan Avenue"
+end = "Belsize Drive"
+start_at = [740.1, 216.3]
+end_at = [882.1, -170.5]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 6.07], [-6.0, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "manor_east_1"
+name = "Manor Road East"
+start = "Yonge Street"
+end = "Mount Pleasant Road"
+start_at = [-647.8, -409.8]
+end_at = [55.7, -198.0]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.96], [-5.91, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "heath_east_davisville"
+name = "Heath Street East"
+start = "Bayview Avenue"
+end = "Heath Bridge"
+start_at = [1567.4, -1105.9]
+end_at = [1040.7, -1345.4]
+curbs = [4.33, -4.33]
+sidewalks = [[], [-6.0, -4.49]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "merton_1"
+name = "Merton Street"
+start = "Yonge Street"
+end = "Mount Pleasant Road"
+start_at = [-527.7, -1116.2]
+end_at = [237.9, -876.6]
+curbs = [5.65, -5.65]
+sidewalks = [[5.81, 7.84], [-7.38, -5.81]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.95, 3.95]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "merton_3"
+name = "Merton Street"
+start = "Cleveland Street"
+end = "Bayview Avenue"
+start_at = [989.4, -645.0]
+end_at = [1289.9, -551.0]
+curbs = [4.38, -4.38]
+sidewalks = [[5.52, 6.5], [-5.8, -4.54]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.68, 2.68]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "moore_davisville_1"
+name = "Moore Avenue"
+start = "Ravine Beltline Trail"
+end = "Ravine Beltline Trail"
+start_at = [712.9, -1248.3]
+end_at = [764.0, -1213.5]
+curbs = [5.15, -5.15]
+sidewalks = [[], [-7.21, -5.31]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.45, 3.45]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "davisville_path_1"
+name = "Path"
+start = "Lillian Street"
+end = "Dunfield Avenue"
+via = [[-411.7, 87.5], [-483.5, 66.3]]
+along = ["residential"]
+curbs = [3.75, -3.75]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.05, -2.05]
+numbers_grow = [-1, 0]
+one_way = true
+surface = "asphalt"
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "hillsdale_east_1"
+name = "Hillsdale Avenue East"
+start = "Yonge Street"
+end = "Mount Pleasant Road"
+start_at = [-664.2, -309.7]
+end_at = [25.3, -101.6]
+curbs = [4.28, -4.28]
+sidewalks = [[4.44, 6.04], [-5.92, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "hillsdale_east_3"
+name = "Hillsdale Avenue East"
+start = "Forman Avenue"
+end = "Bayview Avenue"
+start_at = [341.8, -6.7]
+end_at = [1062.0, 211.2]
+curbs = [4.29, -4.29]
+sidewalks = [[5.39, 6.89], [-6.85, -5.4]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "belsize_5"
+name = "Belsize Drive"
+start = "Mount Pleasant Road"
+end = "Harwood Road"
+start_at = [131.1, -397.9]
+end_at = [308.5, -344.0]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.91], [-5.91, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "millwood_davisville_4"
+name = "Millwood Road"
+start = "Forman Avenue"
+end = "Bayview Avenue"
+start_at = [602.7, -355.9]
+end_at = [1179.5, -181.1]
+curbs = [4.34, -4.34]
+sidewalks = [[4.5, 6.03], [-5.98, -4.5]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "noel"
+name = "Noel Avenue"
+start = "Bayview Heights Drive"
+end = "Bennington Heights Drive"
+start_at = [1555.3, -1269.6]
+end_at = [1274.6, -1356.9]
+curbs = [4.32, -4.32]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "belsize_1"
+name = "Belsize Drive"
+start = "Yonge Street"
+end = "Cuthbert Crescent"
+start_at = [-605.5, -654.5]
+end_at = [-262.5, -551.3]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.92], [-5.93, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "balliol_1"
+name = "Balliol Street"
+start = "Yonge Street"
+end = "Mount Pleasant Road"
+start_at = [-552.6, -976.7]
+end_at = [214.2, -751.6]
+curbs = [4.31, -4.31]
+sidewalks = [[5.86, 7.5], [-6.58, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "balliol_3"
+name = "Balliol Street"
+start = "Cleveland Street"
+end = "Bayview Avenue"
+start_at = [950.9, -525.9]
+end_at = [1253.4, -427.4]
+curbs = [4.29, -4.29]
+sidewalks = [[5.06, 6.33], [-5.75, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "moore_davisville_5"
+name = "Moore Avenue"
+start = "Lumley Avenue"
+end = "Bayview Avenue"
+via = [[1063.0, -1117.5], [1423.5, -1020.5]]
+along = ["tertiary"]
+curbs = [2.55, -2.55]
+sidewalks = [[], [-6.69, -4.55]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.85, -0.85]
+numbers_grow = [1, 0]
+speed_limit = 40
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "davisville_3"
+name = "Davisville Avenue"
+start = "Bayview Avenue"
+end = "Forman Avenue"
+start_at = [1222.0, -322.6]
+end_at = [705.8, -480.5]
+curbs = [4.33, -4.33]
+sidewalks = [[4.49, 5.86], [-7.24, -5.74]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "forman_1"
+name = "Forman Avenue"
+start = "Soudan Avenue"
+end = "Eglinton Avenue East"
+start_at = [314.8, 101.0]
+end_at = [240.7, 346.2]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 5.93], [-5.97, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "dunfield"
+name = "Dunfield Avenue"
+start = "Soudan Avenue"
+end = "Eglinton Avenue East"
+start_at = [-427.6, -122.9]
+end_at = [-500.6, 121.9]
+curbs = [4.3, -4.3]
+sidewalks = [[5.6, 7.1], [-7.4, -5.9]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.6, -2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+is_centred = true
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "manor_east_3"
+name = "Manor Road East"
+start = "Boyton Road"
+end = "Bayview Avenue"
+start_at = [544.7, -51.3]
+end_at = [1091.1, 114.3]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 6.18], [-5.97, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "harwood"
+name = "Harwood Road"
+start = "Manor Road East"
+end = "Millwood Road"
+start_at = [246.6, -141.1]
+end_at = [350.1, -483.2]
+curbs = [4.28, -4.28]
+sidewalks = [[4.46, 5.97], [-5.91, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "millwood_davisville_1"
+name = "Millwood Road"
+start = "Yonge Street"
+end = "Acacia Road"
+start_at = [-587.4, -761.7]
+end_at = [-47.3, -596.1]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 5.79], [-5.96, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "merton_2"
+name = "Merton Street"
+start = "Mount Pleasant Road"
+end = "Cleveland Street"
+start_at = [249.3, -872.9]
+end_at = [989.4, -645.0]
+curbs = [4.38, -4.38]
+sidewalks = [[4.54, 5.95], [-5.81, -4.54]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.68, 2.68]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "servington"
+name = "Servington Crescent"
+start = "Manor Road East"
+end = "Manor Road East"
+start_at = [-237.7, -287.6]
+end_at = [-113.1, -249.5]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.85], [-5.93, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "moore_davisville_4"
+name = "Moore Avenue"
+start = "Bayview Avenue"
+end = "Lumley Avenue"
+via = [[1420.8, -1010.6], [1061.5, -1112.8]]
+along = ["tertiary"]
+curbs = [2.46, -2.46]
+sidewalks = [[12.07, 14.11], []]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.76, -0.76]
+numbers_grow = [1, 0]
+speed_limit = 40
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "cleveland_1"
+name = "Cleveland Street"
+start = "Eglinton Avenue East"
+end = "Soudan Avenue"
+start_at = [662.8, 473.4]
+end_at = [736.5, 227.8]
+curbs = [4.27, -4.27]
+sidewalks = [[4.43, 5.9], [-5.9, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "holly"
+name = "Holly Street"
+start = "Eglinton Avenue East"
+end = "Soudan Avenue"
+start_at = [-605.7, 84.3]
+end_at = [-534.0, -155.0]
+curbs = [4.36, -4.36]
+sidewalks = [[6.92, 8.45], [-9.95, -6.93]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.66, 2.66]
+numbers_grow = [0, 1]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "hillsdale_east_2"
+name = "Hillsdale Avenue East"
+start = "Mount Pleasant Road"
+end = "Forman Avenue"
+start_at = [36.7, -98.1]
+end_at = [341.8, -6.7]
+curbs = [4.29, -4.29]
+sidewalks = [[5.6, 7.1], [-6.69, -5.33]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "belsize_4"
+name = "Belsize Drive"
+start = "Acacia Road"
+end = "Mount Pleasant Road"
+start_at = [-68.6, -457.6]
+end_at = [119.6, -401.4]
+curbs = [4.31, -4.31]
+sidewalks = [[6.16, 7.62], [-7.68, -6.19]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "heathbridge_park"
+name = "Heathbridge Park"
+start = "Heath Street East"
+end = "Heath Street East"
+start_at = [1413.6, -1228.1]
+end_at = [1395.3, -1234.1]
+curbs = [2.87, -2.87]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.77, count = 2 }
+drive = [-1.38, 1.38]
+ride = [-1.43, 1.43]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "tullis"
+name = "Tullis Drive"
+start = "Manor Road East"
+end = "Belsize Drive"
+start_at = [-604.0, -398.6]
+end_at = [-359.9, -580.2]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 6.09], [-5.92, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "balliol_2"
+name = "Balliol Street"
+start = "Mount Pleasant Road"
+end = "Cleveland Street"
+start_at = [225.7, -747.4]
+end_at = [950.9, -525.9]
+curbs = [3.05, -3.05]
+sidewalks = [[6.59, 8.06], [-4.57, -3.21]]
+lanes = { middle = 0.0, width = 2.95, count = 2 }
+drive = [-1.47, 1.47]
+ride = [-1.35, 1.35]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "pailton"
+name = "Pailton Crescent"
+start = "Davisville Avenue"
+end = "Merton Street"
+start_at = [-117.1, -734.7]
+end_at = [55.1, -936.2]
+curbs = [4.3, -4.3]
+sidewalks = [[4.66, 6.36], [-5.99, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "redpath_1"
+name = "Redpath Avenue"
+start = "Eglinton Avenue East"
+end = "Soudan Avenue"
+start_at = [-287.0, 186.6]
+end_at = [-214.0, -59.0]
+curbs = [4.33, -4.33]
+sidewalks = [[4.49, 6.0], [-6.0, -4.49]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "belsize_8"
+name = "Belsize Drive"
+start = "Boyton Road"
+end = "Bayview Avenue"
+start_at = [606.3, -254.9]
+end_at = [1152.0, -88.2]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 5.94], [-5.96, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "moore_davisville_3"
+name = "Moore Avenue"
+start = "Ravine Beltline Trail"
+end = "Lumley Avenue"
+start_at = [764.0, -1213.5]
+end_at = [1063.0, -1117.5]
+via = [[764.0, -1213.5], [888.0, -1173.6], [1063.0, -1117.5]]
+along = ["tertiary"]
+curbs = [2.45, -2.45]
+sidewalks = [[], [-6.7, -4.6]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.75, -0.75]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_centred = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "davisville_2"
+name = "Davisville Avenue"
+start = "Forman Avenue"
+end = "Mount Pleasant Road"
+start_at = [705.8, -480.5]
+end_at = [204.6, -635.6]
+curbs = [4.33, -4.33]
+sidewalks = [[4.49, 5.9], [-7.09, -5.61]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [1, 0]
+speed_limit = 40
+signals_at = ["Mount Pleasant Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "hoyle"
+name = "Hoyle Avenue"
+start = "Eglinton Avenue East"
+end = "Soudan Avenue"
+start_at = [768.5, 505.2]
+end_at = [842.3, 259.9]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 5.99], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "lillian"
+name = "Lillian Street"
+start = "Eglinton Avenue East"
+end = "Soudan Avenue"
+start_at = [-393.4, 154.0]
+end_at = [-320.7, -90.6]
+curbs = [4.3, -4.3]
+sidewalks = [[4.4, 6.0], [-6.0, -4.4]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.6, -2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+is_centred = true
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "manor_east_2"
+name = "Manor Road East"
+start = "Mount Pleasant Road"
+end = "Boyton Road"
+start_at = [67.3, -194.7]
+end_at = [544.7, -51.3]
+curbs = [4.34, -4.34]
+sidewalks = [[4.5, 5.99], [-5.93, -4.5]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "gresham"
+name = "Gresham Road"
+start = "Manor Road East"
+end = "Belsize Drive"
+start_at = [1005.2, 88.8]
+end_at = [1066.5, -114.1]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 6.54], [-6.61, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "cuthbert"
+name = "Cuthbert Crescent"
+start = "Manor Road East"
+end = "Belsize Drive"
+start_at = [-421.7, -342.5]
+end_at = [-262.5, -551.3]
+curbs = [4.32, -4.32]
+sidewalks = [[6.15, 7.59], [-7.75, -6.27]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "moore_davisville_2"
+name = "Moore Avenue"
+start = "Lumley Avenue"
+end = "Ravine Beltline Trail"
+start_at = [1061.5, -1112.8]
+end_at = [764.0, -1213.5]
+via = [[1061.5, -1112.8], [886.2, -1168.8], [764.0, -1213.5]]
+along = ["tertiary"]
+curbs = [2.45, -2.45]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.75, -0.75]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_centred = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "banff"
+name = "Banff Road"
+start = "Soudan Avenue"
+end = "Eglinton Avenue East"
+start_at = [631.5, 196.1]
+end_at = [558.8, 440.8]
+curbs = [4.34, -4.34]
+sidewalks = [[4.5, 5.94], [-5.96, -4.5]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "cleveland_3"
+name = "Cleveland Street"
+start = "Belsize Drive"
+end = "Merton Street"
+start_at = [882.1, -170.5]
+end_at = [989.4, -645.0]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 5.96], [-6.01, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "mann"
+name = "Mann Avenue"
+start = "Soudan Avenue"
+end = "Eglinton Avenue East"
+start_at = [944.4, 290.4]
+end_at = [870.3, 535.2]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.97], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "brownlow"
+name = "Brownlow Avenue"
+start = "Eglinton Avenue East"
+end = "Soudan Avenue"
+start_at = [-181.0, 217.6]
+end_at = [-107.7, -27.0]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 5.99], [-7.07, -5.56]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "millwood_davisville_3"
+name = "Millwood Road"
+start = "Mount Pleasant Road"
+end = "Forman Avenue"
+start_at = [159.4, -488.7]
+end_at = [602.7, -355.9]
+curbs = [4.33, -4.33]
+sidewalks = [[4.49, 5.96], [-5.87, -4.49]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "orchard_green"
+name = "Orchard Green"
+start = "Moore Avenue"
+end = "Moore Avenue"
+via = [[1214.8, -1070.6], [1224.0, -1133.7], [1253.2, -1184.9], [1214.8, -1070.6]]
+along = ["residential"]
+curbs = [2.79, -2.79]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.09, -1.09]
+numbers_grow = [0, 0]
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "brendan"
+name = "Brendan Road"
+start = "Moore Avenue"
+end = "Heath Bridge"
+start_at = [886.2, -1168.8]
+end_at = [1023.4, -1331.7]
+curbs = [4.38, -4.38]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.68, 2.68]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "wilfrid"
+name = "Wilfrid Avenue"
+start = "Belsize Drive"
+end = "Servington Crescent"
+start_at = [-262.5, -551.3]
+end_at = [-189.6, -370.0]
+curbs = [3.98, -3.98]
+sidewalks = [[6.08, 7.46], [-7.71, -6.52]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.28, 2.28]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "falcon"
+name = "Falcon Street"
+start = "Eglinton Avenue East"
+end = "Soudan Avenue"
+start_at = [135.5, 314.5]
+end_at = [209.1, 69.1]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 5.9], [-5.96, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "belsize_6"
+name = "Belsize Drive"
+start = "Boyton Road"
+end = "Harwood Road"
+start_at = [599.9, -234.1]
+end_at = [302.2, -323.2]
+curbs = [2.42, -2.42]
+sidewalks = [[2.58, 3.43], [-4.06, -2.58]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.72, -0.72]
+numbers_grow = [1, 0]
+speed_limit = 30
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "cheston"
+name = "Cheston Road"
+start = "Manor Road East"
+end = "Belsize Drive"
+start_at = [912.7, 60.7]
+end_at = [973.8, -141.9]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 6.54], [-6.51, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "forsyth_2"
+name = "Forsyth Road"
+start = "Balliol Street"
+end = "Davisville Avenue"
+start_at = [611.8, -630.3]
+end_at = [579.5, -519.8]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 6.45], [-6.59, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "martin_2"
+name = "Martin Road"
+start = "Davisville Avenue"
+end = "Balliol Street"
+start_at = [839.7, -439.7]
+end_at = [871.5, -550.0]
+curbs = [4.36, -4.36]
+sidewalks = [[4.52, 6.48], [-6.57, -4.52]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.66, 2.66]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "lumley"
+name = "Lumley Avenue"
+start = "Heath Street East"
+end = "Moore Avenue"
+start_at = [1126.2, -1317.6]
+end_at = [1061.5, -1112.8]
+curbs = [4.47, -4.47]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.77, 2.77]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "belsize_2"
+name = "Belsize Drive"
+start = "Cuthbert Crescent"
+end = "Acacia Road"
+start_at = [-262.5, -551.3]
+end_at = [-59.4, -490.2]
+curbs = [3.92, -3.92]
+sidewalks = [[], [-5.56, -4.08]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.22, -2.22]
+numbers_grow = [1, 0]
+speed_limit = 30
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "redpath_2"
+name = "Redpath Avenue"
+start = "Soudan Avenue"
+end = "Manor Road East"
+start_at = [-213.9, -71.5]
+end_at = [-154.5, -262.2]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.97], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "petman"
+name = "Petman Avenue"
+start = "Eglinton Avenue East"
+end = "Soudan Avenue"
+start_at = [346.2, 378.0]
+end_at = [420.2, 132.7]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 5.89], [-6.15, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "taunton"
+name = "Taunton Road"
+start = "Eglinton Avenue East"
+end = "Soudan Avenue"
+start_at = [29.3, 282.1]
+end_at = [103.3, 37.3]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.76], [-6.08, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "le_may"
+name = "Le May Road"
+start = "Davisville Avenue"
+end = "Millwood Road"
+start_at = [1042.0, -377.3]
+end_at = [998.5, -235.5]
+curbs = [4.33, -4.33]
+sidewalks = [[4.49, 6.52], [-6.57, -4.49]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "evergreen_gardens_2"
+name = "Evergreen Gardens"
+start = "Orchard Green"
+end = "Bayview Avenue"
+start_at = [1251.3, -1151.8]
+end_at = [1447.2, -1088.8]
+curbs = [3.73, -3.73]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.03, 2.03]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "oswald"
+name = "Oswald Crescent"
+start = "Manor Road East"
+end = "Wilfrid Avenue"
+start_at = [-330.2, -315.0]
+end_at = [-225.0, -456.0]
+curbs = [4.27, -4.27]
+sidewalks = [[4.43, 5.75], [-5.93, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "belsize_7"
+name = "Belsize Drive"
+start = "Harwood Road"
+end = "Boyton Road"
+start_at = [308.5, -344.0]
+end_at = [606.3, -254.9]
+curbs = [2.76, -2.76]
+sidewalks = [[], [-4.4, -2.92]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.06, -1.06]
+numbers_grow = [1, 0]
+speed_limit = 30
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "marmot"
+name = "Marmot Street"
+start = "Soudan Avenue"
+end = "Eglinton Avenue East"
+start_at = [526.0, 164.7]
+end_at = [451.8, 408.0]
+curbs = [4.26, -4.26]
+sidewalks = [[4.42, 5.79], [-5.95, -4.42]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "millwood_davisville_2"
+name = "Millwood Road"
+start = "Acacia Road"
+end = "Mount Pleasant Road"
+start_at = [-41.0, -549.6]
+end_at = [147.9, -492.3]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.98], [-5.95, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "tilson"
+name = "Tilson Road"
+start = "Harwood Road"
+end = "Boyton Road"
+start_at = [275.1, -234.2]
+end_at = [572.1, -143.5]
+curbs = [4.28, -4.28]
+sidewalks = [[4.44, 5.96], [-5.89, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "mccord"
+name = "McCord Road"
+start = "Davisville Avenue"
+end = "Millwood Road"
+start_at = [782.4, -457.2]
+end_at = [738.8, -315.2]
+curbs = [4.35, -4.35]
+sidewalks = [[4.51, 6.59], [-6.58, -4.51]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.65, 2.65]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "whitewood"
+name = "Whitewood Road"
+start = "Davisville Avenue"
+end = "Millwood Road"
+start_at = [1134.3, -348.9]
+end_at = [1090.3, -208.0]
+curbs = [4.35, -4.35]
+sidewalks = [[4.51, 6.56], [-6.58, -4.51]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.65, 2.65]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "burnham"
+name = "Burnham Road"
+start = "Brendan Road"
+end = "Lumley Avenue"
+start_at = [932.8, -1264.1]
+end_at = [1094.2, -1211.3]
+curbs = [4.42, -4.42]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.72, 2.72]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "carey"
+name = "Carey Road"
+start = "Tullis Drive"
+end = "Cuthbert Crescent"
+start_at = [-531.1, -481.7]
+end_at = [-384.5, -431.9]
+curbs = [4.29, -4.29]
+sidewalks = [[6.12, 7.59], [-7.77, -6.33]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "hadley"
+name = "Hadley Road"
+start = "Manor Road East"
+end = "Belsize Drive"
+start_at = [154.4, -169.5]
+end_at = [216.0, -371.6]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.98], [-5.88, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "boyton"
+name = "Boyton Road"
+start = "Manor Road East"
+end = "Belsize Drive"
+start_at = [544.7, -51.3]
+end_at = [606.3, -254.9]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.99], [-5.96, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "martin_1"
+name = "Martin Crescent"
+start = "Davisville Avenue"
+end = "Davisville Avenue"
+start_at = [857.0, -434.5]
+end_at = [838.7, -375.0]
+curbs = [4.35, -4.35]
+sidewalks = [[4.51, 6.55], [-6.64, -4.51]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.65, 2.65]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "evergreen_gardens_1"
+name = "Evergreen Gardens"
+start = "Lumley Avenue"
+end = "Orchard Green"
+start_at = [1083.1, -1177.3]
+end_at = [1224.0, -1133.7]
+curbs = [3.82, -3.82]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.12, 2.12]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "belsize_3"
+name = "Belsize Drive"
+start = "Acacia Road"
+end = "Wilfrid Avenue"
+start_at = [-68.6, -457.6]
+end_at = [-240.1, -500.4]
+curbs = [3.94, -3.94]
+sidewalks = [[], [-5.57, -4.1]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.24, -2.24]
+numbers_grow = [1, 0]
+speed_limit = 30
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "glebe_east"
+name = "Glebe Road East"
+start = "Yonge Street"
+end = "Tullis Drive"
+start_at = [-621.7, -561.4]
+end_at = [-489.1, -515.0]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 5.99], [-5.95, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "belcourt"
+name = "Belcourt Road"
+start = "Manor Road East"
+end = "Belsize Drive"
+start_at = [637.0, -23.6]
+end_at = [698.7, -226.3]
+curbs = [4.33, -4.33]
+sidewalks = [[4.49, 6.59], [-6.56, -4.49]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "belle_ayre"
+name = "Belle Ayre Boulevard"
+start = "Millwood Road"
+end = "Davisville Avenue"
+start_at = [448.9, -401.5]
+end_at = [494.5, -545.7]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.91], [-5.98, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "de_savery"
+name = "De-Savery Crescent"
+start = "Manor Road East"
+end = "Thurloe Avenue"
+start_at = [-27.3, -223.4]
+end_at = [-34.9, -394.8]
+curbs = [4.34, -4.34]
+sidewalks = [[4.5, 5.92], [-6.07, -4.5]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "thurston"
+name = "Thurston Road"
+start = "Manor Road East"
+end = "Belsize Drive"
+start_at = [730.1, 4.6]
+end_at = [789.8, -198.7]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 6.57], [-6.65, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "forsyth_1"
+name = "Forsyth Crescent"
+start = "Davisville Avenue"
+end = "Davisville Avenue"
+start_at = [598.2, -449.3]
+end_at = [616.9, -508.3]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 6.47], [-6.43, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "acacia_1"
+name = "Acacia Road"
+start = "Millwood Road"
+end = "Belsize Drive"
+start_at = [-47.3, -596.1]
+end_at = [-68.6, -457.6]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.88], [-5.96, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "thurloe"
+name = "Thurloe Avenue"
+start = "Servington Crescent"
+end = "Belsize Drive"
+start_at = [-109.5, -344.2]
+end_at = [5.1, -434.5]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 6.0], [-5.91, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "acacia_2"
+name = "Acacia Road"
+start = "Davisville Avenue"
+end = "Millwood Road"
+start_at = [-16.2, -703.2]
+end_at = [-47.3, -596.1]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 6.0], [-5.97, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "penrose"
+name = "Penrose Road"
+start = "De-Savery Crescent"
+end = "Mount Pleasant Road"
+start_at = [-16.3, -341.4]
+end_at = [89.6, -309.1]
+curbs = [4.34, -4.34]
+sidewalks = [[4.5, 6.0], [-5.96, -4.5]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "davisville_path_3"
+name = "Path"
+start = "Eglinton Avenue East"
+end = "Eglinton Avenue East"
+via = [[12.4, 289.4], [-179.7, 230.3]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "davisville_path_5"
+name = "Path"
+start = "Mann Avenue"
+end = "Bayview Avenue"
+via = [[871.2, 532.0], [959.1, 558.7]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "davisville_path_2"
+name = "Path"
+start = "Brownlow Avenue"
+end = "Mount Pleasant Road"
+via = [[-180.3, 215.2], [-79.6, 245.5]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]
+
+[[streets]]
+key = "davisville_path_4"
+name = "Path"
+start = "Mount Pleasant Road"
+end = "Taunton Road"
+via = [[-68.1, 249.0], [30.4, 278.8]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 0]

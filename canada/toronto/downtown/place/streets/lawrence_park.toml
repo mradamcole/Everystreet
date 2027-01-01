@@ -1,0 +1,1682 @@
+# From Eglinton Avenue to Lawrence Avenue, between Yonge Street and Bayview Avenue: Lawrence Park, Blythwood and Sherwood Park.
+# Named in "street_files" of place.toml, whose streets come first. places/README.md explains every field.
+# Widths, sidewalks and lanes were measured on the outlines of the City (pipeline/measure_streets.py) or, for trails and drives, taken from the map. Main streets come first, as those that come first own the ground; trails come last.
+
+# From curb to curb, in metres; of a street in several widths, the one in the middle.
+[road_widths_m]
+"Sherwood Avenue" = 8.6
+"Blythwood Road" = 8.6
+"Strathgowan Avenue" = 6.2
+"Weybourne Crescent" = 6.1
+"Glenallan Road" = 7.5
+"Sunnydene Crescent" = 8.4
+"Broadway Avenue" = 8.6
+"Rochester Avenue" = 8.6
+"Erskine Avenue" = 8.6
+"Roehampton Avenue" = 8.6
+"Glengrove Avenue East" = 8.5
+"Saint Leonard's Avenue" = 8.6
+"Dinnick Crescent" = 8.6
+"Glengowan Road" = 8.6
+"Rawlinson Avenue" = 8.6
+"Corinth Gardens" = 9.3
+"Buckingham Avenue" = 8.5
+"Sheldrake Boulevard" = 8.6
+"Keewatin Avenue" = 8.6
+"Dawlish Avenue" = 8.6
+"Garland Avenue" = 7.1
+"Stratford Crescent" = 8.5
+"Cheltenham Avenue" = 8.2
+"Glenavy Avenue" = 9.3
+"Aldbury Gardens" = 9.8
+"Lympstone Avenue" = 8.5
+"Mildenhall Road" = 8.2
+"Blyth Hill Road" = 7.4
+"Rowley Avenue" = 9.8
+"Stibbard Avenue" = 8.6
+"Wanless Crescent" = 7.4
+"Dalewood Road" = 8.6
+"Hargrave Lane" = 6.2
+"Lawrence Crescent" = 8.6
+"Bayview Wood" = 7.4
+"Glazebrook Avenue" = 8.6
+"Pembury Avenue" = 4.9
+"St. Hilda’s Avenue" = 8.6
+"St Edmund's Drive" = 8.5
+"Strathgowan Crescent" = 8.5
+"St. Ives Crescent" = 8.4
+"Ridgefield Road" = 7.9
+"McBain Avenue" = 8.5
+"Rappert Avenue" = 8.9
+"Fairfield Road" = 8.5
+"Daneswood Road" = 8.5
+"St Aubyns Crescent" = 7.0
+"Blythwood Crescent" = 8.7
+"Brynhurst Court" = 8.5
+"St. Hildas Avenue" = 8.6
+"Elvina Gardens" = 8.6
+"Fidelia Avenue" = 6.1
+"Lewes Crescent" = 6.4
+"Blyth Dale Road" = 8.6
+"Cardiff Road" = 8.6
+"Bruce Park Avenue" = 9.8
+"Pote Avenue" = 8.6
+"Stratheden Road" = 7.7
+"Dundurn Road" = 8.6
+"Saint Leonards Crescent" = 7.6
+"Blanchard Road" = 7.6
+"Walder Avenue" = 8.6
+"St. Ives Avenue" = 9.2
+"Pinedale Road" = 7.4
+"Wood Avenue" = 7.1
+
+
+[[streets]]
+key = "sherwood_1"
+name = "Sherwood Avenue"
+start = "Yonge Street"
+end = "Mount Pleasant Road"
+start_at = [-858.6, 810.1]
+end_at = [-296.9, 979.3]
+curbs = [4.28, -4.28]
+sidewalks = [[7.13, 8.29], [-7.98, -6.8]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "blythwood_3"
+name = "Blythwood Road"
+start = "Mount Pleasant Road"
+end = "Blyth Hill Road"
+start_at = [-412.2, 1303.9]
+end_at = [197.7, 1490.0]
+curbs = [4.94, -4.94]
+sidewalks = [[5.1, 6.08], [-6.66, -5.1]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.24, 3.24]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [0, 0]
+
+[[streets]]
+key = "strathgowan_1"
+name = "Strathgowan Avenue"
+start = "Yonge Street"
+end = "Blythwood Ravine Trail"
+start_at = [-960.2, 1389.5]
+end_at = [-731.9, 1429.0]
+curbs = [4.28, -4.28]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "weybourne"
+name = "Weybourne Crescent"
+start = "St Edmund's Drive"
+end = "Lawrence Avenue East"
+start_at = [-964.4, 1756.7]
+end_at = [-849.7, 2158.6]
+curbs = [3.07, -3.07]
+sidewalks = [[3.23, 4.78], [-6.04, -4.91]]
+lanes = { middle = 0.0, width = 2.97, count = 2 }
+drive = [-1.48, 1.48]
+ride = [-1.37, 1.37]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "glenallan"
+name = "Glenallan Road"
+start = "Daneswood Road"
+end = "Strathgowan Crescent"
+start_at = [579.3, 1908.2]
+end_at = [113.0, 1727.2]
+curbs = [3.74, -3.74]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.04, 2.04]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "sunnydene_1"
+name = "Sunnydene Crescent"
+start = "Bayview Avenue"
+end = "Bayview Avenue"
+via = [[741.5, 1523.8], [625.0, 1512.5], [647.4, 1395.6], [741.5, 1523.8]]
+along = ["residential"]
+curbs = [4.2, -4.2]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.5, 2.5]
+numbers_grow = [0, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "broadway_lawrence_park_3"
+name = "Broadway Avenue"
+start = "Cardiff Road"
+end = "Bayview Avenue"
+start_at = [388.3, 724.3]
+end_at = [918.2, 881.9]
+curbs = [4.26, -4.26]
+sidewalks = [[], [-5.84, -4.42]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "rochester"
+name = "Rochester Avenue"
+start = "Lewes Crescent"
+end = "Dinnick Crescent"
+start_at = [389.1, 2200.2]
+end_at = [-448.5, 1943.0]
+curbs = [4.28, -4.28]
+sidewalks = [[4.44, 5.92], [-6.09, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "erskine_1"
+name = "Erskine Avenue"
+start = "Yonge Street"
+end = "Mount Pleasant Road"
+start_at = [-812.3, 541.3]
+end_at = [-220.1, 718.8]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.92], [-6.04, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "roehampton_1"
+name = "Roehampton Avenue"
+start = "Yonge Street"
+end = "Mount Pleasant Road"
+start_at = [-751.2, 200.1]
+end_at = [-122.5, 388.0]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 5.92], [-8.9, -7.37]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.59, -2.59]
+numbers_grow = [1, 0]
+speed_limit = 30
+one_way = true
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "blythwood_4"
+name = "Blythwood Road"
+start = "Blyth Hill Road"
+end = "Bayview Avenue"
+start_at = [197.7, 1490.0]
+end_at = [793.7, 1670.2]
+curbs = [3.8, -3.8]
+sidewalks = [[3.96, 5.49], [-5.4, -3.96]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.1, 2.1]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "glengrove_east"
+name = "Glengrove Avenue East"
+start = "Blythwood Ravine Trail"
+end = "Yonge Street"
+start_at = [-839.2, 1523.6]
+end_at = [-975.4, 1478.9]
+curbs = [4.27, -4.27]
+sidewalks = [[4.43, 5.8], [-5.97, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "saint_leonards_5"
+name = "Saint Leonard's Avenue"
+start = "Saint Leonards Crescent"
+end = "Bayview Avenue"
+start_at = [3.3, 1964.7]
+end_at = [677.9, 2176.3]
+curbs = [4.1, -4.1]
+sidewalks = [[5.47, 7.18], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.4, 2.4]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "dinnick_2"
+name = "Dinnick Crescent"
+start = "St Edmund's Drive"
+end = "Mount Pleasant Road"
+start_at = [-905.9, 1837.8]
+end_at = [-582.3, 1865.3]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 5.99], [-5.98, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "glengowan_2"
+name = "Glengowan Road"
+start = "Mount Pleasant Road"
+end = "Strathgowan Crescent"
+start_at = [-480.9, 1580.2]
+end_at = [-14.6, 1685.3]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 5.92], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "roehampton_3"
+name = "Roehampton Avenue"
+start = "Cardiff Road"
+end = "Bayview Avenue"
+start_at = [439.5, 558.1]
+end_at = [947.1, 677.4]
+curbs = [4.86, -4.86]
+sidewalks = [[5.02, 6.41], [-6.7, -5.04]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.16, 3.16]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "rawlinson_2"
+name = "Rawlinson Avenue"
+start = "Roehampton Avenue"
+end = "Eglinton Avenue East"
+start_at = [65.7, 445.2]
+end_at = [103.5, 317.4]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 5.92], [-9.17, -7.34]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "corinth_gardens"
+name = "Corinth Gardens"
+start = "Broadway Avenue"
+end = "Broadway Avenue"
+start_at = [237.7, 677.8]
+end_at = [285.7, 754.4]
+curbs = [4.67, -4.67]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.97, 2.97]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "buckingham"
+name = "Buckingham Avenue"
+start = "Bayview Wood"
+end = "Dinnick Crescent"
+start_at = [207.7, 2379.4]
+end_at = [-459.2, 2171.6]
+curbs = [4.24, -4.24]
+sidewalks = [[], [-6.16, -4.41]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.54, 2.54]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "sheldrake_1"
+name = "Sheldrake Boulevard"
+start = "Yonge Street"
+end = "Mount Pleasant Road"
+start_at = [-885.9, 969.5]
+end_at = [-331.4, 1095.6]
+curbs = [4.31, -4.31]
+sidewalks = [[6.58, 7.68], [-7.41, -5.96]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "keewatin_1"
+name = "Keewatin Avenue"
+start = "Yonge Street"
+end = "Mount Pleasant Road"
+start_at = [-834.5, 674.6]
+end_at = [-258.1, 847.5]
+curbs = [4.29, -4.29]
+sidewalks = [[5.44, 6.62], [-6.62, -4.64]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "broadway_lawrence_park_1"
+name = "Broadway Avenue"
+start = "Mount Pleasant Road"
+end = "Yonge Street"
+start_at = [-171.9, 554.9]
+end_at = [-782.7, 373.1]
+curbs = [4.28, -4.28]
+sidewalks = [[4.45, 6.05], [-6.2, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.58, -2.58]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_centred = true
+one_way = true
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "sherwood_2"
+name = "Sherwood Avenue"
+start = "Mount Pleasant Road"
+end = "Sheldrake Boulevard"
+start_at = [-285.4, 982.7]
+end_at = [-105.3, 1037.8]
+curbs = [4.28, -4.28]
+sidewalks = [[7.25, 8.4], [-7.88, -6.71]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "blythwood_2"
+name = "Blythwood Road"
+start = "Yonge Street"
+end = "Mount Pleasant Road"
+start_at = [-917.8, 1152.2]
+end_at = [-423.8, 1300.5]
+curbs = [4.29, -4.29]
+sidewalks = [[6.76, 8.34], [-5.61, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "dawlish_1"
+name = "Dawlish Avenue"
+start = "Weybourne Crescent"
+end = "Mount Pleasant Road"
+start_at = [-870.0, 1730.4]
+end_at = [-525.9, 1683.9]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.97], [-5.94, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "garland"
+name = "Garland Avenue"
+start = "Strathgowan Avenue"
+end = "Glengowan Road"
+start_at = [-172.5, 1568.9]
+end_at = [-202.9, 1666.4]
+curbs = [3.57, -3.57]
+sidewalks = [[3.73, 5.1], []]
+lanes = { middle = 0.0, width = 3.47, count = 2 }
+drive = [-1.73, 1.73]
+ride = [-1.87, 1.87]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "stratford"
+name = "Stratford Crescent"
+start = "Blythwood Road"
+end = "Daneswood Road"
+start_at = [276.0, 1514.2]
+end_at = [684.7, 1731.4]
+curbs = [4.23, -4.23]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.53, 2.53]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "cheltenham"
+name = "Cheltenham Avenue"
+start = "Dinnick Crescent"
+end = "Mildenhall Road"
+start_at = [-415.8, 2069.5]
+end_at = [239.5, 2273.6]
+curbs = [4.08, -4.08]
+sidewalks = [[4.41, 5.82], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.38, 2.38]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "roehampton_2"
+name = "Roehampton Avenue"
+start = "Mount Pleasant Road"
+end = "Cardiff Road"
+start_at = [-111.0, 391.4]
+end_at = [439.5, 558.1]
+curbs = [4.31, -4.31]
+sidewalks = [[4.73, 6.34], [-8.39, -6.0]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "glenavy"
+name = "Glenavy Avenue"
+start = "Roehampton Avenue"
+end = "Broadway Avenue"
+start_at = [849.2, 651.2]
+end_at = [765.1, 888.5]
+curbs = [4.67, -4.67]
+sidewalks = [[5.38, 6.97], [-6.36, -4.83]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.97, 2.97]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "dawlish_3"
+name = "Dawlish Avenue"
+start = "Fidelia Avenue"
+end = "Bayview Avenue"
+start_at = [117.3, 1881.7]
+end_at = [727.3, 2070.3]
+curbs = [3.58, -3.58]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.48, count = 2 }
+drive = [-1.74, 1.74]
+ride = [-1.88, 1.88]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "erskine_2"
+name = "Erskine Avenue"
+start = "Mount Pleasant Road"
+end = "Corinth Gardens"
+start_at = [-208.6, 722.4]
+end_at = [197.8, 845.0]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 5.92], [-6.34, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "aldbury_gardens"
+name = "Aldbury Gardens"
+start = "St. Hildas Avenue"
+end = "Strathgowan Avenue"
+start_at = [-814.2, 1331.8]
+end_at = [-681.7, 1357.9]
+curbs = [4.9, -4.9]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.2, 3.2]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "lympstone_1"
+name = "Lympstone Avenue"
+start = "Yonge Street"
+end = "Lawrence Crescent"
+start_at = [-1047.0, 1909.9]
+end_at = [-731.9, 2007.8]
+curbs = [4.27, -4.27]
+sidewalks = [[7.83, 8.99], [-6.09, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "saint_leonards_2"
+name = "Saint Leonard's Avenue"
+start = "Mount Pleasant Road"
+end = "Saint Leonards Crescent"
+start_at = [-547.5, 1793.7]
+end_at = [3.3, 1964.7]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.7], [-6.01, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [0, 0]
+
+[[streets]]
+key = "mildenhall_1"
+name = "Mildenhall Road"
+start = "Saint Leonard's Avenue"
+end = "Lawrence Avenue East"
+start_at = [306.6, 2060.1]
+end_at = [175.3, 2477.8]
+curbs = [3.94, -3.94]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.24, 2.24]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "blyth_hill"
+name = "Blyth Hill Road"
+start = "Blythwood Road"
+end = "Blyth Dale Road"
+start_at = [197.7, 1490.0]
+end_at = [541.1, 1361.7]
+curbs = [3.69, -3.69]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-1.99, 1.99]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "rowley"
+name = "Rowley Avenue"
+start = "Roehampton Avenue"
+end = "Broadway Avenue"
+start_at = [760.0, 624.9]
+end_at = [687.6, 865.6]
+curbs = [4.9, -4.9]
+sidewalks = [[], [-6.44, -5.06]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.2, 3.2]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "stibbard_1"
+name = "Stibbard Avenue"
+start = "Mount Pleasant Road"
+end = "Sheldrake Boulevard"
+start_at = [-378.1, 1197.1]
+end_at = [-655.6, 1035.2]
+curbs = [4.32, -4.32]
+sidewalks = [[6.42, 7.61], [-8.32, -6.96]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "strathgowan_2"
+name = "Strathgowan Avenue"
+start = "Blythwood Ravine Trail"
+end = "Strathgowan Crescent"
+start_at = [-402.8, 1501.8]
+end_at = [-34.1, 1611.1]
+curbs = [3.09, -3.09]
+sidewalks = [[], [-4.8, -3.25]]
+lanes = { middle = 0.0, width = 2.99, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.39, 1.39]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "wanless_2"
+name = "Wanless Crescent"
+start = "Lawrence Avenue East"
+end = "Buckingham Avenue"
+start_at = [-69.0, 2403.0]
+end_at = [-103.1, 2283.6]
+curbs = [3.2, -3.2]
+sidewalks = [[], [-5.45, -4.3]]
+lanes = { middle = 0.0, width = 3.1, count = 2 }
+drive = [-1.55, 1.55]
+ride = [-1.5, 1.5]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "sunnydene_2"
+name = "Sunnydene Crescent"
+start = "Bayview Avenue"
+end = "Bayview Avenue"
+start_at = [740.0, 1514.9]
+end_at = [816.6, 1528.0]
+curbs = [2.41, -2.41]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.71, -0.71]
+numbers_grow = [1, 0]
+speed_limit = 30
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "broadway_lawrence_park_2"
+name = "Broadway Avenue"
+start = "Mount Pleasant Road"
+end = "Cardiff Road"
+start_at = [-160.4, 558.5]
+end_at = [388.3, 724.3]
+curbs = [4.28, -4.28]
+sidewalks = [[4.55, 6.25], [-5.87, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "dalewood"
+name = "Dalewood Road"
+start = "Sheldrake Boulevard"
+end = "Stibbard Avenue"
+start_at = [-121.6, 1159.5]
+end_at = [-153.5, 1260.0]
+curbs = [4.31, -4.31]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "keewatin_2"
+name = "Keewatin Avenue"
+start = "Mount Pleasant Road"
+end = "Erskine Avenue"
+start_at = [-246.6, 851.0]
+end_at = [152.4, 970.7]
+curbs = [4.29, -4.29]
+sidewalks = [[5.51, 6.85], [-6.38, -5.03]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "hargrave"
+name = "Hargrave Lane"
+start = "Bayview Avenue"
+end = "Bayview Avenue"
+start_at = [768.9, 1813.1]
+end_at = [740.4, 1969.0]
+curbs = [3.09, -3.09]
+sidewalks = [[3.25, 4.92], [-4.93, -3.25]]
+lanes = { middle = 0.0, width = 2.99, count = 2 }
+drive = [-1.49, 1.49]
+ride = [-1.39, 1.39]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "redpath_lawrence_park"
+name = "Redpath Avenue"
+start = "Erskine Avenue"
+end = "Eglinton Avenue East"
+path = [[629348.0, 4841145.9], [629421.3, 4840897.5], [629486.8, 4840685.9]]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 5.91], [-5.96, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "dawlish_2"
+name = "Dawlish Avenue"
+start = "Mount Pleasant Road"
+end = "Saint Leonards Crescent"
+start_at = [-514.4, 1687.3]
+end_at = [20.6, 1855.0]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.95], [-5.83, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "lawrence_1"
+name = "Lawrence Crescent"
+start = "Mount Pleasant Road"
+end = "Mount Pleasant Road"
+start_at = [-604.5, 1974.5]
+end_at = [-645.4, 2111.2]
+curbs = [4.27, -4.27]
+sidewalks = [[], [-5.76, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "mildenhall_2"
+name = "Mildenhall Road"
+start = "Blythwood Road"
+end = "Saint Leonard's Avenue"
+start_at = [457.0, 1569.1]
+end_at = [306.6, 2060.1]
+curbs = [4.08, -4.08]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.38, 2.38]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "bayview_wood_1"
+name = "Bayview Wood"
+start = "St Aubyns Crescent"
+end = "Buckingham Avenue"
+start_at = [372.0, 2311.2]
+end_at = [207.7, 2379.4]
+curbs = [3.72, -3.72]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.02, 2.02]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "wanless_1"
+name = "Wanless Crescent"
+start = "Buckingham Avenue"
+end = "Lawrence Avenue East"
+start_at = [-170.6, 2263.1]
+end_at = [-262.9, 2341.7]
+curbs = [4.24, -4.24]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.54, 2.54]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "sunnydene_3"
+name = "Sunnydene Crescent"
+start = "Bayview Avenue"
+end = "Bayview Avenue"
+start_at = [815.8, 1535.2]
+end_at = [741.5, 1523.8]
+curbs = [2.39, -2.39]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.69, -0.69]
+numbers_grow = [-1, 0]
+speed_limit = 30
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "rawlinson_1"
+name = "Rawlinson Avenue"
+start = "Broadway Avenue"
+end = "Roehampton Avenue"
+start_at = [37.7, 617.4]
+end_at = [87.5, 452.1]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 5.8], [-5.93, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "banff_lawrence_park"
+name = "Banff Road"
+start = "Broadway Avenue"
+end = "Eglinton Avenue East"
+path = [[630229.5, 4841293.0], [630332.5, 4840947.1], [630333.8, 4840940.3]]
+curbs = [4.28, -4.28]
+sidewalks = [[4.5, 6.1], [-5.62, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "glazebrook"
+name = "Glazebrook Avenue"
+start = "Bayview Avenue"
+end = "Glenavy Avenue"
+start_at = [930.8, 796.5]
+end_at = [809.2, 759.0]
+curbs = [4.31, -4.31]
+sidewalks = [[], [-7.32, -5.85]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "sheldrake_2"
+name = "Sheldrake Boulevard"
+start = "Mount Pleasant Road"
+end = "Dalewood Road"
+start_at = [-319.9, 1099.0]
+end_at = [-54.7, 1179.0]
+curbs = [4.25, -4.25]
+sidewalks = [[6.42, 7.63], [-7.49, -6.02]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.55, 2.55]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "pembury"
+name = "Pembury Avenue"
+start = "Saint Leonard's Avenue"
+end = "Bayview Avenue"
+path = [[630387.2, 4842644.0], [630370.5, 4842715.3], [630371.6, 4842730.5], [630389.9, 4842746.9]]
+curbs = [2.44, -2.44]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.34, count = 2 }
+drive = [-0.98, 0.98]
+ride = [-1.22, 1.22]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "st_hildas_2"
+name = "St. Hilda’s Avenue"
+start = "Aldbury Gardens"
+end = "Blythwood Road"
+start_at = [-814.2, 1331.8]
+end_at = [-788.8, 1191.4]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.92], [-5.95, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, -1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "st_edmunds_1"
+name = "St Edmund's Drive"
+start = "Dinnick Crescent"
+end = "Lawrence Avenue East"
+start_at = [-905.9, 1837.8]
+end_at = [-962.2, 2122.7]
+curbs = [4.27, -4.27]
+sidewalks = [[], [-5.94, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "dinnick_1"
+name = "Dinnick Crescent"
+start = "Mount Pleasant Road"
+end = "Lawrence Avenue East"
+start_at = [-570.9, 1869.0]
+end_at = [-572.9, 2244.7]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 6.02], [-5.97, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "glengowan_1"
+name = "Glengowan Road"
+start = "Blythwood Alta"
+end = "Mount Pleasant Road"
+start_at = [-654.1, 1527.7]
+end_at = [-492.5, 1577.0]
+curbs = [4.26, -4.26]
+sidewalks = [[4.42, 5.91], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "strathgowan_3"
+name = "Strathgowan Crescent"
+start = "Blythwood Road"
+end = "Stratheden Road"
+start_at = [39.6, 1442.8]
+end_at = [178.0, 1676.2]
+curbs = [4.27, -4.27]
+sidewalks = [[4.43, 5.98], [-5.95, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "st_ives_2"
+name = "St. Ives Crescent"
+start = "Rochester Avenue"
+end = "Cheltenham Avenue"
+start_at = [-47.4, 2066.6]
+end_at = [-78.1, 2173.4]
+curbs = [3.49, -3.49]
+sidewalks = [[], [-4.67, -3.65]]
+lanes = { middle = 0.0, width = 3.39, count = 2 }
+drive = [-1.7, 1.7]
+ride = [-1.79, 1.79]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "ridgefield"
+name = "Ridgefield Road"
+start = "Blythwood Road"
+end = "Sunnydene Crescent"
+start_at = [424.0, 1558.7]
+end_at = [559.0, 1497.9]
+curbs = [3.95, -3.95]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.25, 2.25]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "mcbain"
+name = "McBain Avenue"
+start = "Broadway Avenue"
+end = "Walder Avenue"
+start_at = [608.5, 849.9]
+end_at = [649.4, 711.3]
+curbs = [4.26, -4.26]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "rappert"
+name = "Rappert Avenue"
+start = "Broadway Avenue"
+end = "Bayview Avenue"
+start_at = [857.2, 865.4]
+end_at = [832.5, 954.4]
+curbs = [4.46, -4.46]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.76, 2.76]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "fairfield"
+name = "Fairfield Road"
+start = "Rawlinson Avenue"
+end = "Cardiff Road"
+start_at = [65.4, 528.2]
+end_at = [417.4, 631.2]
+curbs = [4.27, -4.27]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "stibbard_2"
+name = "Stibbard Avenue"
+start = "Dalewood Road"
+end = "Mount Pleasant Road"
+start_at = [-153.5, 1260.0]
+end_at = [-366.0, 1200.6]
+curbs = [4.31, -4.31]
+sidewalks = [[6.43, 7.63], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "daneswood_1"
+name = "Daneswood Road"
+start = "Stratheden Road"
+end = "Dawlish Avenue"
+start_at = [597.5, 1809.3]
+end_at = [560.4, 2019.8]
+curbs = [4.25, -4.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.55, 2.55]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "st_aubyns"
+name = "St Aubyns Crescent"
+start = "Bayview Wood"
+end = "Lewes Crescent"
+start_at = [407.1, 2320.7]
+end_at = [444.9, 2219.7]
+curbs = [3.5, -3.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.4, count = 2 }
+drive = [-1.7, 1.7]
+ride = [-1.8, 1.8]
+numbers_grow = [0, -1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "blythwood_1"
+name = "Blythwood Crescent"
+start = "Stibbard Avenue"
+end = "Blythwood Road"
+start_at = [-646.1, 1110.8]
+end_at = [-702.1, 1217.0]
+curbs = [4.33, -4.33]
+sidewalks = [[4.49, 6.0], [-5.95, -4.49]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "st_edmunds_2"
+name = "St Edmund's Drive"
+start = "Weybourne Crescent"
+end = "Dinnick Crescent"
+start_at = [-964.4, 1756.7]
+end_at = [-905.9, 1837.8]
+curbs = [4.28, -4.28]
+sidewalks = [[], [-5.97, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "brynhurst"
+name = "Brynhurst Court"
+start = "Blythwood Gardens"
+end = "Sheldrake Boulevard"
+start_at = [-749.1, 1096.5]
+end_at = [-734.3, 1014.9]
+curbs = [4.27, -4.27]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "st_hildas_1"
+name = "St. Hildas Avenue"
+start = "Strathgowan Avenue"
+end = "Aldbury Gardens"
+start_at = [-833.4, 1428.6]
+end_at = [-814.2, 1331.8]
+curbs = [4.32, -4.32]
+sidewalks = [[], [-5.95, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "elvina_gardens_1"
+name = "Elvina Gardens"
+start = "Mount Pleasant Road"
+end = "Gates of Broadway"
+start_at = [-180.3, 624.6]
+end_at = [25.0, 686.7]
+curbs = [4.28, -4.28]
+sidewalks = [[4.44, 5.9], [-5.75, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "fidelia"
+name = "Fidelia Avenue"
+start = "Strathgowan Crescent"
+end = "Dawlish Avenue"
+start_at = [63.3, 1723.9]
+end_at = [117.3, 1881.7]
+curbs = [3.06, -3.06]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.96, count = 2 }
+drive = [-1.48, 1.48]
+ride = [-1.36, 1.36]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "lewes_2"
+name = "Lewes Crescent"
+start = "Saint Leonard's Avenue"
+end = "Rochester Avenue"
+start_at = [530.0, 2129.8]
+end_at = [389.1, 2200.2]
+curbs = [3.2, -3.2]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.1, count = 2 }
+drive = [-1.55, 1.55]
+ride = [-1.5, 1.5]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "st_ives_3"
+name = "St. Ives Crescent"
+start = "Cheltenham Avenue"
+end = "Rochester Avenue"
+start_at = [-126.1, 2158.2]
+end_at = [-97.8, 2050.8]
+curbs = [4.93, -4.93]
+sidewalks = [[], [-6.58, -5.09]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.23, 3.23]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "blyth_dale"
+name = "Blyth Dale Road"
+start = "Blythwood Road"
+end = "Blyth Hill Road"
+start_at = [319.4, 1527.3]
+end_at = [450.9, 1334.4]
+curbs = [4.3, -4.3]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "cardiff"
+name = "Cardiff Road"
+start = "Broadway Avenue"
+end = "Eglinton Avenue East"
+start_at = [372.2, 778.9]
+end_at = [479.3, 428.8]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 6.05], [-5.84, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "bruce_park"
+name = "Bruce Park Avenue"
+start = "Eglinton Avenue East"
+end = "Roehampton Avenue"
+start_at = [719.3, 502.5]
+end_at = [687.4, 610.2]
+curbs = [4.89, -4.89]
+sidewalks = [[5.05, 6.49], [-6.84, -5.05]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.19, 3.19]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "pote"
+name = "Pote Avenue"
+start = "Dinnick Crescent"
+end = "Saint Leonard's Avenue"
+start_at = [-688.2, 1853.6]
+end_at = [-656.7, 1760.7]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.49], [-5.52, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "stratheden_2"
+name = "Stratheden Road"
+start = "Mildenhall Road"
+end = "Daneswood Road"
+start_at = [403.3, 1746.4]
+end_at = [597.5, 1809.3]
+curbs = [4.22, -4.22]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.52, 2.52]
+numbers_grow = [1, 0]
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "dundurn"
+name = "Dundurn Road"
+start = "Dinnick Crescent"
+end = "Glengowan Road"
+start_at = [-448.5, 1943.0]
+end_at = [-353.0, 1586.8]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 6.0], [-6.06, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, -1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "elvina_gardens_2"
+name = "Elvina Gardens"
+start = "Broadway Avenue"
+end = "Erskine Avenue"
+start_at = [-17.3, 673.9]
+end_at = [-47.2, 770.6]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.93], [-5.85, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, -1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "lawrence_2"
+name = "Lawrence Crescent"
+start = "Mount Pleasant Road"
+end = "Mount Pleasant Road"
+start_at = [-657.0, 2107.9]
+end_at = [-616.0, 1971.2]
+curbs = [4.29, -4.29]
+sidewalks = [[], [-5.71, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "saint_leonards_3"
+name = "Saint Leonards Crescent"
+start = "Saint Leonard's Avenue"
+end = "Dawlish Avenue"
+start_at = [-68.9, 1942.2]
+end_at = [-111.7, 1813.5]
+curbs = [4.29, -4.29]
+sidewalks = [[], [-5.93, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "blanchard"
+name = "Blanchard Road"
+start = "Blyth Dale Road"
+end = "Blyth Hill Road"
+start_at = [375.2, 1429.5]
+end_at = [223.9, 1383.1]
+curbs = [3.82, -3.82]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.12, 2.12]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "walder"
+name = "Walder Avenue"
+start = "Eglinton Avenue East"
+end = "Broadway Avenue"
+start_at = [634.6, 477.6]
+end_at = [532.7, 818.9]
+curbs = [4.29, -4.29]
+sidewalks = [[], [-5.78, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "stratheden_1"
+name = "Stratheden Road"
+start = "Strathgowan Crescent"
+end = "Mildenhall Road"
+start_at = [178.0, 1676.2]
+end_at = [403.3, 1746.4]
+curbs = [3.44, -3.44]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.34, count = 2 }
+drive = [-1.67, 1.67]
+ride = [-1.74, 1.74]
+numbers_grow = [1, 0]
+margins = [75, 0]
+
+[[streets]]
+key = "bayview_wood_2"
+name = "Bayview Wood"
+start = "St Aubyns Crescent"
+end = "St Aubyns Crescent"
+start_at = [328.1, 2296.6]
+end_at = [422.0, 2356.8]
+curbs = [3.68, -3.68]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.58, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.98, 1.98]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "saint_leonards_1"
+name = "Saint Leonard's Avenue"
+start = "Weybourne Crescent"
+end = "Mount Pleasant Road"
+start_at = [-797.9, 1766.7]
+end_at = [-559.0, 1790.3]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.66], [-5.65, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "lympstone_2"
+name = "Lympstone Avenue"
+start = "Dinnick Crescent"
+end = "Lawrence Crescent"
+start_at = [-423.4, 2105.8]
+end_at = [-528.5, 2073.8]
+curbs = [4.3, -4.3]
+sidewalks = [[], [-5.85, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "daneswood_2"
+name = "Daneswood Road"
+start = "Stratford Crescent"
+end = "Blythwood Road"
+start_at = [612.5, 1709.0]
+end_at = [628.2, 1621.4]
+curbs = [4.26, -4.26]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "lewes_1"
+name = "Lewes Crescent"
+start = "Saint Leonard's Avenue"
+end = "Rochester Avenue"
+start_at = [377.4, 2083.5]
+end_at = [389.1, 2200.2]
+curbs = [3.05, -3.05]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.95, count = 2 }
+drive = [-1.48, 1.48]
+ride = [-1.35, 1.35]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "st_ives_1"
+name = "St. Ives Avenue"
+start = "Buckingham Avenue"
+end = "Cheltenham Avenue"
+start_at = [-135.4, 2272.9]
+end_at = [-102.5, 2166.1]
+curbs = [4.27, -4.27]
+sidewalks = [[4.43, 5.66], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "pinedale"
+name = "Pinedale Road"
+start = "Strathgowan Crescent"
+end = "Dawlish Avenue"
+start_at = [26.9, 1713.6]
+end_at = [-104.6, 1815.4]
+curbs = [3.69, -3.69]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.99, 1.99]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "saint_leonards_4"
+name = "Saint Leonards Crescent"
+start = "Dawlish Avenue"
+end = "Saint Leonard's Avenue"
+start_at = [117.3, 1881.7]
+end_at = [3.3, 1964.7]
+curbs = [3.34, -3.34]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.24, count = 2 }
+drive = [-1.62, 1.62]
+ride = [-1.64, 1.64]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "wood_lawrence_park"
+name = "Wood Avenue"
+start = "Bayview Avenue"
+end = "St Aubyns Crescent"
+path = [[630342.8, 4842809.9], [630332.7, 4842804.0], [630250.4, 4842774.0], [630238.4, 4842771.4]]
+curbs = [3.53, -3.53]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.43, count = 2 }
+drive = [-1.72, 1.72]
+ride = [-1.83, 1.83]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "st_ives_4"
+name = "St. Ives Avenue"
+start = "Rochester Avenue"
+end = "Saint Leonard's Avenue"
+start_at = [-69.0, 2059.2]
+end_at = [-35.7, 1953.6]
+curbs = [4.89, -4.89]
+sidewalks = [[], [-9.35, -7.93]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.19, 3.19]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "alexander_muir"
+name = "Alexander Muir Road"
+start = "Yonge Street"
+end = "Blythwood Ravine Trail"
+start_at = [-1001.5, 1633.2]
+end_at = [-706.2, 1503.5]
+curbs = [1.7, -2.6]
+sidewalks = [[], []]
+lanes = { middle = -0.45, width = 2.1, count = 2 }
+drive = [-1.5, 0.6]
+ride = [-1.5, 0.6]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]

@@ -1,0 +1,1629 @@
+# From Eglinton Avenue to Lawrence Avenue, from the line of Spadina Road to Yonge Street: Lytton Park, Allenby and North Toronto.
+# Named in "street_files" of place.toml, whose streets come first. places/README.md explains every field.
+# Widths, sidewalks and lanes were measured on the outlines of the City (pipeline/measure_streets.py) or, for trails and drives, taken from the map. Main streets come first, as those that come first own the ground; trails come last.
+
+# From curb to curb, in metres; of a street in several widths, the one in the middle.
+[road_widths_m]
+"Coldstream Avenue" = 8.7
+"Burnaby Boulevard" = 8.6
+"Rosewell Avenue" = 8.6
+"Chatsworth Drive" = 8.5
+"Caribou Road" = 8.1
+"Alexandra Boulevard" = 8.6
+"Glengrove Avenue West" = 8.6
+"Cortleigh Boulevard" = 8.6
+"Chicoutimi Avenue" = 8.5
+"Crestview Road" = 8.6
+"Lytton Boulevard" = 8.6
+"Cheritan Avenue" = 8.7
+"Ansley Street" = 8.5
+"Otter Crescent" = 6.9
+"Edith Drive" = 8.6
+"Glenview Avenue" = 8.6
+"Castlefield Avenue" = 8.6
+"Briar Hill Avenue" = 8.6
+"Glencairn Avenue" = 8.0
+"Hillhurst Boulevard" = 8.6
+"Latimer Avenue" = 8.7
+"Mona Drive" = 8.5
+"Frontenac Avenue" = 8.5
+"Proudfoot Avenue" = 8.5
+"Orchard View Boulevard" = 8.7
+"Greer Road" = 8.7
+"Edgecombe Avenue" = 6.4
+"St Clements Avenue" = 8.6
+"Castle Knock Road" = 8.6
+"Castlewood Road" = 8.6
+"Willowbank Boulevard" = 8.6
+"Montgomery Avenue" = 8.7
+"Craighurst Avenue" = 8.6
+"Chudleigh Avenue" = 8.6
+"Kimbark Boulevard" = 5.5
+"Strathallan Boulevard" = 8.6
+"Shelborne Avenue" = 8.5
+"Stormont Avenue" = 8.5
+"Gilgorm Road" = 7.4
+"Cortland Avenue" = 8.6
+"Heddington Avenue" = 8.6
+"Shields Avenue" = 8.7
+"Elwood Boulevard" = 9.2
+"Henning Avenue" = 8.6
+"Birdsall Avenue" = 8.6
+"Heather Street" = 8.6
+"Saguenay Avenue" = 8.0
+"New Haven Drive" = 7.4
+"Helendale Avenue" = 8.7
+"Albertus Avenue" = 8.6
+"Kelway Boulevard" = 8.5
+"Glen Castle Street" = 8.6
+"Ledbury Street" = 8.5
+"Cortleigh Crescent" = 8.7
+
+
+[[streets]]
+key = "coldstream_2"
+name = "Coldstream Avenue"
+start = "Westgrove Crescent"
+end = "Glencairn Avenue"
+start_at = [-2703.7, 1077.0]
+end_at = [-1966.9, 1038.6]
+curbs = [4.33, -4.33]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "burnaby_1"
+name = "Burnaby Boulevard"
+start = "Heddington Avenue"
+end = "Avenue Road"
+start_at = [-1993.3, -246.0]
+end_at = [-1601.5, -114.8]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.95], [-5.9, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "rosewell_4"
+name = "Rosewell Avenue"
+start = "Roselawn Avenue"
+end = "Albertus Avenue"
+start_at = [-1248.1, 386.6]
+end_at = [-1384.1, 769.3]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.8], [-5.91, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "duplex_lytton_park_3"
+name = "Duplex Avenue"
+start = "Orchard View Boulevard"
+end = "Briar Hill Avenue"
+start_at = [-933.8, 168.7]
+end_at = [-1010.3, 779.4]
+curbs = [4.33, -4.33]
+sidewalks = [[4.49, 5.96], [-5.95, -4.49]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Orchard View Boulevard", "Montgomery Avenue", "Castlefield Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "chatsworth"
+name = "Chatsworth Drive"
+start = "Yonge Street"
+end = "Lawrence Avenue West"
+start_at = [-1031.2, 1743.5]
+end_at = [-1804.7, 1859.7]
+curbs = [4.25, -4.25]
+sidewalks = [[4.41, 5.9], [-5.9, -4.41]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.55, -2.55]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_centred = true
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "caribou_2"
+name = "Caribou Road"
+start = "Ledbury Street"
+end = "Avenue Road"
+start_at = [-2658.2, 1435.0]
+end_at = [-2123.9, 1599.7]
+curbs = [4.03, -4.03]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.33, 2.33]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "alexandra"
+name = "Alexandra Boulevard"
+start = "Lytton Boulevard"
+end = "Yonge Street"
+start_at = [-1667.8, 925.0]
+end_at = [-943.1, 1226.6]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.62], [-5.72, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "roselawn_1"
+name = "Roselawn Avenue"
+start = "Caldow Road"
+end = "Avenue Road"
+start_at = [-2509.3, -6.0]
+end_at = [-1714.6, 242.3]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.83], [-5.93, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "glengrove_west_3"
+name = "Glengrove Avenue West"
+start = "Glen Castle Street"
+end = "Glenview Avenue"
+start_at = [-1502.0, 1311.7]
+end_at = [-986.2, 1470.3]
+curbs = [4.31, -4.31]
+sidewalks = [[8.39, 9.85], [-7.22, -6.07]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [-1, 0]
+speed_limit = 30
+signals_at = ["Duplex Avenue", "Glenview Avenue"]
+margins = [0, 75]
+
+[[streets]]
+key = "cortleigh_1"
+name = "Cortleigh Boulevard"
+start = "Alexandra Wood"
+end = "Avenue Road"
+start_at = [-2673.9, 474.8]
+end_at = [-1834.1, 735.5]
+curbs = [4.3, -4.3]
+sidewalks = [[], [-5.85, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "chicoutimi"
+name = "Chicoutimi Avenue"
+start = "Lawrence Avenue West"
+end = "Coldstream Avenue"
+start_at = [-2856.2, 1531.0]
+end_at = [-2720.6, 1072.6]
+curbs = [4.25, -4.25]
+sidewalks = [[5.87, 7.36], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.55, 2.55]
+numbers_grow = [0, -1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "crestview"
+name = "Crestview Road"
+start = "Latimer Avenue"
+end = "Castle Knock Road"
+start_at = [-2230.5, -173.7]
+end_at = [-1858.8, -38.9]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 6.04], [-5.86, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "lytton_4"
+name = "Lytton Boulevard"
+start = "Yonge Street"
+end = "Alexandra Boulevard"
+start_at = [-924.9, 1124.4]
+end_at = [-1667.8, 925.0]
+curbs = [4.35, -4.35]
+sidewalks = [[4.51, 5.8], [-5.7, -4.51]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.65, 2.65]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "cheritan"
+name = "Cheritan Avenue"
+start = "Chatsworth Ravine Trail"
+end = "Yonge Street"
+start_at = [-1647.6, 1656.6]
+end_at = [-1052.1, 1867.4]
+curbs = [4.35, -4.35]
+sidewalks = [[4.51, 6.54], [-6.48, -4.51]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.65, 2.65]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "ansley"
+name = "Ansley Street"
+start = "Glenview Avenue"
+end = "Glengrove Avenue West"
+start_at = [-1337.7, 1490.5]
+end_at = [-1302.3, 1372.3]
+curbs = [4.26, -4.26]
+sidewalks = [[4.42, 6.53], [-5.88, -4.42]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "otter_1"
+name = "Otter Crescent"
+start = "Lawrence Avenue West"
+end = "Edgecombe Avenue"
+start_at = [-2502.2, 1641.1]
+end_at = [-2184.9, 1383.7]
+curbs = [3.45, -3.45]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.35, count = 2 }
+drive = [-1.68, 1.68]
+ride = [-1.75, 1.75]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "edith"
+name = "Edith Drive"
+start = "Eglinton Avenue West"
+end = "Roselawn Avenue"
+start_at = [-1088.5, -38.4]
+end_at = [-1216.8, 396.0]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 6.0], [-6.07, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "glenview_3"
+name = "Glenview Avenue"
+start = "Yonge Street"
+end = "Glengrove Avenue West"
+start_at = [-1023.1, 1583.1]
+end_at = [-996.5, 1465.1]
+curbs = [2.79, -2.79]
+sidewalks = [[5.35, 7.88], [-3.97, -2.95]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.09, -1.09]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Glengrove Avenue West"]
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "oriole_parkway_lytton_park_1"
+name = "Oriole Parkway"
+start = "Burnaby Boulevard"
+end = "Roselawn Avenue"
+start_at = [-1406.3, -53.5]
+end_at = [-1488.7, 311.0]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 6.55], [-6.2, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "castlefield_1"
+name = "Castlefield Avenue"
+start = "Caldow Road"
+end = "Avenue Road"
+start_at = [-2537.2, 93.9]
+end_at = [-1745.7, 338.1]
+curbs = [4.29, -4.29]
+sidewalks = [[4.61, 6.28], [-5.98, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "briar_hill_3"
+name = "Briar Hill Avenue"
+start = "Yonge Street"
+end = "Rosewell Avenue"
+start_at = [-872.9, 822.2]
+end_at = [-1346.6, 675.3]
+curbs = [4.27, -4.27]
+sidewalks = [[6.84, 8.01], [-8.25, -6.92]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "glencairn_1"
+name = "Glencairn Avenue"
+start = "Westgrove Crescent"
+end = "Avenue Road"
+start_at = [-2622.9, 840.5]
+end_at = [-1884.4, 1063.7]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 5.97], [-5.91, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "hillhurst_1"
+name = "Hillhurst Boulevard"
+start = "Avenue Road"
+end = "Caldow Road"
+start_at = [-1825.3, 631.9]
+end_at = [-2602.6, 388.7]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 5.94], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "latimer"
+name = "Latimer Avenue"
+start = "Eglinton Avenue West"
+end = "Roselawn Avenue"
+start_at = [-2146.7, -369.5]
+end_at = [-2244.5, 77.0]
+curbs = [4.33, -4.33]
+sidewalks = [[4.49, 5.93], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "mona"
+name = "Mona Drive"
+start = "Coldstream Avenue"
+end = "Briar Hill Avenue"
+start_at = [-2356.5, 1182.0]
+end_at = [-2124.6, 430.8]
+curbs = [4.27, -4.27]
+sidewalks = [[], [-5.91, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "frontenac"
+name = "Frontenac Avenue"
+start = "Chicoutimi Avenue"
+end = "Saguenay Avenue"
+start_at = [-2840.0, 1255.1]
+end_at = [-2567.0, 1336.7]
+curbs = [4.27, -4.27]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "proudfoot"
+name = "Proudfoot Avenue"
+start = "Hillhurst Boulevard"
+end = "Strathallan Boulevard"
+start_at = [-2426.4, 445.3]
+end_at = [-2531.1, 785.8]
+curbs = [4.27, -4.27]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "burnaby_2"
+name = "Burnaby Boulevard"
+start = "Avenue Road"
+end = "Oriole Parkway"
+start_at = [-1587.4, -110.3]
+end_at = [-1406.3, -53.5]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 6.58], [-5.91, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "orchard_view"
+name = "Orchard View Boulevard"
+start = "Edith Drive"
+end = "Yonge Street"
+start_at = [-1188.7, 91.2]
+end_at = [-766.8, 218.8]
+curbs = [4.34, -4.34]
+sidewalks = [[4.5, 6.27], [-5.98, -4.5]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [-1, 0]
+speed_limit = 30
+signals_at = ["Duplex Avenue"]
+margins = [75, 75]
+
+[[streets]]
+key = "duplex_lytton_park_1"
+name = "Duplex Avenue"
+start = "Glengrove Avenue West"
+end = "Lawrence Avenue West"
+start_at = [-1211.4, 1399.8]
+end_at = [-1354.9, 2001.3]
+curbs = [4.33, -4.33]
+sidewalks = [[4.49, 6.34], [-6.48, -4.49]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Glengrove Avenue West"]
+margins = [0, 75]
+
+[[streets]]
+key = "rosewell_2"
+name = "Rosewell Avenue"
+start = "Alexandra Boulevard"
+end = "Cheritan Avenue"
+path = [[628197.4, 4841519.8], [628062.6, 4841955.4], [628055.4, 4841968.7], [628041.3, 4841985.9], [628028.6, 4841995.8], [627990.7, 4842020.1], [627983.2, 4842028.2], [627978.7, 4842034.3], [627977.2, 4842037.2], [627976.6, 4842042.9]]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.99], [-6.34, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "greer"
+name = "Greer Road"
+start = "Chatsworth Drive"
+end = "Lawrence Avenue West"
+start_at = [-1546.1, 1720.7]
+end_at = [-1606.2, 1922.7]
+curbs = [4.34, -4.34]
+sidewalks = [[4.5, 6.58], [-6.48, -4.5]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "edgecombe"
+name = "Edgecombe Avenue"
+start = "Otter Crescent"
+end = "Lawrence Avenue West"
+start_at = [-2184.9, 1383.7]
+end_at = [-2245.9, 1720.7]
+curbs = [3.18, -3.18]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.08, count = 2 }
+drive = [-1.54, 1.54]
+ride = [-1.48, 1.48]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "st_clements_3"
+name = "St Clements Avenue"
+start = "Avenue Road"
+end = "Duplex Avenue"
+start_at = [-1763.3, 439.2]
+end_at = [-991.3, 679.9]
+curbs = [4.29, -4.29]
+sidewalks = [[4.95, 6.42], [-6.55, -5.26]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [0, 0]
+
+[[streets]]
+key = "castle_knock"
+name = "Castle Knock Road"
+start = "Eglinton Avenue West"
+end = "Roselawn Avenue"
+start_at = [-1800.2, -261.0]
+end_at = [-1910.7, 180.7]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.97], [-6.05, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "cortleigh_2"
+name = "Cortleigh Boulevard"
+start = "Avenue Road"
+end = "Cortleigh Crescent"
+start_at = [-1822.4, 739.5]
+end_at = [-1620.6, 747.9]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 5.99], [-5.8, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [0, 0]
+
+[[streets]]
+key = "castlewood"
+name = "Castlewood Road"
+start = "Eglinton Avenue West"
+end = "Briar Hill Avenue"
+start_at = [-2065.1, -344.0]
+end_at = [-2272.7, 384.7]
+curbs = [4.31, -4.31]
+sidewalks = [[4.5, 6.09], [-5.97, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "willowbank_2"
+name = "Willowbank Boulevard"
+start = "Avenue Road"
+end = "Oriole Parkway"
+start_at = [-1642.8, -30.6]
+end_at = [-1428.8, 35.7]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 6.41], [-6.54, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+margins = [0, 75]
+
+[[streets]]
+key = "montgomery"
+name = "Montgomery Avenue"
+start = "Edith Drive"
+end = "Yonge Street"
+start_at = [-1174.7, 255.1]
+end_at = [-794.6, 371.6]
+curbs = [4.33, -4.33]
+sidewalks = [[4.49, 5.99], [-6.04, -4.49]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Duplex Avenue"]
+margins = [75, 75]
+
+[[streets]]
+key = "craighurst"
+name = "Craighurst Avenue"
+start = "Rosewell Avenue"
+end = "Yonge Street"
+start_at = [-1442.2, 856.1]
+end_at = [-908.0, 1024.3]
+curbs = [4.28, -4.28]
+sidewalks = [[5.44, 6.91], [-6.84, -5.35]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "rosewell_1"
+name = "Rosewell Avenue"
+start = "Lawrence Avenue West"
+end = "Cheritan Avenue"
+path = [[627732.6, 4842274.1], [627735.2, 4842266.2], [627745.1, 4842251.7], [627815.7, 4842186.5], [627925.3, 4842071.3], [627938.2, 4842067.7], [627946.9, 4842066.9], [627950.7, 4842067.2]]
+curbs = [6.19, -6.19]
+sidewalks = [[6.88, 8.55], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-4.49, 4.49]
+numbers_grow = [0, 1]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "chudleigh"
+name = "Chudleigh Avenue"
+start = "Chatsworth Drive"
+end = "Cortland Avenue"
+start_at = [-1726.6, 1791.5]
+end_at = [-1160.6, 1969.4]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 6.46], [-6.55, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "kimbark_2"
+name = "Kimbark Boulevard"
+start = "Otter Crescent"
+end = "Caribou Road"
+start_at = [-2311.4, 1344.3]
+end_at = [-2346.0, 1529.7]
+curbs = [2.73, -2.73]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.63, count = 2 }
+drive = [-1.32, 1.32]
+ride = [-1.37, 1.37]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [0, 0]
+
+[[streets]]
+key = "glenview_2"
+name = "Glenview Avenue"
+start = "Glen Castle Street"
+end = "Yonge Street"
+start_at = [-1584.6, 1448.2]
+end_at = [-1023.1, 1583.1]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 5.87], [-5.84, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "strathallan"
+name = "Strathallan Boulevard"
+start = "Proudfoot Avenue"
+end = "Avenue Road"
+start_at = [-2517.4, 736.2]
+end_at = [-1854.4, 942.0]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 5.95], [-5.97, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "castlefield_2"
+name = "Castlefield Avenue"
+start = "Avenue Road"
+end = "Duplex Avenue"
+start_at = [-1734.2, 341.6]
+end_at = [-973.9, 580.4]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.8], [-5.93, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Duplex Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "glencairn_3"
+name = "Glencairn Avenue"
+start = "Heather Street"
+end = "Yonge Street"
+start_at = [-1369.7, 1220.1]
+end_at = [-963.6, 1341.7]
+curbs = [4.01, -4.01]
+sidewalks = [[4.17, 5.29], [-5.36, -4.17]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.31, 2.31]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "glengrove_west_1"
+name = "Glengrove Avenue West"
+start = "Glengrove Avenue"
+end = "Avenue Road"
+start_at = [-2621.5, 972.7]
+end_at = [-1976.9, 1167.8]
+curbs = [4.34, -4.34]
+sidewalks = [[5.48, 6.97], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "shelborne"
+name = "Shelborne Avenue"
+start = "Chicoutimi Avenue"
+end = "Saguenay Avenue"
+start_at = [-2754.6, 1186.2]
+end_at = [-2548.4, 1250.7]
+curbs = [4.27, -4.27]
+sidewalks = [[5.43, 6.9], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "stormont"
+name = "Stormont Avenue"
+start = "Chicoutimi Avenue"
+end = "Ledbury Street"
+start_at = [-2831.5, 1448.8]
+end_at = [-2678.6, 1496.8]
+curbs = [4.25, -4.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.55, 2.55]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "coldstream_1"
+name = "Coldstream Avenue"
+start = "Glen Rush Boulevard"
+end = "Westgrove Crescent"
+start_at = [-2871.2, 1025.7]
+end_at = [-2703.7, 1077.0]
+curbs = [3.5, -3.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.4, count = 2 }
+drive = [-1.7, 1.7]
+ride = [-1.8, 1.8]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "lytton_1"
+name = "Lytton Boulevard"
+start = "Alexandra Wood"
+end = "Mona Drive"
+start_at = [-2711.6, 567.1]
+end_at = [-2217.0, 723.5]
+curbs = [4.25, -4.25]
+sidewalks = [[4.41, 5.98], [-5.92, -4.41]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.55, 2.55]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "gilgorm"
+name = "Gilgorm Road"
+start = "Eglinton Avenue West"
+end = "New Haven Drive"
+start_at = [-2234.7, -403.0]
+end_at = [-2308.8, -52.3]
+curbs = [3.68, -3.68]
+sidewalks = [[3.84, 5.32], [-6.81, -5.48]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.98, -1.98]
+numbers_grow = [0, 1]
+speed_limit = 40
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "oriole_parkway_lytton_park_2"
+name = "Oriole Parkway"
+start = "Burnaby Boulevard"
+end = "Eglinton Avenue West"
+start_at = [-1406.3, -53.5]
+end_at = [-1391.5, -132.8]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 6.66], [-6.68, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.62, -2.62]
+numbers_grow = [0, 1]
+speed_limit = 40
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "duplex_lytton_park_4"
+name = "Duplex Avenue"
+start = "Eglinton Avenue West"
+end = "Orchard View Boulevard"
+start_at = [-891.5, 23.6]
+end_at = [-933.8, 168.7]
+curbs = [7.09, -7.09]
+sidewalks = [[7.25, 8.73], [-9.66, -7.25]]
+lanes = { middle = 0.0, width = 3.45, count = 4 }
+drive = [-1.72, 1.72]
+ride = [-5.39, 5.39]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Orchard View Boulevard"]
+margins = [0, 0]
+
+[[streets]]
+key = "duplex_lytton_park_2"
+name = "Duplex Avenue"
+start = "Briar Hill Avenue"
+end = "Glengrove Avenue West"
+start_at = [-1010.3, 779.4]
+end_at = [-1211.4, 1399.8]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.96], [-6.05, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Glengrove Avenue West"]
+margins = [0, 0]
+
+[[streets]]
+key = "lytton_park_path_1"
+name = "Rosewell Avenue"
+start = "Cheritan Avenue"
+end = "Rosewell Avenue"
+via = [[-1815.3, 1547.7], [-1811.6, 1578.8], [-1829.8, 1567.9], [-1815.3, 1547.7]]
+along = ["residential"]
+curbs = [3.75, -3.75]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 5.0, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.05, -2.05]
+numbers_grow = [0, 1]
+surface = "asphalt"
+is_main = true
+margins = [0, 0]
+one_way = true
+speed_limit = 30
+
+[[streets]]
+key = "cortland"
+name = "Cortland Avenue"
+start = "Cheritan Avenue"
+end = "Lawrence Avenue West"
+start_at = [-1155.7, 1852.3]
+end_at = [-1161.6, 2021.6]
+curbs = [4.28, -4.28]
+sidewalks = [[4.44, 6.53], [-5.95, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "kimbark_1"
+name = "Kimbark Boulevard"
+start = "Caribou Road"
+end = "Lawrence Avenue West"
+start_at = [-2346.0, 1529.7]
+end_at = [-2378.2, 1680.1]
+curbs = [4.25, -4.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.55, 2.55]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "roselawn_2"
+name = "Roselawn Avenue"
+start = "Avenue Road"
+end = "Rosewell Avenue"
+start_at = [-1703.1, 245.6]
+end_at = [-1248.1, 386.6]
+curbs = [4.34, -4.34]
+sidewalks = [[4.5, 5.93], [-5.98, -4.5]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "briar_hill_2"
+name = "Briar Hill Avenue"
+start = "Rosewell Avenue"
+end = "Avenue Road"
+start_at = [-1346.6, 675.3]
+end_at = [-1793.5, 535.7]
+curbs = [4.31, -4.31]
+sidewalks = [[7.1, 8.55], [-8.84, -7.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [0, 0]
+
+[[streets]]
+key = "glengrove_west_2"
+name = "Glengrove Avenue West"
+start = "Avenue Road"
+end = "Glen Castle Street"
+start_at = [-1964.1, 1171.4]
+end_at = [-1502.0, 1311.7]
+curbs = [4.29, -4.29]
+sidewalks = [[5.57, 7.09], [-6.56, -5.28]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "st_clements_1"
+name = "St Clements Avenue"
+start = "Chaplin Crescent"
+end = "Castlewood Road"
+start_at = [-2920.2, 85.8]
+end_at = [-2243.0, 290.4]
+curbs = [4.27, -4.27]
+sidewalks = [[], [-5.62, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "heddington"
+name = "Heddington Avenue"
+start = "Eglinton Avenue West"
+end = "Roselawn Avenue"
+start_at = [-1979.7, -317.3]
+end_at = [-2075.5, 129.4]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.9], [-5.94, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "lytton_3"
+name = "Lytton Boulevard"
+start = "Avenue Road"
+end = "Alexandra Boulevard"
+start_at = [-1835.1, 877.8]
+end_at = [-1667.8, 925.0]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 5.8], [-5.97, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "caribou_1"
+name = "Caribou Road"
+start = "Chicoutimi Avenue"
+end = "Ledbury Street"
+start_at = [-2803.9, 1362.2]
+end_at = [-2620.6, 1418.7]
+curbs = [4.22, -4.22]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.52, 2.52]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "lytton_2"
+name = "Lytton Boulevard"
+start = "Mona Drive"
+end = "Avenue Road"
+start_at = [-2217.0, 723.5]
+end_at = [-1843.0, 839.7]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 5.97], [-5.89, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "shields"
+name = "Shields Avenue"
+start = "Burnaby Boulevard"
+end = "Roselawn Avenue"
+start_at = [-1909.8, -215.6]
+end_at = [-1992.0, 155.4]
+curbs = [4.33, -4.33]
+sidewalks = [[4.49, 5.87], [-5.93, -4.49]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "elwood_2"
+name = "Elwood Boulevard"
+start = "Avenue Road"
+end = "Oriole Parkway"
+start_at = [-1661.6, 60.9]
+end_at = [-1447.5, 126.2]
+curbs = [4.93, -4.93]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.23, 3.23]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "henning"
+name = "Henning Avenue"
+start = "Eglinton Avenue West"
+end = "Orchard View Boulevard"
+start_at = [-983.8, -5.9]
+end_at = [-1015.7, 96.8]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.98], [-6.27, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "birdsall"
+name = "Birdsall Avenue"
+start = "St Clements Avenue"
+end = "Briar Hill Avenue"
+start_at = [-1458.4, 534.9]
+end_at = [-1486.7, 631.6]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 5.93], [-5.95, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "heather_lytton_park"
+name = "Heather Street"
+start = "Craighurst Avenue"
+end = "Glenview Avenue"
+start_at = [-1287.3, 956.2]
+end_at = [-1440.8, 1484.3]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.93], [-5.91, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "glenview_1"
+name = "Glenview Avenue"
+start = "Rosewell Avenue"
+end = "Avenue Road"
+start_at = [-1688.9, 1384.5]
+end_at = [-2050.3, 1273.5]
+curbs = [4.26, -4.26]
+sidewalks = [[4.42, 5.84], [-5.56, -4.42]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "saguenay_1"
+name = "Saguenay Avenue"
+start = "Lawrence Avenue West"
+end = "Caribou Road"
+start_at = [-2620.5, 1604.0]
+end_at = [-2576.2, 1460.7]
+curbs = [4.01, -4.01]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.31, 2.31]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "st_clements_4"
+name = "St Clements Avenue"
+start = "Yonge Street"
+end = "Duplex Avenue"
+start_at = [-859.6, 750.1]
+end_at = [-996.4, 708.4]
+curbs = [4.4, -4.4]
+sidewalks = [[5.4, 7.0], [-6.6, -4.56]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.7, -2.7]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_centred = true
+one_way = true
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "new_haven"
+name = "New Haven Drive"
+start = "Spadina Road"
+end = "Gilgorm Road"
+start_at = [-2403.5, -82.3]
+end_at = [-2264.3, -38.8]
+curbs = [3.7, -3.7]
+sidewalks = [[6.13, 7.31], [-5.48, -3.95]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.0, 2.0]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "roselawn_3"
+name = "Roselawn Avenue"
+start = "Rosewell Avenue"
+end = "Yonge Street"
+start_at = [-1248.1, 386.6]
+end_at = [-820.7, 519.5]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 5.86], [-5.95, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "briar_hill_1"
+name = "Briar Hill Avenue"
+start = "Avenue Road"
+end = "Castlewood Road"
+start_at = [-1804.8, 531.9]
+end_at = [-2337.2, 364.9]
+curbs = [4.28, -4.28]
+sidewalks = [[7.11, 8.54], [-8.99, -7.52]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "willowbank_1"
+name = "Willowbank Boulevard"
+start = "Castle Knock Road"
+end = "Avenue Road"
+start_at = [-1846.3, -93.2]
+end_at = [-1654.4, -33.9]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 5.92], [-5.94, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "helendale"
+name = "Helendale Avenue"
+start = "Edith Drive"
+end = "Yonge Street"
+start_at = [-1162.8, 200.1]
+end_at = [-785.1, 318.0]
+curbs = [4.36, -4.36]
+sidewalks = [[4.52, 5.95], [-5.83, -4.52]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.66, 2.66]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "kimbark_3"
+name = "Kimbark Boulevard"
+start = "Otter Crescent"
+end = "Otter Crescent"
+start_at = [-2106.4, 1318.0]
+end_at = [-2300.0, 1347.6]
+curbs = [2.66, -2.66]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.56, count = 2 }
+drive = [-1.28, 1.28]
+ride = [-1.33, 1.33]
+numbers_grow = [-1, 0]
+margins = [75, 0]
+
+[[streets]]
+key = "albertus"
+name = "Albertus Avenue"
+start = "Yonge Street"
+end = "Rosewell Avenue"
+start_at = [-889.9, 922.7]
+end_at = [-1384.1, 769.3]
+curbs = [4.3, -4.3]
+sidewalks = [[5.37, 6.55], [-6.54, -5.38]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "saguenay_2"
+name = "Saguenay Avenue"
+start = "Frontenac Avenue"
+end = "Shelborne Avenue"
+start_at = [-2567.0, 1336.7]
+end_at = [-2537.6, 1214.8]
+curbs = [4.25, -4.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.55, 2.55]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "glencairn_2"
+name = "Glencairn Avenue"
+start = "Avenue Road"
+end = "Heather Street"
+start_at = [-1872.3, 1067.4]
+end_at = [-1369.7, 1220.1]
+curbs = [4.0, -4.0]
+sidewalks = [[4.16, 5.69], [-5.4, -4.16]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.3, 2.3]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [0, 0]
+
+[[streets]]
+key = "st_clements_2"
+name = "St Clements Avenue"
+start = "Castlewood Road"
+end = "Avenue Road"
+start_at = [-2243.0, 290.4]
+end_at = [-1774.9, 435.9]
+curbs = [4.31, -4.31]
+sidewalks = [[8.27, 9.72], [-8.69, -7.2]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "castlefield_3"
+name = "Castlefield Avenue"
+start = "Duplex Avenue"
+end = "Yonge Street"
+start_at = [-973.9, 580.4]
+end_at = [-838.3, 621.7]
+curbs = [4.34, -4.34]
+sidewalks = [[4.5, 5.58], [-5.75, -4.5]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.64, -2.64]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Duplex Avenue"]
+one_way = true
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "kelway"
+name = "Kelway Boulevard"
+start = "Castle Knock Road"
+end = "Avenue Road"
+start_at = [-1882.3, 87.0]
+end_at = [-1690.7, 147.2]
+curbs = [4.27, -4.27]
+sidewalks = [[4.43, 5.86], [-5.89, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "glen_castle"
+name = "Glen Castle Street"
+start = "Glengrove Avenue West"
+end = "Glenview Avenue"
+start_at = [-1502.0, 1311.7]
+end_at = [-1546.6, 1459.4]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 6.5], [-6.58, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "otter_2"
+name = "Otter Crescent"
+start = "Edgecombe Avenue"
+end = "Avenue Road"
+start_at = [-2184.9, 1383.7]
+end_at = [-2067.0, 1294.3]
+curbs = [4.87, -4.87]
+sidewalks = [[5.03, 6.99], [-7.66, -6.67]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.17, 3.17]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "ledbury_2"
+name = "Ledbury Street"
+start = "Caribou Road"
+end = "Stormont Avenue"
+start_at = [-2650.3, 1410.1]
+end_at = [-2678.6, 1496.8]
+curbs = [4.2, -4.2]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.5, 2.5]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "hillhurst_2"
+name = "Hillhurst Boulevard"
+start = "Cortleigh Crescent"
+end = "Avenue Road"
+start_at = [-1594.2, 705.1]
+end_at = [-1813.6, 635.7]
+curbs = [4.34, -4.34]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "elwood_1"
+name = "Elwood Boulevard"
+start = "Castle Knock Road"
+end = "Avenue Road"
+start_at = [-1864.5, -1.5]
+end_at = [-1673.2, 57.4]
+curbs = [4.27, -4.27]
+sidewalks = [[4.43, 5.87], [-5.86, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "rosewell_3"
+name = "Rosewell Avenue"
+start = "Albertus Avenue"
+end = "Lytton Boulevard"
+start_at = [-1384.1, 769.3]
+end_at = [-1475.2, 954.1]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 5.9], [-6.46, -4.82]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "ledbury_1"
+name = "Ledbury Street"
+start = "Stormont Avenue"
+end = "Lawrence Avenue West"
+start_at = [-2678.6, 1496.8]
+end_at = [-2703.1, 1578.6]
+curbs = [4.3, -4.3]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.6, -2.6]
+numbers_grow = [0, 1]
+speed_limit = 40
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "cortleigh_4"
+name = "Cortleigh Boulevard"
+start = "Cortleigh Crescent"
+end = "Rosewell Avenue"
+start_at = [-1620.6, 747.9]
+end_at = [-1428.5, 808.1]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.94], [-5.79, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "cortleigh_3"
+name = "Cortleigh Crescent"
+start = "Cortleigh Boulevard"
+end = "Hillhurst Boulevard"
+start_at = [-1620.6, 747.9]
+end_at = [-1569.8, 668.0]
+curbs = [4.35, -4.35]
+sidewalks = [[4.51, 6.03], [-5.85, -4.51]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.65, 2.65]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "lytton_park_path_2"
+name = "Path"
+start = "Glenview Avenue"
+end = "Rosewell Avenue"
+via = [[-1601.6, 1510.3], [-1660.0, 1396.7], [-1678.6, 1348.9]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]

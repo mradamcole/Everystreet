@@ -1,0 +1,1336 @@
+# From Eglinton Avenue to Lawrence Avenue, between Bayview Avenue and Leslie Street: north Leaside, Sunnybrook Hospital, Glendon College and the Bridle Path.
+# Named in "street_files" of place.toml, whose streets come first. places/README.md explains every field.
+# Widths, sidewalks and lanes were measured on the outlines of the City (pipeline/measure_streets.py) or, for trails and drives, taken from the map. Main streets come first, as those that come first own the ground; trails come last.
+
+# From curb to curb, in metres; of a street in several widths, the one in the middle.
+[road_widths_m]
+"Park Lane Circle" = 8.6
+"Glenvale Boulevard" = 8.6
+"Valleyanna Drive" = 8.5
+"The Bridle Path" = 8.7
+"Suncrest Drive" = 8.7
+"Thursfield Crescent" = 8.5
+"Saintfield Avenue" = 8.8
+"Rykert Crescent" = 8.6
+"Killdeer Crescent" = 8.5
+"Craig Crescent" = 6.7
+"Glenorchy Road" = 8.7
+"Donlea Drive" = 8.5
+"Annesley Avenue" = 8.5
+"High Point Road" = 8.6
+"Salonica Road" = 8.8
+"Winsloe Avenue" = 8.6
+"Kilgour Road" = 8.5
+"Royal Oak Drive" = 8.9
+"Divadale Drive" = 8.6
+"Peebles Avenue" = 8.7
+"Shady Oaks Crescent" = 8.9
+"Roxville Avenue" = 8.6
+"Pool Place" = 12.9
+"Chapleau Place" = 8.9
+"Don Avon Drive" = 8.5
+"Burkebrook Place" = 8.5
+"Beaufield Avenue" = 8.5
+"Tanager Avenue" = 8.6
+"Glenbrae Avenue" = 8.5
+"Fairland Road" = 8.5
+
+
+[[streets]]
+key = "leslie_bridle_path_1"
+name = "Leslie Street"
+start = "Lawrence Avenue East"
+end = "Tottenham Road"
+via = [[2616.4, 3198.9], [2636.5, 3140.1]]
+along = ["secondary"]
+curbs = [5.32, -5.32]
+sidewalks = [[], [-6.86, -5.48]]
+lanes = { middle = 0.0, width = 3.44, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.62, -3.62]
+numbers_grow = [0, -1]
+speed_limit = 50
+is_main = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "leslie_bridle_path_2"
+name = "Leslie Street"
+start = "Wilket-Leslie Connector"
+end = "Overland Drive"
+path = [[632677.4, 4843053.0], [632674.4, 4843060.3], [632665.5, 4843072.9], [632654.9, 4843081.7], [632584.4, 4843179.6]]
+curbs = [8.08, -8.08]
+sidewalks = [[8.24, 9.84], [-11.75, -10.43]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.38, 6.38]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "park_circle_1"
+name = "Park Lane Circle"
+start = "Lawrence Avenue East"
+end = "Glenorchy Road"
+start_at = [1325.8, 2896.1]
+end_at = [1878.3, 2686.8]
+curbs = [4.29, -4.29]
+sidewalks = [[], [-7.04, -5.68]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+margins = [75, 0]
+gardens = false
+
+[[streets]]
+key = "glenvale_1"
+name = "Glenvale Boulevard"
+start = "Bayview Avenue"
+end = "Rumsey Road"
+start_at = [891.9, 1132.3]
+end_at = [1398.4, 1289.9]
+curbs = [4.31, -4.31]
+sidewalks = [[5.36, 6.75], [-6.87, -5.41]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "broadway_1"
+name = "Broadway Avenue"
+start = "Bayview Avenue"
+end = "Beaufield Avenue"
+start_at = [930.1, 883.3]
+end_at = [1572.3, 1071.2]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 5.9], [-5.95, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "valleyanna_2"
+name = "Valleyanna Drive"
+start = "Campus Road"
+end = "Armistice Drive"
+path = [[630611.8, 4842635.4], [630713.9, 4842658.9], [630727.4, 4842669.4], [630747.1, 4842676.6], [630758.8, 4842676.8]]
+curbs = [4.36, -4.36]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.66, 2.66]
+numbers_grow = [1, 0]
+margins = [0, 0]
+
+[[streets]]
+key = "the_bridle_path_1"
+name = "The Bridle Path"
+start = "Lawrence Avenue East"
+end = "Bridle Path Connector"
+start_at = [1898.2, 3077.1]
+end_at = [2082.6, 2929.7]
+curbs = [3.3, -5.4]
+sidewalks = [[5.6, 7.0], []]
+lanes = { middle = -1.0, width = 3.6, count = 2 }
+drive = [-2.8, 0.8]
+ride = [-4.3, 2.2]
+numbers_grow = [1, 0]
+is_main = true
+margins = [75, 0]
+gardens = false
+
+[[streets]]
+key = "suncrest"
+name = "Suncrest Drive"
+start = "Glenorchy Road"
+end = "Salonica Road"
+start_at = [2003.7, 2207.1]
+end_at = [2692.7, 2420.7]
+curbs = [4.34, -4.34]
+sidewalks = [[5.14, 6.69], [-6.78, -5.29]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "laird_bridle_path"
+name = "Laird Drive"
+start = "Glenvale Boulevard"
+end = "Eglinton Avenue East"
+path = [[631563.3, 4841901.8], [631733.3, 4841360.4]]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.93], [-5.94, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "thursfield"
+name = "Thursfield Crescent"
+start = "Brentcliffe Road"
+end = "Rykert Crescent"
+start_at = [2306.8, 1146.4]
+end_at = [2712.8, 1226.9]
+curbs = [4.25, -4.25]
+sidewalks = [[5.41, 6.78], [-6.76, -5.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.55, 2.55]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "et_seton_park_bridle_path_1"
+name = "E.T. Seton Park Road"
+start = "Secret Hidden Trail"
+end = "Parkours!"
+start_at = [2157.4, 1611.8]
+end_at = [2010.0, 1702.0]
+curbs = [4.0, -5.6]
+sidewalks = [[], [-7.9, -5.9]]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.75, 1.75]
+ride = [-1.75, 1.75]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+is_main = true
+margins = [75, 75]
+gardens = false
+
+[[streets]]
+key = "et_seton_park_bridle_path_4"
+name = "E.T. Seton Park Road"
+start = "Wilket Creek Trail"
+end = "Loopy Gundy"
+start_at = [2899.7, 1733.4]
+end_at = [2810.3, 1699.7]
+curbs = [4.4, -5.1]
+sidewalks = [[], [-7.6, -5.4]]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.75, 1.75]
+ride = [-1.75, 1.75]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "valleyanna_1"
+name = "Valleyanna Drive"
+start = "Bayview Avenue"
+end = "Bayview Avenue"
+path = [[630521.5, 4842531.6], [630540.9, 4842538.8], [630553.5, 4842550.4], [630563.8, 4842566.1], [630575.4, 4842598.8], [630594.8, 4842615.5], [630611.8, 4842635.4]]
+curbs = [4.25, -4.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.55, 2.55]
+numbers_grow = [0, 1]
+margins = [75, 0]
+
+[[streets]]
+key = "rumsey_bridle_path"
+name = "Rumsey Road"
+start = "Eglinton Avenue East"
+end = "Kilgour Road"
+path = [[631343.2, 4841241.7], [631156.0, 4841838.1]]
+curbs = [4.28, -4.28]
+sidewalks = [[5.14, 6.57], [-6.86, -5.31]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "bessborough_bridle_path"
+name = "Bessborough Drive"
+start = "Glenvale Boulevard"
+end = "Eglinton Avenue East"
+start_at = [988.7, 1160.7]
+end_at = [1223.5, 654.8]
+curbs = [4.29, -4.29]
+sidewalks = [[8.25, 9.7], [-7.33, -5.89]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "saintfield"
+name = "Saintfield Avenue"
+start = "Glenorchy Road"
+end = "Wilket Creek Trail"
+start_at = [1910.5, 2495.4]
+end_at = [2563.0, 2612.0]
+curbs = [4.38, -4.38]
+sidewalks = [[5.21, 6.76], [-6.51, -5.0]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.68, 2.68]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "rykert_2"
+name = "Rykert Crescent"
+start = "Serena Gundy Park Trail"
+end = "Thursfield Crescent"
+start_at = [2347.3, 1366.3]
+end_at = [2712.8, 1226.9]
+curbs = [4.29, -4.29]
+sidewalks = [[5.41, 6.79], [-6.8, -5.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "killdeer"
+name = "Killdeer Crescent"
+start = "Brentcliffe Road"
+end = "Brentcliffe Road"
+start_at = [1881.8, 1440.9]
+end_at = [1931.0, 1337.7]
+curbs = [4.26, -4.26]
+sidewalks = [[5.46, 6.77], [-6.79, -5.42]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "et_seton_park_bridle_path_3"
+name = "E.T. Seton Park Road"
+start = "River's Edge"
+end = "West Don River Trail"
+start_at = [2587.7, 1651.6]
+end_at = [2496.5, 1639.9]
+curbs = [7.4, -5.4]
+sidewalks = [[], [-7.6, -5.7]]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.75, 1.75]
+ride = [-1.75, 1.75]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+is_main = true
+margins = [75, 75]
+gardens = false
+
+[[streets]]
+key = "hanna_bridle_path"
+name = "Hanna Road"
+start = "Eglinton Avenue East"
+end = "Glenvale Boulevard"
+path = [[631148.9, 4841186.0], [631144.5, 4841197.7], [631059.2, 4841470.6], [631030.7, 4841566.4], [630982.1, 4841718.1]]
+curbs = [4.28, -4.28]
+sidewalks = [[5.54, 6.99], [-6.79, -5.33]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "craig"
+name = "Craig Crescent"
+start = "Bayview Avenue"
+end = "Bessborough Drive"
+start_at = [952.6, 723.0]
+end_at = [1111.3, 741.4]
+curbs = [3.34, -3.34]
+sidewalks = [[], [-4.89, -3.5]]
+lanes = { middle = 0.0, width = 3.24, count = 2 }
+drive = [-1.62, 1.62]
+ride = [-1.64, 1.64]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "valleyanna_3"
+name = "Valleyanna Drive"
+start = "Armistice Drive"
+end = "Armistice Drive"
+start_at = [986.3, 2186.8]
+end_at = [1042.9, 2133.0]
+curbs = [4.25, -4.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.55, 2.55]
+numbers_grow = [1, 0]
+margins = [0, 75]
+
+[[streets]]
+key = "the_bridle_path_2"
+name = "The Bridle Path"
+start = "Bridle Path Connector"
+end = "Suncrest Drive"
+start_at = [2092.9, 2921.7]
+end_at = [2291.9, 2297.5]
+curbs = [4.33, -4.33]
+sidewalks = [[5.87, 7.51], [-5.82, -4.49]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [0, -1]
+margins = [0, 75]
+
+[[streets]]
+key = "glenorchy"
+name = "Glenorchy Road"
+start = "High Point Road"
+end = "Sunnybrook Equestrian Trail"
+start_at = [1878.3, 2686.8]
+end_at = [2017.1, 2162.3]
+curbs = [4.35, -4.35]
+sidewalks = [[4.99, 6.51], [-6.94, -5.4]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.65, 2.65]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "sutherland_bridle_path"
+name = "Sutherland Drive"
+start = "Eglinton Avenue East"
+end = "Lyndhurst Service Road"
+path = [[631537.4, 4841302.5], [631368.9, 4841840.5], [631354.7, 4841888.3], [631353.3, 4841903.0]]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.93], [-5.91, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "brentcliffe_bridle_path_3"
+name = "Brentcliffe Road"
+start = "Broadway Avenue"
+end = "Eglinton Avenue East"
+path = [[631922.3, 4841743.0], [631964.1, 4841745.8], [631990.7, 4841744.7], [632012.7, 4841739.6], [632050.2, 4841709.6], [632059.9, 4841697.9], [632068.9, 4841680.9], [632126.7, 4841498.8], [632130.7, 4841483.4]]
+curbs = [4.3, -4.3]
+sidewalks = [[5.43, 6.87], [-6.75, -5.2]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "et_seton_park_bridle_path_2"
+name = "E.T. Seton Park Road"
+start = "River's Edge"
+end = "Stables Hill"
+start_at = [2322.6, 1609.4]
+end_at = [2194.3, 1591.0]
+curbs = [4.8, -5.1]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.3, count = 2 }
+drive = [-1.75, 1.75]
+ride = [-1.75, 1.75]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+is_main = true
+margins = [75, 75]
+gardens = false
+
+[[streets]]
+key = "glenvale_2"
+name = "Glenvale Boulevard"
+start = "Rumsey Road"
+end = "Brentcliffe Road"
+start_at = [1398.4, 1289.9]
+end_at = [1881.8, 1440.9]
+curbs = [4.28, -4.28]
+sidewalks = [[5.49, 6.79], [-6.89, -5.52]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "donlea_2"
+name = "Donlea Drive"
+start = "Sutherland Drive"
+end = "Brentcliffe Road"
+start_at = [1731.6, 906.0]
+end_at = [2323.7, 1091.6]
+curbs = [4.26, -4.26]
+sidewalks = [[5.15, 6.48], [-6.42, -5.08]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "annesley"
+name = "Annesley Avenue"
+start = "Bessborough Drive"
+end = "Hanna Road"
+start_at = [1011.6, 1003.6]
+end_at = [1254.3, 1076.3]
+curbs = [4.27, -4.27]
+sidewalks = [[5.49, 6.9], [-6.78, -5.33]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "high_point"
+name = "High Point Road"
+start = "Lawrence Avenue East"
+end = "Glenorchy Road"
+start_at = [1614.8, 2987.9]
+end_at = [1878.3, 2686.8]
+curbs = [4.31, -4.31]
+sidewalks = [[], [-6.28, -4.82]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, -1]
+speed_limit = 40
+is_main = true
+margins = [75, 75]
+gardens = false
+
+[[streets]]
+key = "salonica"
+name = "Salonica Road"
+start = "The Bridle Path"
+end = "Sunnybrook Equestrian Trail"
+start_at = [2286.3, 2393.8]
+end_at = [2695.9, 2374.2]
+curbs = [4.38, -4.38]
+sidewalks = [[5.2, 6.61], [-6.94, -5.32]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.68, 2.68]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "park_circle_2"
+name = "Park Lane Circle"
+start = "Glenorchy Road"
+end = "The Bridle Path"
+start_at = [1878.3, 2686.8]
+end_at = [2193.1, 2789.3]
+curbs = [4.51, -4.51]
+sidewalks = [[], [-6.48, -5.0]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.81, 2.81]
+numbers_grow = [1, 0]
+speed_limit = 40
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "winsloe"
+name = "Winsloe Avenue"
+start = "Divadale Drive"
+end = "Broadway Avenue"
+start_at = [1169.7, 804.8]
+end_at = [1125.4, 930.0]
+curbs = [4.29, -4.29]
+sidewalks = [[5.35, 6.8], [-6.74, -5.37]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "kilgour_2"
+name = "Kilgour Road"
+start = "Burkebrook Place"
+end = "Rumsey Road"
+start_at = [1071.9, 1254.1]
+end_at = [1379.6, 1348.0]
+curbs = [4.27, -4.27]
+sidewalks = [[6.19, 8.33], [-5.93, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "royal_oak"
+name = "Royal Oak Drive"
+start = "Glenorchy Road"
+end = "The Bridle Path"
+start_at = [1922.5, 2393.6]
+end_at = [2278.2, 2505.1]
+curbs = [4.43, -4.43]
+sidewalks = [[5.23, 6.64], [-6.8, -5.29]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.73, 2.73]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "divadale_2"
+name = "Divadale Drive"
+start = "Brentcliffe Road"
+end = "Sutherland Drive"
+start_at = [2292.5, 1190.8]
+end_at = [1700.9, 1003.5]
+curbs = [4.28, -4.28]
+sidewalks = [[4.96, 6.34], [-5.99, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "broadway_2"
+name = "Broadway Avenue"
+start = "Beaufield Avenue"
+end = "Brentcliffe Road"
+start_at = [1572.3, 1071.2]
+end_at = [2145.9, 1252.9]
+curbs = [4.24, -4.24]
+sidewalks = [[4.41, 6.01], [-6.11, -4.49]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.54, 2.54]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "kilgour_1"
+name = "Kilgour Road"
+start = "Bayview Avenue"
+end = "Burkebrook Place"
+start_at = [882.6, 1200.3]
+end_at = [1071.9, 1254.1]
+curbs = [5.45, -5.45]
+sidewalks = [[6.34, 8.37], [-7.11, -5.61]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.75, 3.75]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "peebles"
+name = "Peebles Avenue"
+start = "Saintfield Avenue"
+end = "Salonica Road"
+start_at = [2358.7, 2641.4]
+end_at = [2373.2, 2420.3]
+curbs = [4.36, -4.36]
+sidewalks = [[4.94, 6.53], [-6.73, -5.21]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.66, 2.66]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "shady_oaks"
+name = "Shady Oaks Crescent"
+start = "Glenorchy Road"
+end = "Royal Oak Drive"
+start_at = [1969.3, 2293.8]
+end_at = [2096.7, 2448.0]
+curbs = [4.44, -4.44]
+sidewalks = [[5.12, 6.65], [-6.68, -5.14]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.74, 2.74]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "donlea_1"
+name = "Donlea Drive"
+start = "Eglinton Avenue East"
+end = "Sutherland Drive"
+start_at = [1250.1, 662.5]
+end_at = [1731.6, 906.0]
+curbs = [4.27, -4.27]
+sidewalks = [[4.43, 5.86], [-6.0, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "roxville"
+name = "Roxville Avenue"
+start = "Annesley Avenue"
+end = "Glenvale Boulevard"
+start_at = [1138.8, 1042.0]
+end_at = [1089.9, 1193.0]
+curbs = [4.29, -4.29]
+sidewalks = [[5.35, 6.79], [-6.82, -5.31]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "pool"
+name = "Pool Place"
+start = "Saintfield Avenue"
+end = "Saintfield Avenue"
+start_at = [2442.3, 2576.3]
+end_at = [2461.7, 2633.9]
+curbs = [6.44, -6.44]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-4.74, 4.74]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "chapleau"
+name = "Chapleau Place"
+start = "Shady Oaks Crescent"
+end = "Shady Oaks Crescent"
+start_at = [2134.1, 2368.8]
+end_at = [2197.9, 2381.7]
+curbs = [4.45, -4.45]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.75, 2.75]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "don_avon"
+name = "Don Avon Drive"
+start = "Brentcliffe Road"
+end = "Eglinton Avenue East"
+start_at = [2054.5, 1256.1]
+end_at = [2153.4, 936.9]
+curbs = [4.27, -4.27]
+sidewalks = [[], [-6.73, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "divadale_1"
+name = "Divadale Drive"
+start = "Rumsey Road"
+end = "Bessborough Drive"
+start_at = [1507.4, 942.9]
+end_at = [1111.3, 741.4]
+curbs = [4.29, -4.29]
+sidewalks = [[5.39, 6.83], [-6.78, -5.35]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "burkebrook"
+name = "Burkebrook Place"
+start = "Kilgour Road"
+end = "Kilgour Road"
+start_at = [1041.3, 1357.3]
+end_at = [1071.9, 1254.1]
+curbs = [4.23, -4.23]
+sidewalks = [[6.86, 8.61], [-8.54, -6.87]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.53, 2.53]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "brentcliffe_bridle_path_1"
+name = "Brentcliffe Road"
+start = "Glenvale Boulevard"
+end = "Don Avon Drive"
+start_at = [1863.5, 1497.8]
+end_at = [2054.5, 1256.1]
+curbs = [4.34, -4.34]
+sidewalks = [[5.48, 6.97], [-6.86, -5.42]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "beaufield"
+name = "Beaufield Avenue"
+start = "Glenvale Boulevard"
+end = "Broadway Avenue"
+start_at = [1495.6, 1320.2]
+end_at = [1572.3, 1071.2]
+curbs = [4.26, -4.26]
+sidewalks = [[5.56, 6.93], [-6.74, -5.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "rykert_1"
+name = "Rykert Crescent"
+start = "Brentcliffe Road"
+end = "Broadway Avenue"
+start_at = [2145.9, 1252.9]
+end_at = [2340.2, 1378.4]
+curbs = [4.29, -4.29]
+sidewalks = [[5.48, 6.9], [-6.76, -5.33]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "tanager"
+name = "Tanager Avenue"
+start = "Broadway Avenue"
+end = "Glenvale Boulevard"
+start_at = [1380.2, 1010.6]
+end_at = [1302.6, 1258.9]
+curbs = [4.28, -4.28]
+sidewalks = [[5.34, 6.8], [-6.81, -5.31]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "glenbrae"
+name = "Glenbrae Avenue"
+start = "Glenvale Boulevard"
+end = "Broadway Avenue"
+start_at = [1688.9, 1380.5]
+end_at = [1767.9, 1131.9]
+curbs = [4.26, -4.26]
+sidewalks = [[5.47, 6.81], [-6.86, -5.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "broadway_4"
+name = "Broadway Avenue"
+start = "Rykert Crescent"
+end = "Brentcliffe Road"
+start_at = [2338.1, 1369.9]
+end_at = [2230.3, 1277.4]
+curbs = [4.23, -4.23]
+sidewalks = [[5.42, 6.75], [-6.9, -5.56]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.53, 2.53]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "fairland"
+name = "Fairland Road"
+start = "Brentcliffe Road"
+end = "Laird Drive"
+start_at = [1967.4, 1300.4]
+end_at = [1836.7, 1255.1]
+curbs = [4.24, -4.24]
+sidewalks = [[5.19, 6.62], [-6.81, -5.41]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.54, 2.54]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "broadway_3"
+name = "Broadway Avenue"
+start = "Brentcliffe Road"
+end = "Brentcliffe Road"
+start_at = [2230.3, 1277.4]
+end_at = [2145.9, 1252.9]
+curbs = [4.6, -4.6]
+sidewalks = [[], [-7.2, -5.8]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.55, -0.55]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "brentcliffe_bridle_path_2"
+name = "Brentcliffe Road"
+start = "Broadway Avenue"
+end = "Don Avon Drive"
+start_at = [2125.1, 1245.6]
+end_at = [2054.5, 1256.1]
+curbs = [4.2, -4.2]
+sidewalks = [[], [-6.0, -4.4]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.55, -0.55]
+numbers_grow = [-1, 0]
+speed_limit = 30
+is_centred = false
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "armistice_2"
+name = "Armistice Drive"
+start = "Sixplay"
+end = "Valleyanna Drive"
+start_at = [1426.5, 2036.1]
+end_at = [960.2, 2027.3]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 0]
+
+[[streets]]
+key = "campus_2"
+name = "Campus Road"
+start = "Glendon Forest Trail"
+end = "Glendon Forest Trail"
+start_at = [974.1, 2596.4]
+end_at = [846.8, 2595.0]
+curbs = [2.3, -2.0]
+sidewalks = [[], []]
+lanes = { middle = 0.1, width = 2.1, count = 2 }
+drive = []
+ride = [-1.0, 1.2]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 0]
+
+[[streets]]
+key = "campus_8"
+name = "Campus Road"
+start = "Bayview Avenue"
+end = "Valleyanna Drive"
+start_at = [709.1, 2222.7]
+end_at = [862.7, 2347.0]
+curbs = [2.4, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-0.3, -0.3]
+ride = [-1.5, -1.5]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 75]
+one_way = true
+
+[[streets]]
+key = "wellness_2"
+name = "Wellness Way"
+start = "Hospital Road"
+end = "Life Saving Drive"
+path = [[630656.3, 4842242.6], [630653.4, 4842214.1], [630644.3, 4842196.8], [630627.5, 4842176.1], [630634.8, 4842177.0], [630642.1, 4842175.6], [630655.7, 4842179.1], [630666.0, 4842177.8]]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 0]
+
+[[streets]]
+key = "campus_7"
+name = "Campus Road"
+start = "Lawrence Avenue East"
+end = "Bayview Avenue"
+path = [[630444.8, 4842857.6], [630446.5, 4842848.5], [630449.2, 4842843.2], [630454.2, 4842839.8], [630460.2, 4842839.1], [630485.5, 4842712.8]]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 0]
+
+[[streets]]
+key = "campus_6"
+name = "Campus Road"
+start = "Escott Derrière DH"
+end = "Escott Derrière DH"
+start_at = [919.4, 2379.1]
+end_at = [1032.9, 2331.4]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 75]
+
+[[streets]]
+key = "raab"
+name = "Raab Boulevard"
+start = "Veterans Hill Trail"
+end = "Parking exit"
+path = [[631002.0, 4842387.6], [630981.1, 4842389.9], [630966.8, 4842387.0], [630885.1, 4842362.6], [630875.3, 4842356.5], [630861.6, 4842353.1], [630852.5, 4842354.4], [630641.7, 4842289.5]]
+curbs = [5.0, -3.8]
+sidewalks = [[], [-5.5, -4.0]]
+lanes = { middle = 0.6, width = 3.5, count = 2 }
+drive = [-1.2, 2.4]
+ride = [-2.4, 3.8]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "campus_1"
+name = "Campus Road"
+start = "Lawrence Avenue East"
+end = "Lawrence Avenue East"
+path = [[630512.9, 4843111.7], [630553.7, 4843126.2], [630584.7, 4843131.7], [630601.9, 4843129.9], [630610.0, 4843102.2], [630621.1, 4843088.1]]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 0]
+
+[[streets]]
+key = "campus_3"
+name = "Campus Road"
+start = "Glendon Forest Trail"
+end = "Lawrence Avenue East"
+start_at = [866.9, 2424.7]
+end_at = [722.9, 2396.0]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 75]
+
+[[streets]]
+key = "veterans_hill_2"
+name = "Veterans Hill Trail"
+start = "Sunnybrook Dog Park Service Road"
+end = "Raab Boulevard"
+path = [[631153.6, 4842322.6], [631084.3, 4842300.7], [631063.8, 4842299.4], [631052.1, 4842303.1], [631037.9, 4842313.3], [631034.4, 4842319.4], [631032.4, 4842330.7], [631034.0, 4842348.2], [631025.4, 4842364.7], [631015.7, 4842377.7], [631002.0, 4842387.6]]
+curbs = [5.0, -4.6]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 0]
+
+[[streets]]
+key = "wellness_1"
+name = "Wellness Way"
+start = "Hospital Road"
+end = "Armistice Drive"
+path = [[630667.5, 4842181.3], [630652.1, 4842192.6], [630659.5, 4842206.8], [630664.8, 4842221.2], [630663.4, 4842230.7], [630656.3, 4842242.6], [630584.5, 4842474.2]]
+curbs = [4.8, -3.2]
+sidewalks = [[6.6, 8.1], []]
+lanes = { middle = 0.8, width = 3.6, count = 2 }
+drive = [-1.0, 2.7]
+ride = [-1.9, 3.6]
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 75]
+
+[[streets]]
+key = "hospital"
+name = "Hospital Road"
+start = "Wellness Way"
+end = "Raab Boulevard"
+start_at = [879.9, 1752.5]
+end_at = [1090.6, 1864.3]
+curbs = [3.0, -4.7]
+sidewalks = [[], []]
+lanes = { middle = -0.8, width = 3.3, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "life_saving_bridle_path"
+name = "Life Saving Drive"
+start = "Veterans Hill Trail"
+end = "Fourplay"
+path = [[631179.7, 4842248.2], [631200.3, 4842255.9], [631215.9, 4842263.2], [631279.2, 4842281.1], [631304.6, 4842291.4]]
+curbs = [2.1, -5.5]
+sidewalks = [[], [-7.5, -5.7]]
+lanes = { middle = -1.7, width = 3.4, count = 2 }
+drive = [-3.4, 0]
+ride = [-4.6, 1.2]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 75]
+
+[[streets]]
+key = "campus_4"
+name = "Campus Road"
+start = "Escott Derrière DH"
+end = "Glendon Forest Trail"
+start_at = [919.4, 2379.1]
+end_at = [866.9, 2424.7]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 0]
+
+[[streets]]
+key = "campus_5"
+name = "Campus Road"
+start = "Glendon Forest Trail"
+end = "Escott Derrière DH"
+start_at = [925.0, 2416.8]
+end_at = [964.9, 2364.7]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "parking_upper_level_2"
+name = "Parking (upper level)"
+start = "Hospital Road"
+end = "Parking Garage 1 Entry 2"
+start_at = [926.6, 1758.6]
+end_at = [1082.9, 1831.1]
+curbs = [1.9, -4.0]
+sidewalks = [[], []]
+lanes = { middle = -1.0, width = 2.8, count = 2 }
+drive = []
+ride = [-1.5, 1.5]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 0]
+
+[[streets]]
+key = "parking_upper_level_1"
+name = "Parking (upper level)"
+start = "Ramp to lower level"
+end = "Parking Garage 1 Entry 2"
+start_at = [920.5, 1780.7]
+end_at = [1082.9, 1831.1]
+curbs = [1.6, -4.0]
+sidewalks = [[], []]
+lanes = { middle = -1.2, width = 2.7, count = 2 }
+drive = [-1.2, -1.2]
+ride = [-2.4, -2.4]
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 0]
+one_way = true
+
+[[streets]]
+key = "veterans_hill_1"
+name = "Veterans Hill Trail"
+start = "Raab Boulevard"
+end = "Armistice Drive"
+start_at = [1225.6, 1897.5]
+end_at = [1259.4, 1986.6]
+curbs = [3.0, -3.8]
+sidewalks = [[], [-5.5, -4.0]]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 75]
+
+[[streets]]
+key = "armistice_1"
+name = "Armistice Drive"
+start = "Wellness Way"
+end = "Wellness Way"
+path = [[630732.8, 4842517.4], [630729.0, 4842517.4], [630705.8, 4842508.7], [630702.8, 4842504.2], [630632.6, 4842481.7], [630584.5, 4842474.2]]
+curbs = [5.7, -7.4]
+sidewalks = [[6.0, 8.0], []]
+lanes = { middle = -1.0, width = 3.2, count = 4 }
+drive = [-2.6, 0.6]
+ride = [-6.4, 4.7]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 75]
+
+[[streets]]
+key = "sunnybrook_dog_park_service_bridle_path"
+name = "Sunnybrook Dog Park Service Road"
+start = "Veterans Hill Trail"
+end = "Veterans Hill Trail"
+path = [[631113.3, 4842339.5], [631095.9, 4842332.7], [631082.1, 4842330.2], [631065.8, 4842331.8], [631053.3, 4842338.1], [631044.8, 4842344.6], [631034.0, 4842348.2]]
+curbs = [3.9, -3.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [0, 75]
+
+[[streets]]
+key = "bridle_path_path_1"
+name = "Path"
+start = "Rumsey Road"
+end = "Sutherland Drive"
+via = [[1497.8, 990.7], [1681.2, 1049.1]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "bridle_path_path_2"
+name = "Path"
+start = "Donlea Drive"
+end = "Sutherland Drive"
+via = [[1612.3, 928.2], [1709.6, 958.5]]
+along = ["path"]
+curbs = [1.5, -1.5]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.4, count = 2 }
+drive = []
+ride = [-0.75, 0.75]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]

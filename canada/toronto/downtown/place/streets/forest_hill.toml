@@ -1,0 +1,1862 @@
+# From St. Clair Avenue to Eglinton Avenue, between Spadina Road and Yonge Street: Forest Hill, Deer Park and Chaplin Estates.
+# Named in "street_files" of place.toml, whose streets come first. places/README.md explains every field.
+# Widths, sidewalks and lanes were measured on the outlines of the City (pipeline/measure_streets.py) or, for trails and drives, taken from the map. Main streets come first, as those that come first own the ground; trails come last.
+
+# From curb to curb, in metres; of a street in several widths, the one in the middle.
+[road_widths_m]
+"Oriole Parkway" = 6.3
+"Oxton Avenue" = 12.9
+"Heath Street West" = 7.4
+"Dunvegan Road" = 8.0
+"Gormley Avenue" = 7.3
+"Chaplin Crescent" = 8.7
+"Hillsdale Avenue West" = 8.6
+"Dunloe Road" = 8.6
+"Colin Avenue" = 8.6
+"Braemar Avenue" = 8.6
+"Lawton Boulevard" = 7.3
+"Deer Park Crescent" = 7.4
+"Frybrook Road" = 7.4
+"Old Forest Hill Road" = 7.4
+"Lascelles Boulevard" = 8.6
+"Maxwell Avenue" = 8.6
+"Highbourne Road" = 8.6
+"Elmsthorpe Avenue" = 8.6
+"Oriole Road" = 7.5
+"Oriole Gardens" = 6.5
+"Wilberton Road" = 8.5
+"Shorncliffe Avenue" = 6.4
+"Duplex Avenue" = 8.6
+"Eastbourne Avenue" = 8.6
+"Delisle Avenue" = 7.4
+"Browside Avenue" = 7.4
+"Anderson Avenue" = 8.6
+"Duncannon Drive" = 7.4
+"Walmsley Boulevard" = 7.5
+"Frobisher Avenue" = 8.6
+"Oaklawn Gardens" = 7.4
+"Tranmer Avenue" = 8.6
+"Parkwood Avenue" = 7.6
+"Tarlton Road" = 7.3
+"Duggan Avenue" = 7.4
+"Ormsby Crescent" = 7.3
+"Montclair Avenue" = 6.4
+"Oriole Crescent" = 9.7
+"Archer Road" = 7.5
+"College View Avenue" = 8.6
+"Hillholm Road" = 7.4
+"Bryce Avenue" = 8.6
+"Imperial Street" = 8.6
+"Brentdale Drive" = 6.9
+"Lola Road" = 9.6
+"Baker Avenue" = 7.4
+"Berwick Avenue" = 11.0
+"Larratt Street" = 7.2
+"Coulson Avenue" = 7.5
+"Killarney Road" = 8.6
+"Hawarden Crescent" = 7.3
+"Manor Road West" = 8.5
+"Lismore Road" = 7.4
+"Thelma Avenue" = 7.3
+
+
+[[streets]]
+key = "oriole_parkway_8"
+name = "Oriole Parkway"
+start = "Oxton Avenue"
+end = "Walmsley Boulevard"
+start_at = [-1066.7, -1070.3]
+end_at = [-927.3, -1604.8]
+curbs = [8.26, -8.26]
+sidewalks = [[9.61, 11.14], []]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.56, 6.56]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+signals_at = ["Kilbarry Road", "Gormley Avenue"]
+margins = [0, 0]
+
+[[streets]]
+key = "st_clair_west_2"
+name = "St. Clair Avenue West"
+start = "Avenue Road"
+end = "Spadina Road"
+start_at = [-952.3, -2174.2]
+end_at = [-1720.5, -2410.7]
+curbs = [3.51, -3.51]
+sidewalks = [[18.17, 20.49], [-5.84, -3.67]]
+lanes = { middle = 0.0, width = 3.41, count = 2 }
+drive = [-1.71, -1.71]
+ride = [-1.81, -1.81]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Russell Hill Road", "Spadina Road"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "st_clair_west_5"
+name = "St. Clair Avenue West"
+start = "Yonge Street"
+end = "Avenue Road"
+start_at = [-359.4, -2000.7]
+end_at = [-940.5, -2171.7]
+curbs = [3.56, -3.56]
+sidewalks = [[17.61, 20.28], [-6.25, -3.72]]
+lanes = { middle = 0.0, width = 3.46, count = 2 }
+drive = [-1.73, -1.73]
+ride = [-1.86, -1.86]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Deer Park Crescent"]
+one_way = true
+margins = [75, 0]
+
+[[streets]]
+key = "oriole_parkway_9"
+name = "Oriole Parkway"
+start = "Lonsdale Road"
+end = "Walmsley Boulevard"
+via = [[-992.2, -1697.6], [-927.5, -1645.5], [-927.3, -1604.8]]
+along = ["secondary"]
+curbs = [6.1, -6.1]
+sidewalks = [[], [-9.32, -7.99]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-4.4, -4.4]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "oxton"
+name = "Oxton Avenue"
+start = "Avenue Road"
+end = "Oriole Parkway"
+start_at = [-1255.5, -997.8]
+end_at = [-1064.5, -1080.5]
+curbs = [6.45, -6.45]
+sidewalks = [[6.61, 8.07], [-8.39, -6.61]]
+lanes = { middle = 0.0, width = 3.13, count = 4 }
+drive = [-1.56, 1.56]
+ride = [-4.75, 4.75]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "st_clair_west_1"
+name = "St. Clair Avenue West"
+start = "Spadina Road"
+end = "Russell Hill Rd"
+start_at = [-1713.8, -2424.5]
+end_at = [-1502.8, -2355.7]
+curbs = [4.52, -4.52]
+sidewalks = [[16.73, 19.04], [-6.81, -4.68]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.82, -2.82]
+numbers_grow = [-1, 0]
+is_main = true
+signals_at = ["Spadina Road"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "st_clair_west_4"
+name = "St. Clair Avenue West"
+start = "Avenue Road"
+end = "St. Clair Avenue East"
+start_at = [-935.6, -2188.0]
+end_at = [-402.1, -2030.4]
+curbs = [3.45, -3.45]
+sidewalks = [[17.76, 20.49], [-6.07, -3.61]]
+lanes = { middle = 0.0, width = 3.35, count = 2 }
+drive = [-1.68, -1.68]
+ride = [-1.75, -1.75]
+numbers_grow = [-1, 0]
+is_main = true
+signals_at = ["Deer Park Crescent"]
+one_way = true
+margins = [0, 75]
+
+[[streets]]
+key = "oriole_parkway_10"
+name = "Oriole Parkway"
+start = "Walmsley Boulevard"
+end = "Lonsdale Road"
+start_at = [-927.3, -1604.8]
+end_at = [-992.2, -1697.6]
+curbs = [3.95, -3.95]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.25, -2.25]
+numbers_grow = [0, 1]
+speed_limit = 40
+is_main = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "st_clair_west_3"
+name = "St. Clair Avenue West"
+start = "Warren Road"
+end = "Avenue Road"
+start_at = [-1327.7, -2302.1]
+end_at = [-947.6, -2189.9]
+curbs = [4.71, -4.71]
+sidewalks = [[16.44, 18.84], [-7.44, -4.87]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-3.01, -3.01]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+signals_at = ["Poplar Plains Road"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "heath_west_2"
+name = "Heath Street West"
+start = "Yonge Street"
+end = "Avenue Road"
+start_at = [-427.3, -1776.1]
+end_at = [-1008.8, -1948.9]
+curbs = [3.72, -3.72]
+sidewalks = [[3.88, 5.17], [-8.59, -7.12]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.02, 2.02]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "dunvegan_3"
+name = "Dunvegan Road"
+start = "St. Clair Avenue West"
+end = "Kilbarry Road"
+start_at = [-1207.5, -2251.2]
+end_at = [-1499.8, -1338.6]
+curbs = [3.74, -3.74]
+sidewalks = [[6.69, 8.13], [-8.12, -6.68]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.04, 2.04]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "gormley"
+name = "Gormley Avenue"
+start = "Lawton Boulevard"
+end = "Oriole Parkway"
+start_at = [-614.9, -1282.8]
+end_at = [-987.2, -1392.4]
+curbs = [3.67, -3.67]
+sidewalks = [[3.83, 5.27], [-5.57, -3.83]]
+lanes = { middle = 0.0, width = 3.57, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.97, 1.97]
+numbers_grow = [-1, 0]
+speed_limit = 30
+signals_at = ["Oriole Parkway"]
+margins = [75, 75]
+
+[[streets]]
+key = "chaplin_3"
+name = "Chaplin Crescent"
+start = "Yonge Street"
+end = "Avenue Road"
+start_at = [-581.1, -879.0]
+end_at = [-1331.8, -844.4]
+curbs = [4.37, -4.37]
+sidewalks = [[9.14, 10.66], [-10.72, -9.26]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.67, 2.67]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Oriole Parkway"]
+margins = [75, 0]
+
+[[streets]]
+key = "hillsdale_west_1"
+name = "Hillsdale Avenue West"
+start = "Yonge Street"
+end = "Oriole Parkway"
+start_at = [-735.5, -345.2]
+end_at = [-1248.4, -499.6]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 6.54], [-6.56, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "spadina_5"
+name = "Spadina Road"
+start = "Montclair Avenue"
+end = "St. Clair Avenue West"
+start_at = [-1827.9, -2072.7]
+end_at = [-1713.8, -2424.5]
+curbs = [5.15, -5.15]
+sidewalks = [[5.67, 7.4], [-6.89, -5.31]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.45, 3.45]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Heath Street West", "St. Clair Avenue West", "St. Clair Avenue West"]
+margins = [0, 0]
+
+[[streets]]
+key = "forest_hill_forest_hill_1"
+name = "Forest Hill Road"
+start = "Spadina Road"
+end = "Larratt Street"
+start_at = [-2248.1, -748.1]
+end_at = [-1638.6, -838.7]
+curbs = [4.26, -4.26]
+sidewalks = [[4.42, 5.77], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "lonsdale_forest_hill_3"
+name = "Lonsdale Road"
+start = "Oriole Parkway"
+end = "Avenue Road"
+start_at = [-992.2, -1697.6]
+end_at = [-1058.6, -1714.6]
+curbs = [7.59, -7.59]
+sidewalks = [[10.36, 12.76], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-5.89, 5.89]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "dunloe"
+name = "Dunloe Road"
+start = "Coulson Avenue"
+end = "Old Forest Hill Road"
+start_at = [-1758.8, -1755.0]
+end_at = [-2011.2, -954.0]
+curbs = [4.28, -4.28]
+sidewalks = [[4.44, 5.86], [-5.77, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "heath_west_1"
+name = "Heath Street West"
+start = "Avenue Road"
+end = "Spadina Road"
+start_at = [-1020.3, -1952.4]
+end_at = [-1795.3, -2180.2]
+curbs = [3.71, -3.71]
+sidewalks = [[3.87, 5.21], [-5.75, -4.17]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.01, 2.01]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Spadina Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "colin_2"
+name = "Colin Avenue"
+start = "Chaplin Crescent"
+end = "Anderson Avenue"
+start_at = [-804.9, -897.4]
+end_at = [-996.6, -251.6]
+curbs = [4.31, -4.31]
+sidewalks = [[6.16, 7.68], [-7.38, -5.86]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "braemar"
+name = "Braemar Avenue"
+start = "Eglinton Avenue West"
+end = "Chaplin Crescent"
+start_at = [-1631.0, -236.2]
+end_at = [-1481.3, -775.8]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.87], [-5.97, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "lawton"
+name = "Lawton Boulevard"
+start = "Yonge Street"
+end = "Brentdale Drive"
+start_at = [-438.1, -1711.1]
+end_at = [-623.0, -1235.9]
+curbs = [3.65, -3.65]
+sidewalks = [[3.85, 5.5], [-5.45, -3.81]]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.77, 1.77]
+ride = [-1.95, 1.95]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "deer_park"
+name = "Deer Park Crescent"
+start = "St. Clair Avenue West"
+end = "Heath Street West"
+start_at = [-669.6, -2111.6]
+end_at = [-736.1, -1867.7]
+curbs = [3.72, -3.72]
+sidewalks = [[3.88, 5.34], [-5.39, -3.88]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.02, 2.02]
+numbers_grow = [0, 1]
+speed_limit = 30
+signals_at = ["St. Clair Avenue West", "St. Clair Avenue West"]
+margins = [75, 75]
+
+[[streets]]
+key = "chaplin_1"
+name = "Chaplin Crescent"
+start = "Tarlton Road"
+end = "Eglinton Avenue West"
+start_at = [-1842.0, -611.7]
+end_at = [-2246.1, -428.7]
+curbs = [4.28, -4.28]
+sidewalks = [[5.65, 7.0], [-7.28, -5.69]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "frybrook_2"
+name = "Frybrook Road"
+start = "Warren Road"
+end = "Forest Hill Road"
+start_at = [-1540.0, -1625.3]
+end_at = [-1301.3, -1554.1]
+curbs = [3.7, -3.7]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.0, 2.0]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "spadina_3"
+name = "Spadina Road"
+start = "Ardmore Road"
+end = "Thelma Avenue"
+start_at = [-2084.0, -1250.7]
+end_at = [-1877.1, -1888.1]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 5.98], [-5.99, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Burton Road", "Kilbarry Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "old_forest_hill"
+name = "Old Forest Hill Road"
+start = "Spadina Road"
+end = "Dunvegan Road"
+start_at = [-2221.4, -829.8]
+end_at = [-1499.8, -1338.6]
+curbs = [3.71, -3.71]
+sidewalks = [[3.87, 5.17], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.01, 2.01]
+numbers_grow = [1, 0]
+speed_limit = 30
+signals_at = ["Spadina Road"]
+margins = [75, 75]
+
+[[streets]]
+key = "oriole_parkway_2"
+name = "Oriole Parkway"
+start = "Eglinton Avenue West"
+end = "Imperial Street"
+start_at = [-1355.8, -150.4]
+end_at = [-1127.4, -871.2]
+curbs = [3.15, -3.15]
+sidewalks = [[13.37, 15.27], [-5.12, -3.31]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.45, -1.45]
+numbers_grow = [0, 1]
+speed_limit = 40
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "kilbarry_forest_hill_4"
+name = "Kilbarry Road"
+start = "Lascelles Boulevard"
+end = "Oriole Parkway"
+start_at = [-835.5, -1139.4]
+end_at = [-1034.5, -1196.7]
+curbs = [4.33, -4.33]
+sidewalks = [[4.49, 6.46], [-6.57, -4.49]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [-1, 0]
+speed_limit = 30
+signals_at = ["Oriole Parkway"]
+margins = [75, 0]
+
+[[streets]]
+key = "lascelles_2"
+name = "Lascelles Boulevard"
+start = "Chaplin Crescent"
+end = "Hillsdale Avenue West"
+start_at = [-892.2, -952.9]
+end_at = [-1047.3, -437.4]
+curbs = [4.32, -4.32]
+sidewalks = [[6.26, 7.72], [-7.66, -6.19]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "maxwell"
+name = "Maxwell Avenue"
+start = "Eglinton Avenue West"
+end = "Anderson Avenue"
+start_at = [-998.0, -38.5]
+end_at = [-937.8, -234.6]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.96], [-5.97, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "highbourne_1"
+name = "Highbourne Road"
+start = "Chaplin Crescent"
+end = "Eglinton Avenue West"
+start_at = [-1238.9, -883.1]
+end_at = [-1453.0, -181.2]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 5.95], [-6.27, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "elmsthorpe"
+name = "Elmsthorpe Avenue"
+start = "Chaplin Crescent"
+end = "Eglinton Avenue West"
+start_at = [-1607.6, -718.6]
+end_at = [-1738.0, -269.8]
+curbs = [4.31, -4.31]
+sidewalks = [[], [-6.15, -4.53]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "warren_1"
+name = "Warren Road"
+start = "Chaplin Crescent"
+end = "Eglinton Avenue West"
+start_at = [-1956.8, -560.5]
+end_at = [-2011.2, -355.3]
+curbs = [3.73, -3.73]
+sidewalks = [[3.89, 5.37], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.03, 2.03]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "dunvegan_2"
+name = "Dunvegan Road"
+start = "Kilbarry Road"
+end = "Russell Hill Road"
+start_at = [-1499.8, -1338.6]
+end_at = [-1951.6, -813.8]
+curbs = [4.3, -4.3]
+sidewalks = [[], [-5.78, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "oriole_2"
+name = "Oriole Road"
+start = "St. Clair Avenue West"
+end = "Lonsdale Road"
+start_at = [-813.2, -2139.8]
+end_at = [-956.3, -1686.1]
+curbs = [3.73, -3.73]
+sidewalks = [[3.89, 5.23], [-5.4, -3.89]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.03, 2.03]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "oriole_gardens_2"
+name = "Oriole Gardens"
+start = "Bryce Avenue"
+end = "Lawton Boulevard"
+start_at = [-662.7, -1711.0]
+end_at = [-473.4, -1656.9]
+curbs = [4.36, -4.36]
+sidewalks = [[5.79, 7.15], [-7.03, -5.5]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.66, 2.66]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "wilberton"
+name = "Wilberton Road"
+start = "Oriole Parkway"
+end = "Lascelles Boulevard"
+start_at = [-1015.0, -1297.8]
+end_at = [-803.9, -1237.8]
+curbs = [4.27, -4.27]
+sidewalks = [[4.43, 6.65], [-6.59, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "hillsdale_west_2"
+name = "Hillsdale Avenue West"
+start = "Yonge Street"
+end = "Yonge Street"
+start_at = [-735.5, -345.2]
+end_at = [-673.7, -326.5]
+curbs = [4.78, -4.78]
+sidewalks = [[4.94, 6.71], [-6.34, -4.94]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-3.08, -3.08]
+numbers_grow = [1, 0]
+speed_limit = 30
+is_centred = true
+one_way = true
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "spadina_2"
+name = "Spadina Road"
+start = "Chadwick Avenue"
+end = "Ardmore Road"
+start_at = [-2298.1, -594.4]
+end_at = [-2084.0, -1250.7]
+curbs = [4.28, -4.28]
+sidewalks = [[6.13, 7.5], [-5.92, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Old Forest Hill Road"]
+margins = [0, 0]
+
+[[streets]]
+key = "spadina_4"
+name = "Spadina Road"
+start = "Thelma Avenue"
+end = "Montclair Avenue"
+start_at = [-1877.1, -1888.1]
+end_at = [-1827.9, -2072.7]
+curbs = [7.04, -7.04]
+sidewalks = [[7.2, 9.54], [-9.68, -7.2]]
+lanes = { middle = 0.0, width = 3.42, count = 4 }
+drive = [-1.71, 1.71]
+ride = [-5.34, 5.34]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Lonsdale Road"]
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "russell_hill_3"
+name = "Russell Hill Road"
+start = "Hawarden Crescent"
+end = "Lonsdale Road"
+start_at = [-1801.7, -1266.0]
+end_at = [-1591.5, -1886.6]
+curbs = [4.28, -4.28]
+sidewalks = [[6.87, 8.48], [-8.45, -6.96]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "forest_hill_forest_hill_4"
+name = "Forest Hill Road"
+start = "Heath Street West"
+end = "St. Clair Avenue West"
+start_at = [-1150.3, -1990.8]
+end_at = [-1075.3, -2210.7]
+curbs = [3.65, -3.65]
+sidewalks = [[3.81, 5.44], [-5.37, -3.81]]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.77, 1.77]
+ride = [-1.95, 1.95]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "shorncliffe"
+name = "Shorncliffe Avenue"
+start = "Spadina Road"
+end = "Parkwood Avenue"
+start_at = [-1757.1, -2301.1]
+end_at = [-1610.1, -2257.1]
+curbs = [3.18, -3.18]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.08, count = 2 }
+drive = [-1.54, 1.54]
+ride = [-1.48, 1.48]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "russell_hill_4"
+name = "Russell Hill Road"
+start = "Lonsdale Road"
+end = "St. Clair Avenue West"
+start_at = [-1591.5, -1886.6]
+end_at = [-1451.5, -2340.6]
+curbs = [3.72, -3.72]
+sidewalks = [[6.76, 8.27], [-8.29, -6.86]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.02, -2.02]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["St. Clair Avenue West", "St. Clair Avenue West"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "duplex_2"
+name = "Duplex Avenue"
+start = "Chaplin Crescent"
+end = "Manor Road West"
+start_at = [-689.5, -913.4]
+end_at = [-828.8, -459.1]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 6.66], [-6.49, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "eastbourne"
+name = "Eastbourne Avenue"
+start = "Imperial Street"
+end = "Eglinton Avenue West"
+start_at = [-1044.4, -791.4]
+end_at = [-1251.4, -117.2]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 6.49], [-6.41, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "russell_hill_1"
+name = "Russell Hill Road"
+start = "Chaplin Crescent"
+end = "Eglinton Avenue West"
+start_at = [-2069.2, -509.8]
+end_at = [-2101.1, -383.7]
+curbs = [3.7, -3.7]
+sidewalks = [[4.78, 6.29], [-6.66, -5.42]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.0, 2.0]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "highbourne_2"
+name = "Highbourne Road"
+start = "Kilbarry Road"
+end = "Oxton Avenue"
+start_at = [-1121.9, -1223.9]
+end_at = [-1166.5, -1035.5]
+curbs = [4.34, -4.34]
+sidewalks = [[4.5, 5.93], [-6.58, -4.5]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "lascelles_3"
+name = "Lascelles Boulevard"
+start = "Gormley Avenue"
+end = "Frobisher Avenue"
+start_at = [-772.7, -1328.3]
+end_at = [-856.1, -1077.0]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.76], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "delisle"
+name = "Delisle Avenue"
+start = "Deer Park Crescent"
+end = "Yonge Street"
+start_at = [-729.5, -1996.0]
+end_at = [-393.8, -1893.9]
+curbs = [3.69, -3.69]
+sidewalks = [[3.85, 5.43], [-5.28, -3.85]]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.99, 1.99]
+numbers_grow = [-1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "chaplin_2"
+name = "Chaplin Crescent"
+start = "Avenue Road"
+end = "Tarlton Road"
+start_at = [-1347.1, -836.6]
+end_at = [-1842.0, -611.7]
+curbs = [4.33, -4.33]
+sidewalks = [[5.59, 6.87], [-10.56, -9.06]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [0, 0]
+
+[[streets]]
+key = "lonsdale_forest_hill_4"
+name = "Lonsdale Road"
+start = "Oriole Parkway"
+end = "Lawton Boulevard"
+start_at = [-902.0, -1673.8]
+end_at = [-517.6, -1563.6]
+curbs = [3.72, -3.72]
+sidewalks = [[3.88, 5.39], [-5.21, -3.88]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.02, 2.02]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "spadina_1"
+name = "Spadina Road"
+start = "Eglinton Avenue West"
+end = "Chadwick Avenue"
+start_at = [-2390.4, -465.6]
+end_at = [-2298.1, -594.4]
+curbs = [5.56, -5.56]
+sidewalks = [[5.72, 7.22], [-7.46, -5.72]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.86, 3.86]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "kilbarry_forest_hill_1"
+name = "Kilbarry Road"
+start = "Forest Hill Road"
+end = "Burton Road"
+start_at = [-1398.2, -1307.0]
+end_at = [-2001.0, -1506.9]
+curbs = [3.69, -3.69]
+sidewalks = [[3.85, 4.86], [-6.43, -4.89]]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.99, 1.99]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Burton Road", "Spadina Road"]
+margins = [0, 75]
+
+[[streets]]
+key = "forest_hill_forest_hill_3"
+name = "Forest Hill Road"
+start = "Heath Street West"
+end = "Lonsdale Road"
+start_at = [-1150.3, -1990.8]
+end_at = [-1213.3, -1789.4]
+curbs = [3.69, -3.69]
+sidewalks = [[3.85, 5.4], [-5.32, -3.85]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.99, -1.99]
+numbers_grow = [0, 1]
+speed_limit = 30
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "browside"
+name = "Browside Avenue"
+start = "Archer Road"
+end = "Dunvegan Road"
+start_at = [-2057.3, -1131.7]
+end_at = [-2150.1, -849.1]
+curbs = [3.69, -3.69]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.99, 1.99]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "anderson"
+name = "Anderson Avenue"
+start = "Oriole Parkway"
+end = "Duplex Avenue"
+start_at = [-1300.2, -343.9]
+end_at = [-897.8, -223.3]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 6.56], [-6.48, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "duncannon"
+name = "Duncannon Drive"
+start = "Chaplin Crescent"
+end = "Eglinton Avenue West"
+start_at = [-1722.7, -667.0]
+end_at = [-1828.1, -298.0]
+curbs = [3.68, -3.68]
+sidewalks = [[3.84, 5.14], [-5.13, -3.84]]
+lanes = { middle = 0.0, width = 3.58, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.98, 1.98]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "walmsley"
+name = "Walmsley Boulevard"
+start = "Lawton Boulevard"
+end = "Oriole Parkway"
+start_at = [-569.2, -1463.4]
+end_at = [-934.4, -1574.5]
+curbs = [3.77, -3.77]
+sidewalks = [[3.93, 5.25], [-5.38, -3.93]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.07, 2.07]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "frybrook_1"
+name = "Frybrook Road"
+start = "Russell Hill Road"
+end = "Warren Road"
+start_at = [-1680.4, -1610.5]
+end_at = [-1557.5, -1573.3]
+curbs = [3.18, -3.18]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.08, count = 2 }
+drive = [-1.54, 1.54]
+ride = [-1.48, 1.48]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "warren_3"
+name = "Warren Road"
+start = "St. Clair Avenue West"
+end = "Lonsdale Road"
+start_at = [-1332.2, -2288.5]
+end_at = [-1468.8, -1843.1]
+curbs = [3.75, -3.75]
+sidewalks = [[6.88, 8.32], [-8.37, -6.77]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.05, 2.05]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "frobisher"
+name = "Frobisher Avenue"
+start = "Lascelles Boulevard"
+end = "Oriole Parkway"
+start_at = [-856.1, -1077.0]
+end_at = [-1089.4, -993.4]
+curbs = [4.3, -4.3]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "oaklawn_gardens"
+name = "Oaklawn Gardens"
+start = "Heath Street West"
+end = "Oriole Gardens"
+start_at = [-796.0, -1885.6]
+end_at = [-821.0, -1810.2]
+curbs = [3.72, -3.72]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.02, 2.02]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "tranmer"
+name = "Tranmer Avenue"
+start = "Avenue Road"
+end = "Duplex Avenue"
+start_at = [-1362.3, -755.4]
+end_at = [-791.2, -581.6]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 6.09], [-6.39, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "parkwood"
+name = "Parkwood Avenue"
+start = "St. Clair Avenue West"
+end = "Montclair Avenue"
+start_at = [-1574.3, -2364.1]
+end_at = [-1679.7, -2029.8]
+curbs = [3.78, -3.78]
+sidewalks = [[], [-9.66, -7.95]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.08, 2.08]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "russell_hill_2"
+name = "Russell Hill Road"
+start = "Forest Hill Road"
+end = "Hawarden Crescent"
+start_at = [-1995.5, -672.0]
+end_at = [-1801.7, -1266.0]
+curbs = [4.3, -4.3]
+sidewalks = [[4.46, 5.7], [-8.01, -6.54]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "duplex_1"
+name = "Duplex Avenue"
+start = "Manor Road West"
+end = "Eglinton Avenue West"
+start_at = [-828.8, -459.1]
+end_at = [-883.7, -3.3]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 6.5], [-5.81, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "tarlton"
+name = "Tarlton Road"
+start = "Chaplin Crescent"
+end = "Eglinton Avenue West"
+start_at = [-1842.0, -611.7]
+end_at = [-1919.2, -326.6]
+curbs = [3.66, -3.66]
+sidewalks = [[3.82, 5.21], []]
+lanes = { middle = 0.0, width = 3.56, count = 2 }
+drive = [-1.78, 1.78]
+ride = [-1.96, 1.96]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "oriole_gardens_1"
+name = "Oriole Gardens"
+start = "Oriole Road"
+end = "Bryce Avenue"
+start_at = [-926.0, -1779.9]
+end_at = [-662.7, -1711.0]
+curbs = [3.24, -3.24]
+sidewalks = [[3.4, 4.68], [-4.45, -3.4]]
+lanes = { middle = 0.0, width = 3.14, count = 2 }
+drive = [-1.57, 1.57]
+ride = [-1.54, 1.54]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "duggan"
+name = "Duggan Avenue"
+start = "Lawton Boulevard"
+end = "Oriole Parkway"
+start_at = [-601.5, -1376.5]
+end_at = [-961.3, -1483.1]
+curbs = [3.72, -3.72]
+sidewalks = [[3.88, 5.3], [-5.36, -3.88]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.02, 2.02]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "warren_2"
+name = "Warren Road"
+start = "Lonsdale Road"
+end = "Kilbarry Road"
+start_at = [-1468.8, -1843.1]
+end_at = [-1614.5, -1395.7]
+curbs = [3.65, -3.65]
+sidewalks = [[6.73, 7.86], [-8.27, -6.75]]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.78, 1.78]
+ride = [-1.95, 1.95]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "ormsby"
+name = "Ormsby Crescent"
+start = "Spadina Road"
+end = "Forest Hill Road"
+start_at = [-2276.7, -658.4]
+end_at = [-2100.0, -702.7]
+curbs = [3.63, -3.63]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.53, count = 2 }
+drive = [-1.77, 1.77]
+ride = [-1.93, 1.93]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "forest_hill_forest_hill_2"
+name = "Forest Hill Road"
+start = "Larratt Street"
+end = "Kilbarry Road"
+start_at = [-1638.6, -838.7]
+end_at = [-1383.8, -1279.4]
+curbs = [4.32, -4.32]
+sidewalks = [[4.48, 5.92], [-5.75, -4.48]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "montclair"
+name = "Montclair Avenue"
+start = "Spadina Road"
+end = "Parkwood Avenue"
+start_at = [-1827.9, -2072.7]
+end_at = [-1627.5, -2013.0]
+curbs = [3.22, -3.22]
+sidewalks = [[3.38, 4.82], [-4.68, -3.38]]
+lanes = { middle = 0.0, width = 3.12, count = 2 }
+drive = [-1.56, 1.56]
+ride = [-1.52, 1.52]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "oriole_1"
+name = "Oriole Crescent"
+start = "Kay Gardiner Beltline Trail"
+end = "Oriole Parkway"
+start_at = [-954.1, -1100.1]
+end_at = [-1060.1, -1098.1]
+curbs = [4.86, -4.86]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.16, 3.16]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "oriole_parkway_3"
+name = "Oriole Parkway"
+start = "Imperial Street"
+end = "Anderson Avenue"
+start_at = [-1127.4, -871.2]
+end_at = [-1289.1, -340.5]
+curbs = [3.11, -3.11]
+sidewalks = [[13.45, 15.37], [-5.11, -3.27]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.41, -1.41]
+numbers_grow = [0, 1]
+speed_limit = 40
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "archer"
+name = "Archer Road"
+start = "Spadina Road"
+end = "Dunloe Road"
+start_at = [-2116.5, -1151.3]
+end_at = [-1968.7, -1103.6]
+curbs = [3.74, -3.74]
+sidewalks = [[], [-5.32, -3.9]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.04, 2.04]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "lascelles_1"
+name = "Lascelles Boulevard"
+start = "Hillsdale Avenue West"
+end = "Eglinton Avenue West"
+start_at = [-1047.3, -437.4]
+end_at = [-1160.0, -88.7]
+curbs = [4.3, -4.3]
+sidewalks = [[6.19, 7.61], [-7.67, -6.21]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "college_view_2"
+name = "College View Avenue"
+start = "Elmsthorpe Avenue"
+end = "Avenue Road"
+start_at = [-1646.6, -560.5]
+end_at = [-1459.0, -502.5]
+curbs = [4.31, -4.31]
+sidewalks = [[4.47, 6.06], [-6.01, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 0]
+
+[[streets]]
+key = "hillholm_1"
+name = "Hillholm Road"
+start = "Russell Hill Road"
+end = "Dunvegan Road"
+via = [[-1897.6, -978.7], [-1544.5, -1181.9]]
+along = ["residential"]
+curbs = [3.71, -3.71]
+sidewalks = [[3.87, 5.19], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.01, 2.01]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "bryce"
+name = "Bryce Avenue"
+start = "Oriole Gardens"
+end = "Heath Street West"
+start_at = [-662.7, -1711.0]
+end_at = [-623.8, -1834.2]
+curbs = [4.3, -4.3]
+sidewalks = [[5.67, 7.26], [-6.98, -5.63]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "imperial"
+name = "Imperial Street"
+start = "Yonge Street"
+end = "Oriole Parkway"
+start_at = [-608.1, -713.1]
+end_at = [-1127.4, -871.2]
+curbs = [4.3, -4.3]
+sidewalks = [[5.99, 7.51], [-7.66, -6.17]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "brentdale"
+name = "Brentdale Drive"
+start = "Lawton Boulevard"
+end = "Lascelles Boulevard"
+start_at = [-623.0, -1235.9]
+end_at = [-788.9, -1280.3]
+curbs = [3.47, -3.47]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.37, count = 2 }
+drive = [-1.69, 1.69]
+ride = [-1.77, 1.77]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "kilbarry_forest_hill_2"
+name = "Kilbarry Road"
+start = "Highbourne Road"
+end = "Avenue Road"
+start_at = [-1092.1, -1215.7]
+end_at = [-1194.5, -1245.4]
+curbs = [4.31, -4.31]
+sidewalks = [[6.33, 7.83], [-5.91, -4.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [0, 0]
+
+[[streets]]
+key = "lonsdale_forest_hill_2"
+name = "Lonsdale Road"
+start = "Forest Hill Road"
+end = "Russell Hill Road"
+start_at = [-1241.2, -1774.7]
+end_at = [-1591.5, -1886.6]
+curbs = [3.73, -3.73]
+sidewalks = [[3.89, 5.34], [-5.37, -3.89]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.03, 2.03]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [0, 0]
+
+[[streets]]
+key = "colin_1"
+name = "Colin Avenue"
+start = "Anderson Avenue"
+end = "Eglinton Avenue West"
+start_at = [-1017.1, -257.7]
+end_at = [-1077.0, -62.9]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 6.48], [-6.5, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "lola"
+name = "Lola Road"
+start = "Duplex Avenue"
+end = "Yonge Street"
+start_at = [-803.9, -540.0]
+end_at = [-645.3, -492.8]
+curbs = [4.81, -4.81]
+sidewalks = [[4.97, 6.45], [-6.58, -4.97]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.11, 3.11]
+numbers_grow = [-1, 0]
+speed_limit = 30
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "college_view_1"
+name = "College View Avenue"
+start = "Tarlton Road"
+end = "Elmsthorpe Avenue"
+start_at = [-1864.3, -505.1]
+end_at = [-1681.7, -448.6]
+curbs = [3.68, -3.68]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.58, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.98, 1.98]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "dunvegan_1"
+name = "Dunvegan Road"
+start = "Browside Avenue"
+end = "Russell Hill Road"
+start_at = [-2150.1, -849.1]
+end_at = [-1965.1, -774.8]
+curbs = [4.24, -4.24]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.54, 2.54]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "hillholm_2"
+name = "Hillholm Road"
+start = "Dunvegan Road"
+end = "Avenue Road"
+start_at = [-1620.6, -1137.1]
+end_at = [-1285.3, -1039.9]
+curbs = [4.26, -4.26]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "baker"
+name = "Baker Avenue"
+start = "Lonsdale Road"
+end = "Walmsley Boulevard"
+start_at = [-645.2, -1598.3]
+end_at = [-677.2, -1497.9]
+curbs = [3.7, -3.7]
+sidewalks = [[3.86, 5.28], [-5.39, -3.86]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.0, 2.0]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "oriole_parkway_7"
+name = "Oriole Parkway"
+start = "Kilbarry Road"
+end = "Wilberton Road"
+start_at = [-1083.9, -1219.0]
+end_at = [-1024.7, -1258.2]
+curbs = [3.25, -3.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.55, -1.55]
+numbers_grow = [-1, 0]
+speed_limit = 40
+is_main = true
+one_way = true
+margins = [75, 75]
+
+[[streets]]
+key = "lonsdale_forest_hill_1"
+name = "Lonsdale Road"
+start = "Russell Hill Road"
+end = "Spadina Road"
+start_at = [-1591.5, -1886.6]
+end_at = [-1849.1, -1974.5]
+curbs = [4.74, -4.74]
+sidewalks = [[4.9, 6.28], [-6.36, -4.9]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.04, 3.04]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Spadina Road"]
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "oriole_parkway_1"
+name = "Oriole Parkway"
+start = "Anderson Avenue"
+end = "Eglinton Avenue West"
+start_at = [-1289.1, -340.5]
+end_at = [-1347.7, -147.5]
+curbs = [4.17, -4.17]
+sidewalks = [[12.52, 14.48], [-6.06, -4.33]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.47, -2.47]
+numbers_grow = [0, 1]
+speed_limit = 40
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "berwick"
+name = "Berwick Avenue"
+start = "Duplex Avenue"
+end = "Yonge Street"
+start_at = [-878.3, -289.2]
+end_at = [-689.5, -231.1]
+curbs = [5.51, -5.51]
+sidewalks = [[5.67, 7.72], [-7.12, -5.67]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.81, 3.81]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "college_view_3"
+name = "College View Avenue"
+start = "Avenue Road"
+end = "Oriole Parkway"
+start_at = [-1447.5, -498.8]
+end_at = [-1259.2, -439.5]
+curbs = [4.29, -4.29]
+sidewalks = [[4.45, 6.0], [-5.94, -4.45]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [0, 75]
+
+[[streets]]
+key = "larratt"
+name = "Larratt Street"
+start = "Dunvegan Road"
+end = "Forest Hill Road"
+start_at = [-1698.3, -948.3]
+end_at = [-1638.6, -838.7]
+curbs = [3.62, -3.62]
+sidewalks = [[5.6, 6.83], []]
+lanes = { middle = 0.0, width = 3.52, count = 2 }
+drive = [-1.76, 1.76]
+ride = [-1.92, 1.92]
+numbers_grow = [0, 1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "coulson"
+name = "Coulson Avenue"
+start = "Spadina Road"
+end = "Russell Hill Road"
+start_at = [-1904.8, -1800.7]
+end_at = [-1646.2, -1720.6]
+curbs = [3.73, -3.73]
+sidewalks = [[], [-5.15, -3.89]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.03, 2.03]
+numbers_grow = [-1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "killarney"
+name = "Killarney Road"
+start = "Forest Hill Road"
+end = "Avenue Road"
+start_at = [-1409.6, -1194.4]
+end_at = [-1253.0, -1148.5]
+curbs = [4.3, -4.3]
+sidewalks = [[4.84, 6.49], [-5.3, -4.46]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "hawarden"
+name = "Hawarden Crescent"
+start = "Spadina Road"
+end = "Russell Hill Road"
+start_at = [-2052.6, -1346.8]
+end_at = [-1801.7, -1266.0]
+curbs = [3.65, -3.65]
+sidewalks = [[6.4, 7.82], [-5.53, -3.81]]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.78, 1.78]
+ride = [-1.95, 1.95]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "manor_west"
+name = "Manor Road West"
+start = "Duplex Avenue"
+end = "Hillsdale Avenue West"
+start_at = [-828.8, -459.1]
+end_at = [-740.5, -432.1]
+curbs = [4.27, -4.27]
+sidewalks = [[4.43, 5.92], [-6.0, -4.43]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "lismore"
+name = "Lismore Road"
+start = "Hillholm Road"
+end = "Old Forest Hill Road"
+start_at = [-1673.1, -1104.4]
+end_at = [-1731.8, -1199.3]
+curbs = [3.69, -3.69]
+sidewalks = [[3.85, 5.13], []]
+lanes = { middle = 0.0, width = 3.59, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-1.99, 1.99]
+numbers_grow = [0, -1]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "oriole_parkway_4"
+name = "Oriole Parkway"
+start = "Imperial Street"
+end = "Frobisher Avenue"
+start_at = [-1127.4, -871.2]
+end_at = [-1089.4, -993.4]
+curbs = [8.24, -8.24]
+sidewalks = [[8.7, 11.24], [-10.96, -8.78]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.54, 6.54]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Chaplin Crescent"]
+margins = [0, 0]
+
+[[streets]]
+key = "thelma"
+name = "Thelma Avenue"
+start = "Spadina Road"
+end = "Russell Hill Road"
+start_at = [-1877.1, -1888.1]
+end_at = [-1685.8, -1829.6]
+curbs = [3.67, -3.67]
+sidewalks = [[3.83, 5.14], [-5.12, -3.83]]
+lanes = { middle = 0.0, width = 3.57, count = 2 }
+drive = [-1.79, 1.79]
+ride = [-1.97, 1.97]
+numbers_grow = [1, 0]
+speed_limit = 30
+margins = [75, 75]
+
+[[streets]]
+key = "oriole_parkway_6"
+name = "Oriole Parkway"
+start = "Frobisher Avenue"
+end = "Oxton Avenue"
+via = [[-1089.4, -993.4], [-1089.6, -1012.8], [-1066.7, -1070.3]]
+along = ["tertiary"]
+curbs = [3.64, -3.64]
+sidewalks = [[12.95, 14.91], [-5.61, -3.8]]
+lanes = { middle = 0.0, width = 3.54, count = 2 }
+drive = [-1.77, -1.77]
+ride = [-1.94, -1.94]
+numbers_grow = [0, 1]
+speed_limit = 40
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "oriole_parkway_5"
+name = "Oriole Parkway"
+start = "Oxton Avenue"
+end = "Frobisher Avenue"
+via = [[-1066.7, -1070.3], [-1089.4, -993.4]]
+along = ["tertiary"]
+curbs = [4.25, -4.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.55, -2.55]
+numbers_grow = [0, 1]
+one_way = true
+surface = "asphalt"
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "kilbarry_forest_hill_3"
+name = "Kilbarry Road"
+start = "Oriole Parkway"
+end = "Oriole Parkway"
+start_at = [-1034.5, -1196.7]
+end_at = [-1092.1, -1215.7]
+curbs = [5.1, -5.1]
+sidewalks = [[], [-6.81, -5.26]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-3.4, -3.4]
+numbers_grow = [-1, 0]
+speed_limit = 30
+signals_at = ["Oriole Parkway"]
+is_centred = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "forest_hill_path"
+name = "Path"
+start = "Frobisher Avenue"
+end = "Lascelles Boulevard"
+via = [[-854.7, -1067.9], [-892.2, -952.9]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [0, 1]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]

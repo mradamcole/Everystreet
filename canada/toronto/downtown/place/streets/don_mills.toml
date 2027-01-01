@@ -1,0 +1,1443 @@
+# From Eglinton Avenue to Lawrence Avenue, between Leslie Street and the Don Valley Parkway: Don Mills and Wynford.
+# Named in "street_files" of place.toml, whose streets come first. places/README.md explains every field.
+# Widths, sidewalks and lanes were measured on the outlines of the City (pipeline/measure_streets.py) or, for trails and drives, taken from the map. Main streets come first, as those that come first own the ground; trails come last.
+
+# From curb to curb, in metres; of a street in several widths, the one in the middle.
+[road_widths_m]
+"Wynford Drive" = 16.4
+"Paperbirch Drive" = 8.5
+"Plateau Crescent" = 8.6
+"David Dunlap Circle" = 8.5
+"Cottonwood Drive" = 8.8
+"The Donway East" = 6.4
+"Green Belt Drive" = 10.0
+"Tottenham Road" = 8.6
+"Prince Andrew Place" = 8.4
+"Gervais Drive" = 8.9
+"Deepwood Crescent" = 8.7
+"The Donway West" = 6.7
+"Sakura Way" = 10.1
+"Ternhill Crescent" = 8.5
+"Barber Greene Road" = 9.7
+"Greenland Road" = 8.9
+"Dallimore Circle" = 8.6
+"Overland Drive" = 8.7
+"Wren Court" = 8.5
+"North Hills Terrace" = 8.9
+"Haldenby Terrace" = 7.1
+"Sanderling Place" = 8.6
+"Waxwing Place" = 8.7
+"Southill Drive" = 8.4
+"Moccasin Trail" = 8.6
+"Foxden Road" = 8.5
+"Brookwood Court" = 8.4
+"Redwing Place" = 8.6
+"Jessie Drive" = 8.4
+"Veery Place" = 8.7
+"Ballymena Court" = 8.8
+"Embla Street" = 8.6
+"Nob Lane" = 8.6
+"Humphrey Gate" = 8.6
+"Burdock Lane" = 8.8
+"Guytoi Court" = 8.7
+
+
+[[streets]]
+key = "don_mills_don_mills_2"
+name = "Don Mills Road"
+start = "Lawrence Avenue East"
+end = "The Donway East"
+via = [[3618.9, 3511.3], [3732.9, 2981.9]]
+along = ["secondary"]
+curbs = [5.1, -5.1]
+sidewalks = [[], [-7.36, -5.89]]
+lanes = { middle = 0.0, width = 3.3, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.4, -3.4]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Clock Tower Road", "The Donway East", "The Donway West"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "don_mills_don_mills_6"
+name = "Don Mills Road"
+start = "Barber Greene Road"
+end = "Eglinton Avenue East"
+via = [[3847.4, 2470.1], [4017.2, 1692.1]]
+along = ["secondary"]
+curbs = [5.87, -5.87]
+sidewalks = [[], [-9.11, -7.68]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.17, -4.17]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Barber Greene Road", "Moriyama Drive", "Wynford Drive"]
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "leslie_don_mills_4"
+name = "Leslie Street"
+start = "Eglinton Avenue East"
+end = "Trash Panda"
+path = [[632915.3, 4841781.2], [632909.8, 4841785.7], [632905.7, 4841797.2], [632907.9, 4841803.4], [632898.8, 4841823.3], [632887.5, 4841863.2], [632881.8, 4841900.2], [632882.9, 4841946.3], [632890.5, 4842020.2], [632919.8, 4842144.2], [632947.5, 4842248.1], [632985.2, 4842401.9], [632993.2, 4842450.3], [632995.9, 4842491.0], [632996.3, 4842539.9], [632987.5, 4842601.8], [632970.3, 4842664.8], [632964.3, 4842680.7]]
+curbs = [8.29, -8.29]
+sidewalks = [[8.45, 10.43], [-11.67, -10.04]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.59, 6.59]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+margins = [75, 0]
+gardens = false
+
+[[streets]]
+key = "leslie_don_mills_2"
+name = "Leslie Street"
+start = "Tottenham Road"
+end = "Tottenham Road"
+path = [[632584.4, 4843179.6], [632550.6, 4843225.1], [632548.4, 4843236.6], [632537.0, 4843253.0], [632526.0, 4843261.2], [632508.4, 4843286.2], [632485.4, 4843329.2], [632467.3, 4843372.2], [632448.1, 4843433.9], [632432.2, 4843505.2], [632412.9, 4843630.2]]
+curbs = [8.17, -8.17]
+sidewalks = [[12.25, 13.63], [-12.71, -11.19]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.47, 6.47]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "don_mills_don_mills_5"
+name = "Don Mills Road"
+start = "Eglinton Avenue East"
+end = "Barber Greene Road"
+via = [[4030.8, 1698.3], [3859.9, 2472.9]]
+along = ["secondary"]
+curbs = [5.46, -5.46]
+sidewalks = [[], [-11.88, -9.88]]
+lanes = { middle = 0.0, width = 3.54, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.76, -3.76]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Wynford Drive", "Barber Greene Road", "Green Belt Drive"]
+one_way = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "don_mills_don_mills_1"
+name = "Don Mills Road"
+start = "The Donway East"
+end = "Lawrence Avenue East"
+via = [[3745.9, 2987.9], [3633.1, 3515.6]]
+along = ["secondary"]
+curbs = [5.1, -5.1]
+sidewalks = [[], [-7.89, -5.26]]
+lanes = { middle = 0.0, width = 3.3, count = 3 }
+drive = [0.0, 0.0]
+ride = [-3.4, -3.4]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["The Donway East", "Clock Tower Road"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "leslie_don_mills_3"
+name = "Leslie Street"
+start = "Trash Panda"
+end = "Wilket-Leslie Connector"
+start_at = [3181.7, 2204.8]
+end_at = [2902.5, 2559.3]
+curbs = [8.18, -8.18]
+sidewalks = [[8.34, 9.88], [-11.93, -10.24]]
+lanes = { middle = 0.0, width = 3.6, count = 4 }
+drive = [-1.8, 1.8]
+ride = [-6.48, 6.48]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+margins = [0, 0]
+gardens = false
+
+[[streets]]
+key = "leslie_don_mills_1"
+name = "Leslie Street"
+start = "Tottenham Road"
+end = "Lawrence Avenue East"
+via = [[2636.5, 3140.1], [2630.0, 3201.1]]
+along = ["secondary"]
+curbs = [6.75, -6.75]
+sidewalks = [[], [-9.68, -6.91]]
+lanes = { middle = 0.0, width = 3.28, count = 4 }
+drive = [-1.64, -1.64]
+ride = [-5.05, -5.05]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "don_mills_don_mills_3"
+name = "Don Mills Road"
+start = "Barber Greene Road"
+end = "The Donway East"
+via = [[3859.9, 2472.9], [3745.9, 2987.9]]
+along = ["secondary"]
+curbs = [6.56, -6.56]
+sidewalks = [[18.68, 20.2], [-9.11, -7.68]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.86, -4.86]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["Barber Greene Road", "Green Belt Drive", "The Donway East"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "don_mills_don_mills_4"
+name = "Don Mills Road"
+start = "The Donway East"
+end = "Barber Greene Road"
+via = [[3732.9, 2981.9], [3847.4, 2470.1]]
+along = ["secondary"]
+curbs = [6.48, -6.48]
+sidewalks = [[], [-7.45, -6.64]]
+lanes = { middle = 0.0, width = 3.6, count = 3 }
+drive = [0.0, 0.0]
+ride = [-4.78, -4.78]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_main = true
+signals_at = ["The Donway East", "The Donway West", "Barber Greene Road"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "wynford_1"
+name = "Wynford Drive"
+start = "Don Mills Road"
+end = "Sakura Way"
+start_at = [3958.6, 1955.7]
+end_at = [4548.1, 2341.3]
+curbs = [8.19, -8.19]
+sidewalks = [[8.35, 9.94], [-10.14, -8.45]]
+lanes = { middle = 0.0, width = 4.6, count = 4 }
+drive = [-3.0, 3.0]
+ride = [-6.5, 6.5]
+numbers_grow = [1, 0]
+speed_limit = 50
+signals_at = ["Don Mills Road", "Moriyama Drive", "Don Mills Road", "Gervais Drive", "Sakura Way"]
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "paperbirch"
+name = "Paperbirch Drive"
+start = "Overland Drive"
+end = "Overland Drive"
+start_at = [3237.1, 2992.8]
+end_at = [3155.1, 2989.8]
+curbs = [4.23, -4.23]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.53, 2.53]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "plateau_2"
+name = "Plateau Crescent"
+start = "Greenland Creek Run"
+end = "Greenland Creek Run"
+via = [[4214.9, 3208.9], [4179.9, 2991.9], [4305.9, 3097.9], [4214.9, 3208.9]]
+along = ["residential"]
+curbs = [4.3, -4.3]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [0, 0]
+margins = [0, 0]
+
+[[streets]]
+key = "david_dunlap_circle"
+name = "David Dunlap Circle"
+start = "Jessie Drive"
+end = "Jessie Drive"
+via = [[4301.0, 2778.8], [4342.0, 2637.2], [4404.8, 2730.4], [4301.0, 2778.8]]
+along = ["residential"]
+curbs = [4.24, -4.24]
+sidewalks = [[], [-7.98, -6.47]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.54, 2.54]
+numbers_grow = [0, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "cottonwood"
+name = "Cottonwood Drive"
+start = "Southill Drive"
+end = "Southill Drive"
+start_at = [3430.9, 2707.9]
+end_at = [3391.9, 2781.9]
+curbs = [4.42, -4.42]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.72, 2.72]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "the_donway_east_1"
+name = "The Donway East"
+start = "Moccasin Trail"
+end = "Lawrence Avenue East"
+start_at = [3892.8, 3070.3]
+end_at = [3826.3, 3581.1]
+curbs = [2.98, -2.98]
+sidewalks = [[14.75, 16.29], [-6.02, -4.52]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.28, -1.28]
+numbers_grow = [0, 1]
+speed_limit = 40
+one_way = true
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "karl_fraser"
+name = "Karl Fraser Road"
+start = "Lawrence Avenue East"
+end = "Clock Tower Road"
+path = [[633261.9, 4843965.8], [633267.6, 4843957.4], [633278.7, 4843945.6], [633296.2, 4843803.5], [633307.3, 4843753.0], [633328.2, 4843693.2]]
+curbs = [4.8, -4.4]
+sidewalks = [[4.9, 13.0], [-11.5, -4.5]]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.88, 1.88]
+ride = [-1.88, 1.88]
+numbers_grow = [0, -1]
+surface = "asphalt"
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "green_belt_1"
+name = "Green Belt Drive"
+start = "Barber Greene Road"
+end = "The Heights Drive"
+start_at = [3859.9, 2472.9]
+end_at = [3960.0, 2578.0]
+curbs = [7.53, -7.53]
+sidewalks = [[10.36, 11.83], [-12.15, -10.71]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-5.83, 5.83]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Barber Greene Road", "Don Mills Road"]
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "champions"
+name = "Champions Road"
+start = "Moriyama Drive"
+end = "Steve Podborski Road"
+start_at = [3583.3, 1858.0]
+end_at = [3642.5, 1630.1]
+curbs = [3.7, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.88, 1.88]
+ride = [-1.88, 1.88]
+numbers_grow = [0, -1]
+is_main = true
+margins = [75, 75]
+gardens = false
+surveyed = false
+
+[[streets]]
+key = "inn_on_the_park"
+name = "Inn On The Park Drive"
+start = "Leslie Street"
+end = "Leslie Street"
+start_at = [3121.7, 1560.7]
+end_at = [3252.2, 1498.5]
+curbs = [4.5, -4.5]
+sidewalks = [[4.7, 6.8], [-6.8, -4.7]]
+lanes = { middle = 0.0, width = 4.3, count = 2 }
+drive = [-2.2, 2.2]
+ride = [-2.8, 2.8]
+numbers_grow = [1, 0]
+is_main = true
+margins = [75, 75]
+surveyed = false
+gardens = false
+
+[[streets]]
+key = "tottenham"
+name = "Tottenham Road"
+start = "Overland Drive"
+end = "Leslie Street"
+start_at = [2895.7, 2749.1]
+end_at = [2635.6, 3153.7]
+curbs = [4.32, -4.32]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "prince_andrew"
+name = "Prince Andrew Place"
+start = "Don Mills Trail"
+end = "Barber Greene Road"
+start_at = [3594.4, 2100.2]
+end_at = [3515.7, 2530.1]
+curbs = [4.21, -4.21]
+sidewalks = [[7.5, 9.06], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.51, 2.51]
+numbers_grow = [0, 1]
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "gervais_1"
+name = "Gervais Drive"
+start = "Wynford Drive"
+end = "Wynford Drive"
+start_at = [4159.9, 2255.4]
+end_at = [4210.8, 2017.0]
+curbs = [4.45, -4.45]
+sidewalks = [[], [-9.34, -7.79]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.75, 2.75]
+numbers_grow = [0, -1]
+signals_at = ["Wynford Drive"]
+is_main = true
+margins = [75, 0]
+
+[[streets]]
+key = "balaby"
+name = "Balaby Crescent"
+start = "Barber Greene Road"
+end = "Barber Greene Road"
+path = [[632890.9, 4843219.6], [632919.3, 4843245.5], [632944.7, 4843264.8], [632954.7, 4843264.9], [632959.7, 4843260.1], [632959.8, 4843255.9], [632950.8, 4843235.7], [632946.8, 4843233.2], [632939.8, 4843233.5], [632919.3, 4843245.5]]
+curbs = [2.9, -2.9]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.88, 1.88]
+ride = [-1.88, 1.88]
+numbers_grow = [0, 1]
+surface = "asphalt"
+margins = [75, 75]
+
+[[streets]]
+key = "deepwood"
+name = "Deepwood Crescent"
+start = "Greenland Road"
+end = "Greenland Road"
+start_at = [4156.9, 3429.9]
+end_at = [4154.3, 3490.6]
+curbs = [4.37, -4.37]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.67, 2.67]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "the_donway_west_3"
+name = "The Donway West"
+start = "Don Mills Road"
+end = "Marie Labatte Road"
+start_at = [3732.9, 2981.9]
+end_at = [3321.9, 3310.9]
+curbs = [3.31, -3.31]
+sidewalks = [[14.05, 15.55], [-7.61, -6.06]]
+lanes = { middle = 0.0, width = 3.21, count = 2 }
+drive = [-1.6, -1.6]
+ride = [-1.61, -1.61]
+numbers_grow = [-1, 0]
+speed_limit = 50
+signals_at = ["Don Mills Road", "The Donway East", "Clock Tower Road", "Overland Drive"]
+one_way = true
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "sakura_2"
+name = "Sakura Way"
+start = "Wynford Drive"
+end = "Wynford Drive"
+via = [[4456.5, 2257.3], [4474.8, 2443.6]]
+along = ["unclassified"]
+curbs = [5.06, -5.06]
+sidewalks = [[8.11, 9.56], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.36, 3.36]
+numbers_grow = [0, 1]
+signals_at = ["Wynford Drive"]
+is_main = true
+margins = [75, 0]
+gardens = false
+
+[[streets]]
+key = "green_belt_2"
+name = "Green Belt Drive"
+start = "The Heights Drive"
+end = "Dallimore Circle"
+start_at = [3960.0, 2578.0]
+end_at = [4304.3, 2887.5]
+curbs = [4.98, -4.98]
+sidewalks = [[], [-11.19, -9.81]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.28, 3.28]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "moriyama_3"
+name = "Moriyama Drive"
+start = "Don Mills Road"
+end = "Champions Road"
+start_at = [3958.6, 1955.7]
+end_at = [3586.2, 1859.3]
+curbs = [5.6, -6.6]
+sidewalks = [[], [-14.6, -12.7]]
+lanes = { middle = 0.0, width = 3.5, count = 2 }
+drive = [-2.1, 2.1]
+ride = [-3.5, 3.5]
+numbers_grow = [-1, 0]
+is_main = true
+margins = [75, 0]
+gardens = false
+surveyed = false
+
+[[streets]]
+key = "ternhill_1"
+name = "Ternhill Crescent"
+start = "Ternhill Connector"
+end = "Ternhill Connector"
+via = [[2970.3, 3056.0], [2821.7, 3204.2], [2842.1, 3098.5], [2970.3, 3056.0]]
+along = ["residential"]
+curbs = [4.24, -4.24]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.54, 2.54]
+numbers_grow = [0, 0]
+margins = [0, 0]
+
+[[streets]]
+key = "wynford_2"
+name = "Wynford Drive"
+start = "Don Valley Parkway"
+end = "Don Valley Parkway"
+path = [[634327.1, 4842834.1], [634332.2, 4842839.3], [634343.3, 4842844.6], [634354.7, 4842848.5], [634361.7, 4842846.4], [634488.8, 4842887.6]]
+curbs = [8.06, -8.06]
+sidewalks = [[8.22, 9.89], [-9.81, -8.22]]
+lanes = { middle = 0.0, width = 4.6, count = 4 }
+drive = [-3.0, 3.0]
+ride = [-6.5, 6.5]
+numbers_grow = [1, 0]
+is_main = true
+margins = [0, 75]
+gardens = false
+
+[[streets]]
+key = "barber_greene_2"
+name = "Barber Greene Road"
+start = "Don Mills Road"
+end = "Southill Drive"
+start_at = [3859.9, 2472.9]
+end_at = [3430.7, 2572.0]
+curbs = [4.9, -4.9]
+sidewalks = [[6.28, 7.77], [-8.83, -7.5]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.2, 3.2]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Don Mills Road", "Green Belt Drive"]
+margins = [75, 0]
+
+[[streets]]
+key = "greenland_1"
+name = "Greenland Road"
+start = "Lawrence Avenue East"
+end = "Deepwood Crescent"
+start_at = [4046.6, 3651.9]
+end_at = [4154.3, 3490.6]
+curbs = [4.33, -4.33]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.63, 2.63]
+numbers_grow = [0, 1]
+margins = [75, 0]
+
+[[streets]]
+key = "dallimore_circle_2"
+name = "Dallimore Circle"
+start = "Jessie Drive"
+end = "Jessie Drive"
+via = [[4400.1, 2843.1], [4552.9, 2808.3], [4493.1, 2892.3], [4400.1, 2843.1]]
+along = ["residential"]
+curbs = [4.28, -4.28]
+sidewalks = [[], [-8.22, -6.72]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [0, 0]
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "gervais_2"
+name = "Gervais Drive"
+start = "Wynford Drive"
+end = "Eglinton Avenue East"
+start_at = [4210.8, 2017.0]
+end_at = [4228.8, 1789.9]
+curbs = [5.48, -5.48]
+sidewalks = [[], [-8.27, -6.92]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.78, 3.78]
+numbers_grow = [0, -1]
+signals_at = ["Wynford Drive"]
+is_main = true
+margins = [0, 75]
+
+[[streets]]
+key = "overland_2"
+name = "Overland Drive"
+start = "Cora Urbel Way"
+end = "Clock Tower Road"
+start_at = [2971.7, 2805.8]
+end_at = [3372.4, 3063.4]
+curbs = [4.34, -4.34]
+sidewalks = [[7.02, 8.56], [-9.41, -7.97]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [-1, 0]
+speed_limit = 40
+signals_at = ["Clock Tower Road", "The Donway West"]
+margins = [0, 75]
+
+[[streets]]
+key = "plateau_1"
+name = "Plateau Crescent"
+start = "Greenland Creek Run"
+end = "Greenland Road"
+start_at = [4214.9, 3208.9]
+end_at = [4143.9, 3241.9]
+curbs = [4.27, -4.27]
+sidewalks = [[5.1, 6.53], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [1, 0]
+margins = [0, 75]
+
+[[streets]]
+key = "the_donway_west_2"
+name = "The Donway West"
+start = "Marie Labatte Road"
+end = "Lawrence Avenue East"
+start_at = [3321.9, 3310.9]
+end_at = [3384.5, 3436.3]
+curbs = [4.0, -4.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, -1.8]
+ride = [-2.3, -2.3]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_centred = false
+one_way = true
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "the_donway_east_2"
+name = "The Donway East"
+start = "Lawrence Avenue East"
+end = "Don Mills Road"
+start_at = [3818.1, 3578.8]
+end_at = [3732.9, 2981.9]
+curbs = [3.27, -3.27]
+sidewalks = [[13.96, 15.41], [-6.82, -5.3]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.57, -1.57]
+numbers_grow = [0, 1]
+speed_limit = 40
+signals_at = ["Don Mills Road", "Don Mills Road", "The Donway West"]
+one_way = true
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "mike_palmateer"
+name = "Mike Palmateer Road"
+start = "Moriyama Drive"
+end = "Eglinton Avenue East"
+start_at = [3757.1, 1904.0]
+end_at = [3835.0, 1610.7]
+curbs = [4.5, -5.8]
+sidewalks = [[], []]
+lanes = { middle = -0.6, width = 3.5, count = 2 }
+drive = [-2.4, 1.2]
+ride = [-3.0, 1.8]
+numbers_grow = [0, -1]
+is_main = true
+margins = [75, 75]
+gardens = false
+surveyed = false
+
+[[streets]]
+key = "barber_greene_1"
+name = "Barber Greene Road"
+start = "Southill Drive"
+end = "Overland Drive"
+start_at = [3430.7, 2572.0]
+end_at = [3023.9, 2846.9]
+curbs = [4.84, -4.84]
+sidewalks = [[5.96, 7.43], [-8.21, -6.71]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.14, 3.14]
+numbers_grow = [-1, 0]
+speed_limit = 40
+margins = [0, 75]
+
+[[streets]]
+key = "wren"
+name = "Wren Court"
+start = "Barber Greene Road"
+end = "Foxden Road"
+start_at = [3651.4, 2466.2]
+end_at = [3682.7, 2594.3]
+curbs = [4.26, -4.26]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.56, 2.56]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "north_hills_terrace_2"
+name = "North Hills Terrace"
+start = "Moccasin Trail"
+end = "Moccasin Trail"
+via = [[4061.9, 2774.8], [3966.1, 2875.6], [3842.1, 2802.2], [4061.9, 2774.8]]
+along = ["residential"]
+curbs = [4.44, -4.44]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.74, 2.74]
+numbers_grow = [0, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "haldenby_terrace"
+name = "Haldenby Terrace"
+start = "Dallimore Circle"
+end = "Dallimore Circle"
+start_at = [4438.8, 2796.6]
+end_at = [4530.9, 2872.8]
+curbs = [3.57, -3.57]
+sidewalks = [[3.73, 5.15], []]
+lanes = { middle = 0.0, width = 3.47, count = 2 }
+drive = [-1.74, 1.74]
+ride = [-1.87, 1.87]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "greenland_2"
+name = "Greenland Road"
+start = "The Donway East"
+end = "Deepwood Crescent"
+start_at = [3906.8, 3160.0]
+end_at = [4154.3, 3490.6]
+curbs = [4.45, -4.45]
+sidewalks = [[], [-8.97, -7.5]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.75, 2.75]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "the_donway_west_4"
+name = "The Donway West"
+start = "Marie Labatte Road"
+end = "Burdock Lane"
+start_at = [3314.9, 3318.9]
+end_at = [3601.9, 2916.9]
+curbs = [3.33, -3.33]
+sidewalks = [[14.98, 16.51], [-5.94, -4.5]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.63, -1.63]
+numbers_grow = [0, 1]
+speed_limit = 50
+signals_at = ["Overland Drive"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "sakura_1"
+name = "Sakura Way"
+start = "Wynford Drive"
+end = "Wynford Drive"
+via = [[4474.8, 2443.6], [4492.0, 2458.2], [4509.5, 2449.8], [4474.8, 2443.6]]
+along = ["unclassified"]
+curbs = [5.0, -5.0]
+sidewalks = [[8.86, 10.31], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-3.3, 3.3]
+numbers_grow = [0, 0]
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "moriyama_1"
+name = "Moriyama Drive"
+start = "Champions Road"
+end = "Kyle Lowry Road"
+start_at = [3579.4, 1856.1]
+end_at = [3492.0, 1740.0]
+curbs = [3.2, -3.9]
+sidewalks = [[], [-9.3, -5.8]]
+lanes = { middle = -0.3, width = 3.3, count = 2 }
+drive = [-2.0, 1.4]
+ride = [-2.0, 1.4]
+numbers_grow = [0, -1]
+is_main = true
+margins = [0, 75]
+gardens = false
+surveyed = false
+
+[[streets]]
+key = "dangelo"
+name = "D'Angelo Way"
+start = "Kyle Lowry Road"
+end = "Moriyama Drive"
+start_at = [3886.6, 1797.0]
+end_at = [3853.0, 1928.9]
+curbs = [3.1, -2.8]
+sidewalks = [[], [-5.5, -3.0]]
+lanes = { middle = 0.15, width = 2.9, count = 2 }
+drive = [-1.3, 1.6]
+ride = [-1.3, 1.6]
+numbers_grow = [0, 1]
+is_main = true
+margins = [75, 75]
+gardens = false
+surveyed = false
+
+[[streets]]
+key = "sanderling"
+name = "Sanderling Place"
+start = "The Donway West"
+end = "Paperbirch Walkway"
+start_at = [3258.0, 3218.6]
+end_at = [3143.0, 3302.0]
+curbs = [4.28, -4.28]
+sidewalks = [[6.09, 7.59], [-5.74, -4.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "the_heights"
+name = "The Heights Drive"
+start = "Green Belt Drive"
+end = "Don Mills Road"
+start_at = [3960.0, 2578.0]
+end_at = [3822.8, 2730.0]
+curbs = [3.75, -3.75]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.88, 1.88]
+ride = [-1.88, 1.88]
+numbers_grow = [0, 1]
+surface = "asphalt"
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "waxwing"
+name = "Waxwing Place"
+start = "Greenland Road"
+end = "Greenland Creek Run"
+start_at = [4158.9, 3338.9]
+end_at = [4251.9, 3344.9]
+curbs = [4.34, -4.34]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "southill"
+name = "Southill Drive"
+start = "Barber Greene Road"
+end = "The Donway West"
+start_at = [3430.7, 2572.0]
+end_at = [3456.2, 2962.2]
+curbs = [4.22, -4.22]
+sidewalks = [[], [-8.47, -6.95]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.52, 2.52]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "pabst"
+name = "Pabst Lane"
+start = "Karl Fraser Road"
+end = "Don Mills Road"
+start_at = [3513.3, 3366.7]
+end_at = [3644.6, 3394.0]
+curbs = [4.3, -4.4]
+sidewalks = [[4.4, 7.4], [-7.0, -4.5]]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.88, 1.88]
+ride = [-1.88, 1.88]
+numbers_grow = [1, 0]
+surface = "asphalt"
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "moccasin_don_mills"
+name = "Moccasin Trail"
+start = "The Donway East"
+end = "Nob Lane"
+path = [[633632.2, 4843530.7], [633670.9, 4843475.8], [633680.6, 4843464.7], [633690.7, 4843457.1], [633714.3, 4843450.1], [633750.6, 4843445.1], [633780.2, 4843437.4], [633797.3, 4843430.0], [633827.3, 4843404.0], [633870.3, 4843351.7], [633885.3, 4843330.0], [633900.3, 4843316.0], [633907.3, 4843312.0], [633924.7, 4843311.7], [633939.4, 4843320.3], [633946.3, 4843332.0], [633955.9, 4843387.1], [633957.2, 4843391.2], [633961.5, 4843398.0]]
+curbs = [4.3, -4.3]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.6, 2.6]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "kyle_lowry_1"
+name = "Kyle Lowry Road"
+start = "Champions Road"
+end = "Moriyama Drive"
+start_at = [3616.6, 1727.9]
+end_at = [3492.0, 1740.0]
+curbs = [4.2, -2.2]
+sidewalks = [[9.2, 11.3], []]
+lanes = { middle = 1.0, width = 3.2, count = 2 }
+drive = [-0.6, 2.6]
+ride = [-0.6, 2.6]
+numbers_grow = [-1, 0]
+is_main = true
+margins = [75, 75]
+surveyed = false
+gardens = false
+
+[[streets]]
+key = "kyle_lowry_2"
+name = "Kyle Lowry Road"
+start = "Don Mills Road"
+end = "D'Angelo Way"
+start_at = [3987.5, 1822.9]
+end_at = [3886.6, 1797.0]
+curbs = [3.7, -2.7]
+sidewalks = [[6.2, 12.0], [-8.4, -6.3]]
+lanes = { middle = 0.5, width = 3.1, count = 2 }
+drive = [-1.05, 2.05]
+ride = [-1.05, 2.05]
+numbers_grow = [-1, 0]
+is_main = true
+margins = [75, 75]
+surveyed = false
+gardens = false
+
+[[streets]]
+key = "overland_1"
+name = "Overland Drive"
+start = "Leslie Street"
+end = "Overland Trail"
+path = [[632584.4, 4843179.6], [632633.6, 4843212.1], [632708.8, 4843266.0], [632707.0, 4843272.0], [632716.9, 4843279.5], [632716.3, 4843281.9], [632716.9, 4843284.3], [632718.5, 4843286.1], [632720.7, 4843287.0], [632723.2, 4843286.8], [632725.2, 4843285.5], [632737.5, 4843295.1], [632744.6, 4843295.6]]
+curbs = [4.35, -4.35]
+sidewalks = [[7.0, 8.44], [-8.95, -7.44]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.65, 2.65]
+numbers_grow = [-1, 0]
+margins = [75, 0]
+
+[[streets]]
+key = "foxden"
+name = "Foxden Road"
+start = "Wren Court"
+end = "Southill Drive"
+via = [[3745.9, 2599.3], [3455.9, 2634.9]]
+along = ["residential"]
+curbs = [4.27, -4.27]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.57, 2.57]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "dallimore_circle_1"
+name = "Dallimore Circle"
+start = "Green Belt Drive"
+end = "Jessie Drive"
+start_at = [4301.6, 2881.8]
+end_at = [4400.1, 2843.1]
+curbs = [4.32, -4.32]
+sidewalks = [[6.87, 8.32], [-8.38, -6.88]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [1, 0]
+speed_limit = 40
+margins = [75, 0]
+
+[[streets]]
+key = "the_donway_east_3"
+name = "The Donway East"
+start = "Don Mills Road"
+end = "Moccasin Trail"
+start_at = [3735.4, 2972.5]
+end_at = [3885.8, 3060.6]
+curbs = [3.15, -3.15]
+sidewalks = [[14.87, 16.36], [-5.92, -4.34]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-1.45, -1.45]
+numbers_grow = [1, 0]
+speed_limit = 50
+signals_at = ["Don Mills Road", "The Donway West"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "clock_tower"
+name = "Clock Tower Road"
+start = "Don Mills Road"
+end = "Overland Drive"
+start_at = [3630.8, 3215.4]
+end_at = [3372.4, 3063.4]
+curbs = [6.5, -5.3]
+sidewalks = [[6.6, 9.8], [-9.0, -5.4]]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.88, 1.88]
+ride = [-1.88, 1.88]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "ternhill_2"
+name = "Ternhill Crescent"
+start = "Overland Drive"
+end = "Ternhill Connector"
+via = [[3079.7, 2974.4], [2970.3, 3056.0]]
+along = ["residential"]
+curbs = [4.24, -4.24]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.54, 2.54]
+numbers_grow = [-1, 0]
+margins = [75, 0]
+
+[[streets]]
+key = "brookwood"
+name = "Brookwood Court"
+start = "Don Mills Trail"
+end = "Overland Drive"
+start_at = [2956.9, 2675.9]
+end_at = [2857.2, 2722.0]
+curbs = [4.22, -4.22]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.52, 2.52]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "broadpath"
+name = "Broadpath Road"
+start = "Barber Greene Road"
+end = "Barber Greene Road"
+start_at = [3363.1, 2602.1]
+end_at = [3208.8, 2673.1]
+curbs = [3.1, -3.1]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.0, count = 2 }
+drive = [-1.88, 1.88]
+ride = [-1.88, 1.88]
+numbers_grow = [-1, 0]
+surface = "asphalt"
+margins = [75, 75]
+
+[[streets]]
+key = "redwing"
+name = "Redwing Place"
+start = "Wren Court"
+end = "Barber Greene Road"
+start_at = [3666.2, 2520.9]
+end_at = [3769.2, 2510.7]
+curbs = [4.31, -4.31]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.61, 2.61]
+numbers_grow = [1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "north_hills_terrace_1"
+name = "North Hills Terrace"
+start = "Moccasin Trail"
+end = "Moccasin Trail"
+start_at = [3974.2, 2955.0]
+end_at = [3954.3, 2878.1]
+curbs = [4.19, -4.19]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.49, 2.49]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "jessie"
+name = "Jessie Drive"
+start = "David Dunlap Circle"
+end = "Dallimore Circle"
+start_at = [4301.0, 2778.8]
+end_at = [4356.4, 2841.0]
+curbs = [4.22, -4.22]
+sidewalks = [[], [-8.3, -6.81]]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.52, 2.52]
+numbers_grow = [0, 1]
+speed_limit = 40
+margins = [75, 75]
+
+[[streets]]
+key = "oneill"
+name = "O'Neill Road"
+start = "Clock Tower Road"
+end = "Burdock Lane"
+start_at = [3503.5, 3178.6]
+end_at = [3599.1, 2924.8]
+curbs = [5.8, -5.3]
+sidewalks = [[5.9, 9.0], [-9.5, -5.4]]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.88, 1.88]
+ride = [-1.88, 1.88]
+numbers_grow = [0, -1]
+surface = "asphalt"
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "veery"
+name = "Veery Place"
+start = "Lawrence Walkway"
+end = "Overland Drive"
+start_at = [2944.4, 2915.9]
+end_at = [3043.9, 2920.9]
+curbs = [4.35, -4.35]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.65, 2.65]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "ballymena"
+name = "Ballymena Court"
+start = "Overland Drive"
+end = "Barber Greene Road"
+start_at = [3127.2, 2907.5]
+end_at = [3058.4, 2792.7]
+curbs = [4.42, -4.42]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.72, 2.72]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "embla"
+name = "Embla Street"
+start = "Foxden Road"
+end = "Barber Greene Road"
+start_at = [3600.8, 2607.1]
+end_at = [3572.4, 2505.2]
+curbs = [4.32, -4.32]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.62, 2.62]
+numbers_grow = [0, 1]
+margins = [75, 75]
+
+[[streets]]
+key = "the_donway_west_5"
+name = "The Donway West"
+start = "Burdock Lane"
+end = "Don Mills Road"
+start_at = [3601.9, 2916.9]
+end_at = [3735.4, 2972.5]
+curbs = [3.92, -3.92]
+sidewalks = [[15.14, 16.62], [-8.06, -6.4]]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-2.22, -2.22]
+numbers_grow = [-1, 0]
+speed_limit = 50
+signals_at = ["Don Mills Road", "The Donway East"]
+one_way = true
+margins = [0, 0]
+
+[[streets]]
+key = "marie_labatte"
+name = "Marie Labatte Road"
+start = "Clock Tower Road"
+end = "The Donway West"
+start_at = [3456.8, 3148.9]
+end_at = [3314.9, 3318.9]
+curbs = [4.5, -4.6]
+sidewalks = [[4.6, 8.5], [-8.8, -4.7]]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.88, 1.88]
+ride = [-1.88, 1.88]
+numbers_grow = [0, 1]
+surface = "asphalt"
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "nob"
+name = "Nob Lane"
+start = "Green Belt Drive"
+end = "Moccasin Trail"
+start_at = [4229.2, 2809.3]
+end_at = [4171.1, 2848.1]
+curbs = [4.29, -4.29]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.59, 2.59]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "humphrey_gate"
+name = "Humphrey Gate"
+start = "David Dunlap Circle"
+end = "Green Belt Drive"
+start_at = [4272.7, 2756.0]
+end_at = [4229.2, 2809.3]
+curbs = [4.28, -4.28]
+sidewalks = [[6.71, 8.23], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.58, 2.58]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "burdock"
+name = "Burdock Lane"
+start = "Don Mills Road"
+end = "O'Neill Road"
+start_at = [3697.3, 2872.0]
+end_at = [3599.1, 2924.8]
+curbs = [4.41, -4.41]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.71, 2.71]
+numbers_grow = [-1, 0]
+margins = [75, 75]
+
+[[streets]]
+key = "the_donway_west_1"
+name = "The Donway West"
+start = "Lawrence Avenue East"
+end = "Marie Labatte Road"
+start_at = [3372.2, 3432.1]
+end_at = [3314.9, 3318.9]
+curbs = [2.25, -2.25]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 1 }
+drive = [0.0, 0.0]
+ride = [-0.55, -0.55]
+numbers_grow = [0, 1]
+speed_limit = 50
+is_centred = false
+one_way = true
+is_main = true
+margins = [0, 0]
+
+[[streets]]
+key = "guytoi"
+name = "Guytoi Court"
+start = "Guytoi Shortcut"
+end = "The Donway East"
+start_at = [3812.7, 2942.7]
+end_at = [3787.2, 3006.0]
+curbs = [4.34, -4.34]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 3.6, count = 2 }
+drive = [-1.8, 1.8]
+ride = [-2.64, 2.64]
+numbers_grow = [0, -1]
+margins = [75, 75]
+
+[[streets]]
+key = "leadley"
+name = "Leadley Lane"
+start = "Karl Fraser Road"
+end = "The Donway West"
+start_at = [3506.8, 3413.1]
+end_at = [3409.5, 3388.5]
+curbs = [5.0, -4.6]
+sidewalks = [[], [-8.8, -4.7]]
+lanes = { middle = 0.0, width = 3.55, count = 2 }
+drive = [-1.88, 1.88]
+ride = [-1.88, 1.88]
+numbers_grow = [-1, 0]
+surface = "brick"
+is_main = true
+margins = [75, 75]
+
+[[streets]]
+key = "parkade_entrance"
+name = "Parkade Entrance"
+start = "Leadley Lane"
+end = "Marie Labatte Road"
+start_at = [3455.4, 3405.4]
+end_at = [3387.0, 3239.4]
+curbs = [3.0, -3.0]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 2.8, count = 2 }
+drive = [-1.5, 1.5]
+ride = [-1.5, 1.5]
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+speed_limit = 20
+margins = [75, 75]
+
+[[streets]]
+key = "don_mills_path_1"
+name = "Path"
+start = "Ballymena Court"
+end = "Barber Greene Road"
+via = [[3168.9, 2924.0], [3081.8, 2759.9]]
+along = ["cycleway"]
+curbs = [0.9, -0.9]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 0.9, count = 2 }
+drive = []
+ride = [-0.45, 0.45]
+speed_limit = 20
+numbers_grow = [0, -1]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "don_mills_path_2"
+name = "Path"
+start = "Eglinton Avenue East"
+end = "Moriyama Drive"
+path = [[633407.9, 4842006.6], [633400.6, 4842008.9], [633368.0, 4841995.8], [633351.8, 4841995.3], [633337.7, 4841999.5], [633306.3, 4842021.0], [633270.9, 4842034.2], [633269.3, 4842028.5]]
+curbs = [1.5, -1.6]
+sidewalks = [[], [-4.4, -2.1]]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [-1, 0]
+surface = "asphalt"
+gardens = false
+margins = [40, 40]
+
+[[streets]]
+key = "moriyama_2"
+name = "Moriyama Drive"
+start = "Champions Road"
+end = "Marjorie Hiley Road"
+via = [[3589.5, 1867.0], [3958.6, 1955.7], [3773.1, 1838.7]]
+along = ["cycleway"]
+curbs = [1.8, -1.8]
+sidewalks = [[], []]
+lanes = { middle = 0.0, width = 1.7, count = 2 }
+drive = []
+ride = [-0.9, 0.9]
+speed_limit = 20
+numbers_grow = [1, 0]
+surface = "asphalt"
+gardens = false
+margins = [0, 40]

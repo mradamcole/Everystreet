@@ -1445,8 +1445,8 @@ key = "merchants_wharf"
 name = "Merchants' Wharf"
 start = "Queens Quay East"
 end = "Queens Quay East"
-start_at = [2336.1, -6588.5]
-end_at = [2143.5, -6689.1]
+via = [[2336.1, -6588.5], [2406.8, -6720.3], [2211.7, -6823.3], [2143.5, -6689.1]]
+along = ["residential"]
 curbs = [5.54, -5.54]
 sidewalks = [[], []]
 lanes = { middle = 0.0, width = 3.6, count = 2 }
@@ -1532,7 +1532,7 @@ name = "Piper Street"
 start = "York Street"
 end = "PATH Main Route"
 start_at = [661.1, -6665.7]
-end_at = [826.2, -6610.9]
+end_at = [822.8, -6612.1]
 curbs = [2.25, -2.25]
 sidewalks = [[], []]
 lanes = { middle = 0.0, width = 3.6, count = 1 }
