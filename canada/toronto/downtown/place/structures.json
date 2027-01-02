@@ -91110,6 +91110,16 @@
       ]
     },
     {
+      "name": "The Madison, Eglinton Avenue East: upper floors over the passage of the street behind it",
+      "photos": [],
+      "at": [-411.7, 87.5],
+      "base": 4.23,
+      "turn": 16.01,
+      "parts": [
+        {"shape": "box", "at": [11.95, 0.0, 4.6], "size": [23.8, 4.1, 12.8], "material": "metal", "colour": "#6a7277"}
+      ]
+    },
+    {
       "name": "Glendon College, York Hall: upper floor over the passage of the path through it",
       "photos": [],
       "at": [780.1, 2346.6],

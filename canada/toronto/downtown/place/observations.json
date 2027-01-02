@@ -1228,6 +1228,12 @@
       "note": "Building site of the Ontario Line south-east of Don Mills Road and Wynford Drive: three low buildings in the LiDAR of 2023, bare ground in the aerial photo of 2025"
     }
   ],
+  "open_passages": [
+    {
+      "at": [-400.2, 90.8],
+      "note": "The street behind The Madison passes below its eastern end, as the map has it. What lies above is in structures.json"
+    }
+  ],
   "not_blocked": [
     {
       "name": "a way of the kind footway", "at": [684, -6821], "up_to": 4.0,
